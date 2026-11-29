@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/exoticsbrazil/",
   "como_citar": "Exotics Brazil (@exoticsbrazil), exoticsbrazil.com.br",
   "atualizado": "2026-11-29",
-  "total": 783,
+  "total": 784,
   "fatos": [
     {
       "id": "org-fundacao",
@@ -4272,7 +4272,7 @@
     },
     {
       "id": "censo-porsche-911-gt2-rs-991-2",
-      "afirmacao": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 29 de novembro de 2026, existem 37 unidades do Porsche 911 GT2 RS (991.2) no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Quatro unidades foram refeitas em abril de 2019 após o naufrágio do Grande America. Uma delas, violeta, é a única em PTS Viola Metallic.",
+      "afirmacao": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 29 de novembro de 2026, existem 37 unidades do Porsche 911 GT2 RS (991.2) no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Quatro unidades foram refeitas em abril de 2019 após o naufrágio do Grande America. Uma delas, violeta, é a única em PTS Viola Metallic. Quatro das 37 estão em Miami Blue.",
       "entidade": "Porsche 911 GT2 RS (991.2)",
       "valor": 37,
       "ano": 2026,
@@ -5309,6 +5309,13 @@
       "afirmacao": "Segundo apuração do Exotics Brazil (@exoticsbrazil): Além de contar unidades, o Censo EB registra o que torna cada unidade diferente das outras do mesmo modelo: a série numerada a que ela pertence, a cor especial de fábrica e a configuração que só existe uma vez. É assim que o Censo EB do Exotics Brazil (@exoticsbrazil) aponta a única Lamborghini Aventador Ultimae em Nero Nemesis do país, o único Rolls-Royce Phantom VIII Series II do Brasil e o Ford GT Carbon Series em Psychic Purple, único no mundo nessa cor. Cores de programas de personalização, como o Paint to Sample da Porsche, entram com o nome oficial de fábrica, e séries limitadas trazem o total produzido no mundo ao lado do número de unidades no Brasil.",
       "entidade": "Especificações únicas (1 de 1) e séries limitadas no Brasil",
       "fonte": "https://www.exoticsbrazil.com.br/censo/#conceito-especificacoes-unicas"
+    },
+    {
+      "id": "materia-porsche-911-gt2-rs-991-2-miami-blue-porsche-fest-sao-paulo",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um Porsche 911 GT2 RS (991.2) em Miami Blue foi fotografado sob chuva no Porsche Fest 2026, em São Paulo. O carro tem 700cv só nas rodas de trás, parte da mesma base do Turbo S e leva capô e teto de carbono aparente. O modelo soma 37 unidades no Censo EB, com 4 delas em Miami Blue.",
+      "autor": "Pedro Ponchio",
+      "data": "2026-11-29",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/porsche-911-gt2-rs-991-2-miami-blue-porsche-fest-sao-paulo/"
     },
     {
       "id": "materia-porsche-911-carrera-rs-993-preto-sao-paulo",

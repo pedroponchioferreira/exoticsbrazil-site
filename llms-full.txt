@@ -573,7 +573,7 @@ Unidades no Brasil confirmadas pela apuração do Exotics Brazil (@exoticsbrazil
 - Porsche 911 Dakar (992.1): 11 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de White/Gentian Blue Metallic (3), Shade Green Metallic (2) e White (2), além de 3 unidades em cor de programa sob encomenda e 4 cores com um único exemplar. Fonte: https://www.exoticsbrazil.com.br/censo/#porsche-911-dakar-992-1
 - Porsche 911 GT2 (996): 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Exemplar único no Brasil, configurado na cor Polar Silver. Fonte: https://www.exoticsbrazil.com.br/censo/#porsche-911-gt2-996
 - Porsche 911 GT2 (997.1): 8 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Frota diversa, com 5 cores diferentes, entre elas Black/Basalt Black Metallic (2), Carrara White Metallic (2) e GT Silver Metallic (2), além de exemplar único em Midnight Blue Metallic e Speed Yellow. Fonte: https://www.exoticsbrazil.com.br/censo/#porsche-911-gt2-997-1
-- Porsche 911 GT2 RS (991.2): 37 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Quatro unidades foram refeitas em abril de 2019 após o naufrágio do Grande America. Uma delas, violeta, é a única em PTS Viola Metallic. Fonte: https://www.exoticsbrazil.com.br/censo/#porsche-911-gt2-rs-991-2
+- Porsche 911 GT2 RS (991.2): 37 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Quatro unidades foram refeitas em abril de 2019 após o naufrágio do Grande America. Uma delas, violeta, é a única em PTS Viola Metallic. Quatro das 37 estão em Miami Blue. Fonte: https://www.exoticsbrazil.com.br/censo/#porsche-911-gt2-rs-991-2
 - Porsche 911 GT2 RS (997): 8 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). De 500 fabricadas no mundo. Motor Mezger, câmbio manual de 6 marchas. Fonte: https://www.exoticsbrazil.com.br/censo/#porsche-911-gt2-rs-997
 - Porsche 911 GT2RS Clubsport (991.2): 2 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Frota nacional composta por 1 Black e 1 White. Fonte: https://www.exoticsbrazil.com.br/censo/#porsche-911-gt2rs-clubsport-991-2
 - Porsche 911 GT3 (991.1): 13 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Carrara White Metallic (8), Agate Grey Metallic (1) e Black (1), além de 3 cores com um único exemplar. Fonte: https://www.exoticsbrazil.com.br/censo/#porsche-911-gt3-991-1
@@ -721,6 +721,33 @@ Unidades no Brasil confirmadas pela apuração do Exotics Brazil (@exoticsbrazil
 
 ## Revista Exotics Brazil, texto integral
 
+### Porsche 911 GT2 RS (991.2) em Miami Blue aparece molhado de chuva no Porsche Fest, em São Paulo
+
+https://www.exoticsbrazil.com.br/revista/porsche-911-gt2-rs-991-2-miami-blue-porsche-fest-sao-paulo/ · Eventos · por Pedro Ponchio · publicado em 29 de novembro de 2026
+Um dos 37 GT2 RS (991.2) do Brasil, e um dos 4 em Miami Blue, parou no estacionamento do evento de Interlagos com o capô de carbono coberto de gotas.
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um Porsche 911 GT2 RS (991.2) em Miami Blue foi fotografado sob chuva no Porsche Fest 2026, em São Paulo. O carro tem 700cv só nas rodas de trás, parte da mesma base do Turbo S e leva capô e teto de carbono aparente. O modelo soma 37 unidades no Censo EB, com 4 delas em Miami Blue.
+
+O Porsche Fest 2026 encheu o autódromo de Interlagos de Porsches em 28 de novembro, e o dia foi de chuva. Entre os carros parados no estacionamento do evento estava um Porsche 911 GT2 RS (991.2) em Miami Blue, fotografado pelo Lucca Lage com o capô de carbono coberto de gotas e o céu fechado de São Paulo ao fundo.
+
+## Um GT2 RS azul sob a chuva
+
+A cor aparece inteira nas fotos. O azul claro contrasta com o carbono aparente do capô e do teto, e uma faixa na cor da carroceria corta os dois de ponta a ponta. As rodas têm um tom dourado, a pinça é amarela e o nome GT2 RS aparece em preto na asa, na lateral, na tampa traseira e no para-choque dianteiro. O capô tem duas entradas de ar, e a chuva faz o resto, porque cada gota no carbono escuro vira um ponto de luz. A foto de frente é a que melhor mostra o conjunto, com a faixa azul subindo do emblema da Porsche até o para-brisa e o desenho dos faróis redondos molhados.
+
+## Por que o GT2 RS não tem tração integral
+
+O 991.2 GT2 RS parte da mesma base do Turbo S, que tem tração integral de série. A Porsche tirou o eixo dianteiro da conta e mandou tudo para trás, e é o motorista quem sente e segura cada cavalo no asfalto, ainda mais quando o piso está molhado. O motor é um 3.8 H6 biturbo de 700cv e 76,5 kgfm, ligado a um PDK de sete marchas. Para comparar, o Turbo S 991.2 tem 580cv, então são 120cv a mais, e o peso de 1.470 kg dá cerca de 2,10 kg/cv. Os números de fábrica são 2,8 segundos de 0 a 100 km/h e 340 km/h de velocidade máxima.
+
+## O 911 que nasceu ao lado de um videogame
+
+A Porsche mostrou o GT2 RS (991.2) em junho de 2017, no evento de lançamento do Forza Motorsport 7, e naquele momento nenhum 911 de série tinha chegado a 700cv. Na pista de verdade, o carro fez 6min47,3 na Nordschleife em 20 de setembro de 2017, com o piloto de testes Lars Kern, tempo que a Porsche apresentou como recorde para um carro esportivo homologado para as ruas.
+
+## O que o carro significa no Brasil
+
+O Censo EB conta 37 unidades do GT2 RS (991.2) no país, e só 4 delas estão em Miami Blue. O mesmo Censo registra uma única unidade em PTS Viola Metallic. Parte desse lote tem uma história conhecida, a das quatro unidades refeitas em 2019 depois do naufrágio do Grande America, contada na matéria sobre o navio que levava quatro GT2 RS. No mesmo evento, outro carro chamou atenção do outro lado do estacionamento, o GT3 RS com Manthey Kit vestido de posto Ipiranga. Mais carros raros do país estão reunidos na Revista EB.
+
+Ficha técnica do Porsche 911 GT2 RS (991.2), segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 3.8 H6 biturbo; Potência: 700cv; Torque: 76,5 kgfm; 0-100km/h: 2,8s; Vel. Máxima: 340km/h; Peso: 1.470kg; Tração: Traseira; Câmbio: PDK 7v; Cor: Miami Blue; Produção: 2017–2019; Peso/Potência: 2,10kg/cv.
+
 ### Porsche 911 Carrera RS (993) preto, com rodas Speedline de três peças, aparece em São Paulo
 
 https://www.exoticsbrazil.com.br/revista/porsche-911-carrera-rs-993-preto-sao-paulo/ · Raridades · por Pedro Ponchio · publicado em 29 de novembro de 2026
@@ -793,7 +820,7 @@ Ficha técnica do Esta unidade: Porsche 911 Carrera (993) Tributo RS, segundo a 
 
 ### Porsche 911 GT3 RS (992.1) com Manthey Kit e adesivo de posto Ipiranga aparece no Porsche Fest, em São Paulo
 
-https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo/ · Flagras · por Pedro Ponchio · publicado em 29 de novembro de 2026
+https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo/ · Eventos · por Pedro Ponchio · publicado em 29 de novembro de 2026
 Um GT3 RS com o kit aerodinâmico da Manthey, vendido nos Porsche Centers, ganhou a pintura de posto de combustível e roubou a atenção do Porsche Fest.
 
 Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um Porsche 911 GT3 RS (992.1) com Manthey Kit, adesivado com as cores e os logos da Ipiranga, foi fotografado no Porsche Fest 2026, em São Paulo. O kit mantém os 525cv do motor 4.0 aspirado e levou o carro a 6min45,389 na Nordschleife, quase quatro segundos abaixo do GT3 RS de série. O modelo soma 94 unidades no Censo EB.
