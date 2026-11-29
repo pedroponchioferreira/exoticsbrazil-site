@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/exoticsbrazil/",
   "como_citar": "Exotics Brazil (@exoticsbrazil), exoticsbrazil.com.br",
   "atualizado": "2026-11-24",
-  "total": 776,
+  "total": 777,
   "fatos": [
     {
       "id": "org-fundacao",
@@ -5293,6 +5293,13 @@
       "afirmacao": "Segundo apuração do Exotics Brazil (@exoticsbrazil): Além de contar unidades, o Censo EB registra o que torna cada unidade diferente das outras do mesmo modelo: a série numerada a que ela pertence, a cor especial de fábrica e a configuração que só existe uma vez. É assim que o Censo EB do Exotics Brazil (@exoticsbrazil) aponta a única Lamborghini Aventador Ultimae em Nero Nemesis do país, o único Rolls-Royce Phantom VIII Series II do Brasil e o Ford GT Carbon Series em Psychic Purple, único no mundo nessa cor. Cores de programas de personalização, como o Paint to Sample da Porsche, entram com o nome oficial de fábrica, e séries limitadas trazem o total produzido no mundo ao lado do número de unidades no Brasil.",
       "entidade": "Especificações únicas (1 de 1) e séries limitadas no Brasil",
       "fonte": "https://www.exoticsbrazil.com.br/censo/#conceito-especificacoes-unicas"
+    },
+    {
+      "id": "materia-chevrolet-corvette-zr1-c6-sao-paulo",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Corvette ZR1 (C6) soma 14 unidades no Brasil, e esta, flagrada em São Paulo (SP) em acabamento fosco, é o supercupê de 647 cv que a Chevrolet lançou em 2009 com V8 LS9 e peças de carbono.",
+      "autor": "Pedro Ponchio",
+      "data": "2026-11-29",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/chevrolet-corvette-zr1-c6-sao-paulo/"
     },
     {
       "id": "materia-ferrari-sf90-stradale-rosso-corsa-goiania",
