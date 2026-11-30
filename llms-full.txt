@@ -278,7 +278,7 @@ Unidades no Brasil confirmadas pela apuração do Exotics Brazil (@exoticsbrazil
 - Ferrari Daytona SP3 (Rosso Magma): não está mais no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Exemplar em Rosso Magma que saiu do Brasil. Não se encontra mais no país, e a linha da Daytona SP3 conta só as 2 unidades que ficaram. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-daytona-sp3-rosso-magma
 - Ferrari F8 Spider: 42 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Rosso Corsa (19), Rosso Scuderia (4) e Bianco Avus (3), além de 10 cores com um único exemplar. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f8-spider
 - Ferrari F8 Tributo: 34 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Rosso Corsa (20), Giallo Modena (3) e Rosso Fuoco (2), além de 7 cores com um único exemplar. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f8-tributo
-- Ferrari F12berlinetta: 16 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Rosso Scuderia (5), Rosso Corsa (3) e Rosso Berlinetta (2), além de 6 cores com um único exemplar. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f12berlinetta
+- Ferrari F12berlinetta: 17 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Rosso Scuderia (5), Rosso Corsa (3) e Rosso Berlinetta (2). A 17ª unidade chegou zero km, ano 2014, em Nero DS. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f12berlinetta
 - Ferrari F12tdf: 8 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Giallo Triplo Strato (3), Bianco Italia (2) e Rosso Corsa (2), além de exemplar único em Grigio Scuro. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f12tdf
 - Ferrari F40: 2 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Uma chegou em 1990, trazida pela Fiat para o Salão do Automóvel. A outra pertence ao acervo do museu CARDE e veio da França em 2025 por importação temporária. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f40
 - Ferrari F50: 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Exemplar único no Brasil, configurado na cor Rosso Corsa. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f50
@@ -720,6 +720,47 @@ Unidades no Brasil confirmadas pela apuração do Exotics Brazil (@exoticsbrazil
 - Como fotógrafos e spotters colaboram com o acervo do Exotics Brazil? Pelo Direct do @exoticsbrazil, com a foto em boa resolução, a cidade e a arroba de quem fotografou. Toda foto publicada leva o crédito do autor na legenda, inclusive quando o flagra chega repassado por outra página.
 
 ## Revista Exotics Brazil, texto integral
+
+### Aventador Ultimae Roadster em Bronzo Zenas e 812 GTS em Grigio Silverstone Opaco, juntas em Sinop
+
+https://www.exoticsbrazil.com.br/revista/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop/ · Flagras · por Pedro Ponchio · publicado em 30 de novembro de 2026
+Dois V12 aspirados de 780cv e 800cv, um sobre o outro: a Ultimae Roadster, uma das 5 do Brasil, e a 812 GTS, uma das 46.
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), a Lamborghini Aventador Ultimae Roadster em Bronzo Zenas, uma das 5 do Brasil, e a Ferrari 812 GTS em Grigio Silverstone Opaco, uma das 46, apareceram juntas em Sinop, no Mato Grosso, com 780cv e 800cv de dois V12 aspirados sem nenhuma ajuda elétrica.
+
+## Duas V12 italianas em Sinop
+
+Em Sinop, no norte de Mato Grosso, uma Lamborghini Aventador Ultimae Roadster em Bronzo Zenas ocupa o andar de cima de um elevador de garagem, e uma Ferrari 812 GTS em Grigio Silverstone Opaco fica com o de baixo. As duas têm V12 de 6,5 litros aspirado, pintura fosca e rodas pretas, e nenhuma depende de turbo ou de bateria para entregar os cavalos.
+
+O nome da cidade vem da sigla da colonizadora que a planejou, a Sociedade Imobiliária Noroeste do Paraná, e a fundação oficial é de 14 de setembro de 1974, segundo o IBGE. Mais de 50 anos depois, o mapa dos V12 italianos no Brasil passa por lá.
+
+## 780cv contra 800cv, sem eletricidade
+
+A Ultimae Roadster usa o V12 6.5 aspirado de 780cv a 8.500 rpm e 73,4 kgfm (720 Nm) a 6.750 rpm, com câmbio ISR de 7 marchas e tração integral. A fábrica informa 2,9s de 0 a 100 km/h e 355 km/h de máxima, números do Roadster, 0,1s acima do cupê nos 0 a 100.
+
+A 812 GTS responde com o V12 6.5 aspirado de 800cv a 8.500 rpm e 73,2 kgfm (718 Nm), câmbio de dupla embreagem de 7 marchas e tração traseira, com 0 a 100 abaixo de 3,0s. O torque das duas difere em 2 Nm, e a diferença de verdade está em quem recebe a força: a Lamborghini divide entre os quatro pneus, a Ferrari manda tudo para o eixo de trás.
+
+O teto rígido retrátil da GTS abre em 14 segundos, até 45 km/h, e fica escondido entre as duas colunas que substituem o vidro traseiro da 812 Superfast, com cerca de 75 kg a mais que o cupê.
+
+## Duas escolas de V12 aspirado
+
+Ultimae quer dizer literalmente "última", e a Ultimae Roadster é a despedida do V12 puro da Lamborghini na Aventador. A edição teve 350 cupês e 250 roadsters, e a última Aventador a sair da linha, em 2022, foi uma Ultimae Roadster azul para a Suíça. A Aventador somou 11.465 unidades desde 2011.
+
+Do lado da Lamborghini, o sucessor Revuelto trocou o V12 puro por um V12 com três motores elétricos e 1.015cv combinados. A Ferrari seguiu por outro caminho: manteve o V12 aspirado, hoje de 830cv na 12Cilindri, sem motor elétrico. A 812 GTS, por sua vez, foi a primeira Ferrari de motor V12 dianteiro conversível de catálogo desde a 365 GTS/4 Daytona Spider, de cerca de 50 anos antes.
+
+A rivalidade entre as duas casas já virou cinema: o filme Lamborghini: The Man Behind the Legend (2022) retrata a relação entre Ferruccio Lamborghini e Enzo Ferrari, e em O Cavaleiro das Trevas Ressurge (2012) Bruce Wayne dirige uma Aventador LP700-4 prata.
+
+O Bronzo Zenas é um bronze fosco do programa de personalização Ad Personam, que a própria Lamborghini apresentou na Aventador SVJ Roadster. O Grigio Silverstone existe na paleta Ferrari e aparece em versão fosca (Opaco) no site Tailor Made da marca, numa 812 Superfast. Nenhuma fonte aberta confirma se o fosco desta GTS saiu da fábrica, e o texto não afirma isso.
+
+## O contexto no Brasil
+
+O Censo EB registra 5 Aventador Ultimae Roadster no país, cada uma numa cor: Blu Hal, Blu Tawaret, Bronzo Zenas, Grigio Acheso e Verde Gea Lucido. A lista completa está na linha da Aventador Ultimae Roadster no Censo EB.
+
+Já a 812 GTS soma 46 unidades no Brasil, entre elas uma única em Verde Kers e duas em Grigio Scuro, e o cinza fosco desta unidade acrescenta outra cor à lista. A linha da 812 GTS no Censo EB acompanha a contagem, e a reportagem sobre a 812 GTS em Grigio Scuro, em Araçariguama mostra outra unidade fosca. Para a Ferrari V12 que ficou depois dela, veja a 12Cilindri em Rosso Corsa, em Piracicaba.
+
+Ficha técnica do Lamborghini Aventador Ultimae Roadster · Bronzo Zenas, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: V12 6.5L aspirado; Potência: 780cv; Torque: 73,4 kgfm; 0-100km/h: 2,9s; Vel. Máxima: 355km/h; Peso (a seco): 1.600kg; Tração: Integral; Câmbio: ISR 7v; Cor: Bronzo Zenas; Produção: 2021–2022 (250 unidades); Peso/Potência: 2,05kg/cv.
+
+Ficha técnica do Ferrari 812 GTS · Grigio Silverstone Opaco, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: V12 6.5L aspirado; Potência: 800cv; Torque: 73,2 kgfm; 0-100km/h: <3,0s; Vel. Máxima: >340km/h; Peso (a seco): 1.600kg; Tração: Traseira; Câmbio: DCT 7v; Cor: Grigio Silverstone Opaco; Produção: 2020–2024; Peso/Potência: 2,00kg/cv.
 
 ### Mercedes-Benz S 580 4MATIC, a nova Classe S de V8, aparece em Emerald Green em showroom de São Paulo
 
