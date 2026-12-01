@@ -812,7 +812,7 @@ Por dentro, a porta que abre para cima mostra carbono aparente, volante de fundo
 
 ## O V12 que continua mandando
 
-Debaixo dessa usina de força mora um V12 6.3 aspirado de 800cv que corta o giro em 9.000 rpm. A bateria entra como coadjuvante, com um motor elétrico de 163cv que soma 963cv no conjunto, e quem canta continua sendo o V12. O sistema se chama HY-KERS e veio do KERS da Fórmula 1. Como a recarga acontece na frenagem, a LaFerrari não tem tomada em lugar nenhum da carroceria.
+O V12 6.3 aspirado de 800cv fica atrás dos bancos, no centro do carro, e corta o giro em 9.000 rpm. A bateria entra como coadjuvante, com um motor elétrico de 163cv que soma 963cv no conjunto, e quem canta continua sendo o V12. O sistema se chama HY-KERS e veio do KERS da Fórmula 1. Como a recarga acontece na frenagem, a LaFerrari não tem tomada em lugar nenhum da carroceria.
 
 O torque do V12 é de 71,4 kgfm, o 0 a 100 km/h sai em menos de 3 segundos e o 0 a 200 km/h em menos de 7. A velocidade máxima passa dos 350 km/h, com câmbio de dupla embreagem de 7 marchas e tração só nas rodas de trás. O carro pesa 1.255 kg a seco, o que dá 1,30 kg para cada cavalo.
 
