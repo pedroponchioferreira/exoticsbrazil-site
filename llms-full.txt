@@ -124,6 +124,7 @@ Unidades no Brasil confirmadas pela apuração do Exotics Brazil (@exoticsbrazil
 - Bentley Bentayga Hybrid V6 (Type 4V): 2 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Frota nacional composta por 1 Arctica White e 1 Onyx Pearl. Fonte: https://www.exoticsbrazil.com.br/censo/#bentley-bentayga-hybrid-v6-type-4v
 - Bentley Continental GT Mulliner (4ª Gen): 3 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Frota nacional composta por 2 Onyx Pearl e 1 Cambrian Grey. Fonte: https://www.exoticsbrazil.com.br/censo/#bentley-continental-gt-mulliner-4a-gen
 - Bentley Continental GT Mulliner W12 (3ª Ger): 2 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Frota nacional composta por 1 Black Crystal Metallic e 1 Grey Violet Purple. Fonte: https://www.exoticsbrazil.com.br/censo/#bentley-continental-gt-mulliner-w12-3a-ger
+- Bentley Continental GT Speed (3ª Gen): 14 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Num universo de 18 Continental da terceira geração no país. Uma das unidades, fosca e de 2022, foi flagrada em Florianópolis. Fonte: https://www.exoticsbrazil.com.br/censo/#bentley-continental-gt-speed-3a-gen
 - Bentley Continental GT V8 S (2ª Gen Facelift): 5 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Frota nacional composta por 2 Glacier White, 2 Onyx Pearl e 1 Blue Crystal Pearl. Fonte: https://www.exoticsbrazil.com.br/censo/#bentley-continental-gt-v8-s-2a-gen-facelift
 - Bentley Continental GTC Mulliner: 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Exemplar único no Brasil, configurado na cor Onyx Pearl. Fonte: https://www.exoticsbrazil.com.br/censo/#bentley-continental-gtc-mulliner
 - Bentley Continental GTC V8 (3ª Gen): 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Exemplar único no Brasil, configurado na cor Silverlake. Fonte: https://www.exoticsbrazil.com.br/censo/#bentley-continental-gtc-v8-3a-gen
@@ -721,6 +722,41 @@ Unidades no Brasil confirmadas pela apuração do Exotics Brazil (@exoticsbrazil
 - Como fotógrafos e spotters colaboram com o acervo do Exotics Brazil? Pelo Direct do @exoticsbrazil, com a foto em boa resolução, a cidade e a arroba de quem fotografou. Toda foto publicada leva o crédito do autor na legenda, inclusive quando o flagra chega repassado por outra página.
 
 ## Revista Exotics Brazil, texto integral
+
+### Bentley Continental GT Speed ou Aston Martin DBS Superleggera? O duelo dos 12 cilindros em Florianópolis
+
+https://www.exoticsbrazil.com.br/revista/bentley-continental-gt-speed-aston-martin-dbs-superleggera-florianopolis/ · Censo EB · por Pedro Ponchio · publicado em 6 de dezembro de 2026
+Um W12 e um V12, os dois biturbo, de 2022 e com exatos 91,8 kgfm, flagrados em dias diferentes na capital catarinense
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 14 Bentley Continental GT Speed da terceira geração e 5 Aston Martin DBS Superleggera, e só um deles em Xenon Grey. Os dois exemplares, ambos de 2022, foram flagrados em Florianópolis pelo @floripacarspotter, em dias diferentes, e entregam exatamente o mesmo torque.
+
+Bentley Continental GT Speed ou Aston Martin DBS Superleggera? Os dois são de 2022 e foram flagrados em Florianópolis pelo @floripacarspotter, em dias diferentes. Colocados lado a lado, rendem um dos duelos mais equilibrados do grand turismo inglês, com doze cilindros, dois turbos e um empate que pouca gente espera.
+
+## Dois grand turismo ingleses, um mesmo número
+
+O Bentley é fosco, de rodas pretas, e veste o Continental com uma sobriedade quase de terno escuro. O Aston aparece em Xenon Grey, um cinza metálico que muda de tom conforme a luz bate no capô cheio de vincos. São duas maneiras inglesas de entender o mesmo programa, atravessar uma estrada longa muito rápido e chegar descansado.
+
+O que torna o confronto curioso é a ficha. O W12 do Bentley e o V12 do Aston entregam exatos 91,8 kgfm. A diferença está no jeito de chegar lá. O Aston tem 66cv a mais e cerca de meia tonelada a menos, e o Bentley responde com tração nas quatro rodas e um eixo traseiro que também esterça. Um puxa mais para a pista, o outro mais para a estrada.
+
+## W12 e V12, a engenharia por trás do empate
+
+O GT Speed da terceira geração foi apresentado pela Bentley como o carro mais dinâmico da própria história. O motor é o 6.0 W12 biturbo, uma arquitetura que junta duas bancadas em V estreito num mesmo bloco, formando um W visto de frente. A solução deixa o motor de doze cilindros curto o bastante para caber com folga num cupê de tração integral. No GT Speed ele chega aos 659cv, com câmbio de dupla embreagem de oito marchas, e leva o cupê de mais de duas toneladas de 0 a 100km/h em 3,6s.
+
+O DBS Superleggera usa um 5.2 V12 biturbo de 725cv, ligado a um automático de oito marchas e com tração só na traseira. Com 1.770kg, ele fica em 2,44kg/cv, contra 3,45kg/cv do Bentley, e faz o 0 a 100km/h em 3,4s. É o mais leve e o mais bravo dos dois, e o Bentley compensa com motricidade e estabilidade em qualquer piso.
+
+## Crewe, Colônia e a história dos dois nomes
+
+Os motores carregam uma ironia de origem. A Bentley pertence ao grupo Volkswagen desde 1998, e mesmo assim o W12 do Continental era montado à mão em Crewe, na Inglaterra, até abril de 2024, quando a marca encerrou a produção dessa arquitetura. Já o V12 do Aston Martin nasce em Colônia, na Alemanha, herança da época em que a marca pertencia à Ford.
+
+O nome do Aston também viaja. Superleggera vem da Touring, a encarroçadora italiana que vestiu os Aston Martin dos anos 1960, e a sigla DBS volta a um modelo da marca daquela mesma década. O DBS Superleggera foi o GT de topo da Aston Martin entre 2018 e 2023, e ainda passou pelo cinema em Sem Tempo para Morrer, de 2021. Antes do DB5, aliás, o carro do Bond nos livros de Ian Fleming era um Bentley.
+
+## Raridade dos dois no Brasil
+
+O placar de raridade também é apertado. Este Bentley é uma das 14 GT Speed da terceira geração no país, num universo de apenas 18 Continental dessa geração, conforme o Censo EB. Na mesma família, o Censo registra ainda o Continental GT Mulliner W12, com 2 unidades.
+
+Do lado da Aston Martin, são só 5 DBS da segunda geração no Brasil, cada um de uma cor, e este é o único em Xenon Grey. Quem acompanha a linhagem pode seguir para a reportagem do DBS 770 Ultimate Coupé de Curitiba, a série de despedida do modelo.
+
+Ficha técnica do Bentley Continental GT Speed ✕ Aston Martin DBS Superleggera, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 6.0 W12 biturbo ✕ 5.2 V12 biturbo; Potência: 659cv ✕ 725cv; Torque: 91,8 kgfm ✕ 91,8 kgfm; 0-100km/h: 3,6s ✕ 3,4s; Vel. Máxima: 335km/h ✕ 340km/h; Peso: 2.273kg ✕ 1.770kg; Tração: Integral ✕ Traseira; Câmbio: Dupla embreagem 8v ✕ Automático 8v; Produção: 2021–2024 ✕ 2018–2023; Peso/Potência: 3,45kg/cv ✕ 2,44kg/cv.
 
 ### Audi RS6 Avant Performance no Brasil: a receita europeia de perua com bagageiro em Nova Lima
 
