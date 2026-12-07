@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/exoticsbrazil/",
   "como_citar": "Exotics Brazil (@exoticsbrazil), exoticsbrazil.com.br",
   "atualizado": "2026-12-06",
-  "total": 806,
+  "total": 807,
   "fatos": [
     {
       "id": "org-fundacao",
@@ -5332,6 +5332,13 @@
       "autor": "Pedro Ponchio",
       "data": "2026-12-07",
       "fonte": "https://www.exoticsbrazil.com.br/revista/ferrari-458-italia-argento-nurburgring-brasilia/"
+    },
+    {
+      "id": "materia-ferrari-purosangue-812-gts-porto-alegre",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 73 Ferrari Purosangue e 46 Ferrari 812 GTS, e as duas foram flagradas juntas em Porto Alegre, RS. Os dois modelos usam a família F140 de V12 aspirado de 6.5 litros, com 725cv na Purosangue e 800cv na 812 GTS.",
+      "autor": "Pedro Ponchio",
+      "data": "2026-12-07",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/ferrari-purosangue-812-gts-porto-alegre/"
     },
     {
       "id": "materia-bentley-continental-gt-speed-aston-martin-dbs-superleggera-florianopolis",
