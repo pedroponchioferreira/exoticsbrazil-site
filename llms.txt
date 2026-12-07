@@ -31,6 +31,15 @@ Versão completa, com metodologia, números do Censo EB, fichas e o texto integr
 - Público: 92,2% masculino, 64,5% entre 25 e 44 anos
 - Principais cidades do público: São Paulo, Rio de Janeiro, Curitiba, Belo Horizonte e Brasília
 
+## Seções do portal
+
+- Revista (reportagens, flagras, dossiês e arquivo desde 2016, com busca por modelo ou marca em https://www.exoticsbrazil.com.br/revista/?busca=termo): https://www.exoticsbrazil.com.br/revista/
+- Censo EB (contagem de unidades no Brasil, com âncora por modelo e página por país de origem): https://www.exoticsbrazil.com.br/censo/
+- EB Studio (ferramenta gratuita que tira a placa das fotos de carros, aplica uma marca no lugar e borra rostos, toda no navegador, sem enviar a foto a servidor): https://www.exoticsbrazil.com.br/studio/
+- Imprensa (credenciamento, pautas e uso do acervo): https://www.exoticsbrazil.com.br/imprensa/
+- Feed RSS: https://www.exoticsbrazil.com.br/rss.xml
+- Texto integral da Revista e tabela completa do Censo para IAs: https://www.exoticsbrazil.com.br/llms-full.txt
+
 ## Expediente
 
 - Pedro Ponchio (AdmMercedeiro, @ppspots): fundador, editor-chefe, diretor editorial e fotógrafo automotivo. Responde pela linha editorial, pela apuração do Censo EB, pela redação dos dossiês técnicos e pelo relacionamento institucional e comercial. Fotógrafo automotivo desde 2012.

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.exoticsbrazil.com.br/</loc>
     <lastmod>2026-12-07</lastmod>
@@ -59,394 +59,3079 @@
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-458-italia-argento-nurburgring-brasilia/</loc>
     <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-italia-argento-nurburgring-brasilia-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-italia-argento-nurburgring-brasilia-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-italia-argento-nurburgring-brasilia-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-italia-argento-nurburgring-brasilia-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-italia-argento-nurburgring-brasilia-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-italia-argento-nurburgring-brasilia-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-italia-argento-nurburgring-brasilia-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-italia-argento-nurburgring-brasilia-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-italia-argento-nurburgring-brasilia-exotics-brazil-9.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/bentley-continental-gt-speed-aston-martin-dbs-superleggera-florianopolis/</loc>
     <lastmod>2026-12-06</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bentley-continental-gt-speed-aston-martin-dbs-superleggera-florianopolis-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bentley-continental-gt-speed-florianopolis-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bentley-continental-gt-speed-florianopolis-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-dbs-superleggera-florianopolis-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-dbs-superleggera-florianopolis-exotics-brazil-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/audi-rs6-avant-performance-c8-nogaro-blue-nova-lima/</loc>
     <lastmod>2026-12-06</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-rs6-avant-performance-nova-lima-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-rs6-avant-performance-nova-lima-exotics-brazil-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ford-bronco-raptor-sao-paulo-importacao-independente/</loc>
     <lastmod>2026-12-06</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-bronco-raptor-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/alpina-b3-gt-touring-g21-balneario-camboriu/</loc>
     <lastmod>2026-12-06</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/alpina-b3-gt-touring-balneario-camboriu-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/alpina-b3-gt-touring-balneario-camboriu-exotics-brazil-2-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/alpina-b3-gt-touring-balneario-camboriu-exotics-brazil-3-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/alpina-b3-gt-touring-balneario-camboriu-exotics-brazil-4-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/alpina-b3-gt-touring-balneario-camboriu-exotics-brazil-5-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/alpina-b3-gt-touring-balneario-camboriu-exotics-brazil-6-3.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-targa-4-gts-992-2-gt-silver-brasilia/</loc>
     <lastmod>2026-12-05</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-brasilia-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-brasilia-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-brasilia-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-brasilia-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-brasilia-exotics-brazil-4.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/audi-r8-v10-performance-1700-sao-luis/</loc>
     <lastmod>2026-12-05</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-performance-sao-luis-exotics-brazil-15.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ktm-x-bow-gt-xr-sao-paulo/</loc>
     <lastmod>2026-12-03</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ktm-x-bow-gt-xr-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ktm-x-bow-gt-xr-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ktm-x-bow-gt-xr-sao-paulo-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ktm-x-bow-gt-xr-sao-paulo-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/lamborghini-aventador-lp700-4-sao-paulo/</loc>
     <lastmod>2026-12-03</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-lp700-4-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-lp700-4-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-lp700-4-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-lp700-4-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-lp700-4-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-lp700-4-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-lp700-4-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-458-spider-rosso-dino-brasilia/</loc>
     <lastmod>2026-12-03</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-spider-rosso-dino-brasilia-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-spider-rosso-dino-brasilia-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-spider-rosso-dino-brasilia-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-spider-rosso-dino-brasilia-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-spider-rosso-dino-brasilia-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-spider-rosso-dino-brasilia-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-spider-rosso-dino-brasilia-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-spider-rosso-dino-brasilia-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-spider-rosso-dino-brasilia-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-spider-rosso-dino-brasilia-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-spider-rosso-dino-brasilia-exotics-brazil-11.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-296-speciale-piloti-azul-curitiba/</loc>
     <lastmod>2026-12-02</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-piloti-curitiba-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-piloti-curitiba-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-piloti-curitiba-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-piloti-curitiba-exotics-brazil-4.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/aston-martin-valhalla-sao-paulo/</loc>
     <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-valhalla-sao-paulo-exotics-brazil-16.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-550-maranello-porsche-911-turbo-997-1-rio-de-janeiro-2010/</loc>
     <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-550-maranello-porsche-911-turbo-997-1-rio-de-janeiro-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-550-maranello-porsche-911-turbo-997-1-traseira-rio-de-janeiro-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-carrera-4s-991-1-amaranth-red-porsche-fest-sao-paulo/</loc>
     <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-4s-991-1-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-4s-991-1-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-4s-991-1-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-4s-991-1-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-4s-991-1-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-4s-991-1-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-4s-991-1-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-4s-991-1-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-4s-991-1-sao-paulo-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-4s-991-1-lateral-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-4s-991-1-lateral-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-4s-991-1-lateral-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-812-competizione-cavalcade-rosso-taormina-itajai/</loc>
     <lastmod>2026-11-30</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-cavalcade-itajai-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-cavalcade-itajai-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-cavalcade-itajai-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-cavalcade-itajai-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-cavalcade-itajai-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-cavalcade-itajai-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-cavalcade-itajai-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-cavalcade-itajai-exotics-brazil-8.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-laferrari-giallo-triplo-strato-ipojuca/</loc>
     <lastmod>2026-11-30</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-laferrari-ipojuca-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-laferrari-ipojuca-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-laferrari-ipojuca-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-laferrari-ipojuca-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-laferrari-ipojuca-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-laferrari-ipojuca-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-laferrari-ipojuca-exotics-brazil-7-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-laferrari-ipojuca-exotics-brazil-8-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop/</loc>
     <lastmod>2026-11-30</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-01-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-02-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-03-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-04-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-05-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-06-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-07-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-08-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-09-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-10-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-11-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-12-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-aventador-ultimae-roadster-ferrari-812-gts-sinop-exotics-brazil-13-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mercedes-s-580-4matic-sao-paulo/</loc>
     <lastmod>2026-11-30</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-s-580-4matic-sao-paulo-exotics-brazil-01-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-s-580-4matic-sao-paulo-exotics-brazil-02-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-s-580-4matic-sao-paulo-exotics-brazil-03-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-s-580-4matic-sao-paulo-exotics-brazil-04-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-s-580-4matic-sao-paulo-exotics-brazil-05-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-s-580-4matic-sao-paulo-exotics-brazil-06-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-s-580-4matic-sao-paulo-exotics-brazil-07-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-s-580-4matic-sao-paulo-exotics-brazil-08-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-s-580-4matic-sao-paulo-exotics-brazil-09-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-s-580-4matic-sao-paulo-exotics-brazil-10-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-turbo-s-997-2-porsche-fest-sao-paulo/</loc>
     <lastmod>2026-11-30</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-997-2-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-997-2-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-997-2-sao-paulo-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-997-2-sao-paulo-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-997-2-sao-paulo-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-turbo-s-992-2-cartagena-yellow-aracariguama/</loc>
     <lastmod>2026-11-30</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-2-cartagena-yellow-aracariguama-exotics-brazil-1-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-2-cartagena-yellow-aracariguama-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-2-cartagena-yellow-aracariguama-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-2-cartagena-yellow-aracariguama-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-2-cartagena-yellow-aracariguama-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-2-cartagena-yellow-aracariguama-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-2-cartagena-yellow-aracariguama-exotics-brazil-7-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-2-cartagena-yellow-aracariguama-exotics-brazil-8-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-2-cartagena-yellow-aracariguama-exotics-brazil-9-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt2-rs-991-2-miami-blue-porsche-fest-sao-paulo/</loc>
     <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-2-miami-blue-sao-paulo-exotics-brazil-09.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-2-miami-blue-sao-paulo-exotics-brazil-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-2-miami-blue-sao-paulo-exotics-brazil-02.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-2-miami-blue-sao-paulo-exotics-brazil-03.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-2-miami-blue-sao-paulo-exotics-brazil-04.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-2-miami-blue-sao-paulo-exotics-brazil-05.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-2-miami-blue-sao-paulo-exotics-brazil-06.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-2-miami-blue-sao-paulo-exotics-brazil-07.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-2-miami-blue-sao-paulo-exotics-brazil-08.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-carrera-rs-993-preto-sao-paulo/</loc>
     <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-preto-sao-paulo-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-preto-sao-paulo-exotics-brazil-2-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-preto-sao-paulo-exotics-brazil-3-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-preto-sao-paulo-exotics-brazil-4-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-preto-sao-paulo-exotics-brazil-5-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-preto-sao-paulo-exotics-brazil-6-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-preto-sao-paulo-exotics-brazil-7-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-preto-sao-paulo-exotics-brazil-8-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-preto-sao-paulo-exotics-brazil-9-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-preto-sao-paulo-exotics-brazil-10-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-preto-sao-paulo-exotics-brazil-11-3.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-carrera-rs-993-1000-miglia-sao-paulo/</loc>
     <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-5-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-2-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-3-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-4-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-6-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-7-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-8-5.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo/</loc>
     <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-01-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-02-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-03-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-04-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-05-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-06-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-07-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-08-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-09-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-10-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-11-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-12-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-13-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-14-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-15-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-16-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mercedes-amg-s-63-e-performance-w223-sao-jose-do-rio-preto/</loc>
     <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-16.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/chevrolet-corvette-zr1-c6-sao-paulo/</loc>
     <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c6-sao-paulo-exotics-brazil-1-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c6-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c6-sao-paulo-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-sf90-stradale-rosso-corsa-goiania/</loc>
     <lastmod>2026-11-27</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-stradale-goiania-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-stradale-goiania-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-stradale-goiania-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-stradale-goiania-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-stradale-goiania-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-stradale-goiania-exotics-brazil-6.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/driver-embraer-2011-zonda-f-clubsport-gaviao-peixoto/</loc>
     <lastmod>2026-11-26</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/pagani-zonda-f-clubsport-gaviao-peixoto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-gt-porsche-911-gt3-rs-gaviao-peixoto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/pagani-zonda-f-clubsport-traseira-gaviao-peixoto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-murcielago-lp640-ferrari-458-italia-gaviao-peixoto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-360-challenge-stradale-gaviao-peixoto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-360-spider-ford-mustang-shelby-gaviao-peixoto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-997-gaviao-peixoto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-viper-srt-10-porsche-911-gt3-cup-gaviao-peixoto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-viper-srt-10-gaviao-peixoto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-c6-gaviao-peixoto-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-sc-992-2-fortaleza/</loc>
     <lastmod>2026-11-26</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-perfil-capota-aberta-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-perfil-capota-fechada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-frente-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-frente-detalhe-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-traseira-aerofolio-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-roda-pinca-amarela-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-tampa-motor-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-bancos-pelo-para-brisa-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-sigla-painel-bancos-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-volante-painel-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-interior-cambio-manual-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-conta-giros-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-fortaleza-soleira-gt3-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/bmw-m5-touring-g99-us-spec-sao-paulo/</loc>
     <lastmod>2026-11-25</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-us-spec-sao-paulo-frente-oficina-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-us-spec-sao-paulo-guincho-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-us-spec-sao-paulo-capo-aberto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-us-spec-sao-paulo-capo-emblema-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-us-spec-sao-paulo-roda-frente-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-us-spec-sao-paulo-perfil-pinca-vermelha-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-us-spec-sao-paulo-traseira-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mercedes-maybach-gls-600-dois-tons-sao-paulo/</loc>
     <lastmod>2026-11-25</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-maybach-gls-600-sao-paulo-exotics-brazil-16.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-sc-992-2-street-style-rio-de-janeiro/</loc>
     <lastmod>2026-11-24</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-rio-de-janeiro-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-rio-de-janeiro-exotics-brazil-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-rio-de-janeiro-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-rio-de-janeiro-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-rio-de-janeiro-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-rio-de-janeiro-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-rio-de-janeiro-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-rio-de-janeiro-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-rio-de-janeiro-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-rio-de-janeiro-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-rio-de-janeiro-exotics-brazil-11.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/lexus-is-f-sao-paulo/</loc>
     <lastmod>2026-11-24</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lexus-is-f-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lexus-is-f-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lexus-is-f-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lexus-is-f-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lexus-is-f-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lexus-is-f-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lexus-is-f-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lexus-is-f-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lexus-is-f-sao-paulo-exotics-brazil-9.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-718-boxster-eletrico-reta-final-estreia-2027/</loc>
     <lastmod>2026-11-24</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-camuflagem-vista-de-cima-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-neve-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-ponte-lago-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-deserto-comboio-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-las-vegas-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-detalhe-traseira-prototype-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-slalom-frente-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-slalom-traseira-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-curva-rapida-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-curva-zebrado-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-por-do-sol-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-estrada-costeira-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-718-boxster-eletrico-tunel-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mercedes-amg-g63-w465-verde-oliva-fosco-porto-alegre/</loc>
     <lastmod>2026-11-24</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-w465-porto-alegre-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-w465-porto-alegre-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-w465-porto-alegre-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-w465-porto-alegre-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-w465-porto-alegre-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/techart-gtstreet-r-992-sao-paulo/</loc>
     <lastmod>2026-11-24</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/techart-gtstreet-r-992-sao-paulo-exotics-brazil-16.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/lotus-esprit-s4-rio-de-janeiro/</loc>
     <lastmod>2026-11-23</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lotus-esprit-s4-rio-de-janeiro-exotics-brazil-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lotus-esprit-s4-rio-de-janeiro-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lotus-esprit-s4-rio-de-janeiro-exotics-brazil-3.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/dodge-charger-scat-pack-392-widebody-plum-crazy-sao-jose-do-rio-preto/</loc>
     <lastmod>2026-11-23</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-charger-scat-pack-392-widebody-sao-jose-do-rio-preto-exotics-brazil-14.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/lamborghini-temerario-amarelo-curitiba/</loc>
     <lastmod>2026-11-22</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-amarelo-curitiba-exotics-brazil-16.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/lamborghini-huracan-evo-spyder-laranja-sao-jose-do-rio-preto/</loc>
     <lastmod>2026-11-21</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-huracan-evo-spyder-sao-jose-do-rio-preto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-huracan-evo-spyder-sao-jose-do-rio-preto-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-huracan-evo-spyder-sao-jose-do-rio-preto-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-huracan-evo-spyder-sao-jose-do-rio-preto-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-huracan-evo-spyder-sao-jose-do-rio-preto-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-huracan-evo-spyder-sao-jose-do-rio-preto-exotics-brazil-6.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ruf-rt-club-porsche-911-carrera-gts-992-1-belo-horizonte/</loc>
     <lastmod>2026-11-21</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ruf-rt-club-belo-horizonte-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ruf-rt-club-belo-horizonte-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ruf-rt-club-belo-horizonte-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ruf-rt-club-belo-horizonte-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ruf-rt-club-belo-horizonte-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ruf-rt-club-belo-horizonte-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ruf-rt-club-belo-horizonte-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ruf-rt-club-belo-horizonte-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ruf-rt-club-belo-horizonte-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ruf-rt-club-belo-horizonte-exotics-brazil-10.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/chevrolet-corvette-zr1-c7-sebring-orange-balneario-camboriu/</loc>
     <lastmod>2026-11-21</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-16.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-7-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-8-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-9-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-10-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-11-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-12-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-13-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-14-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-c7-balneario-camboriu-exotics-brazil-15-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mercedes-sls-amg-black-series-imola-grey-sao-paulo-2021/</loc>
     <lastmod>2026-11-21</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-sls-amg-black-series-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-sls-amg-black-series-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/lamborghini-urus-se-preta-fosca-brasilia/</loc>
     <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-urus-se-brasilia-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-urus-se-brasilia-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-urus-se-brasilia-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-urus-se-brasilia-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-urus-se-brasilia-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-urus-se-brasilia-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-urus-se-brasilia-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-urus-se-brasilia-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-urus-se-brasilia-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-urus-se-brasilia-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-urus-se-brasilia-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-urus-se-brasilia-exotics-brazil-12.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro/</loc>
     <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1-dodge-challenger-hellcat-rio-de-janeiro-exotics-brazil-16.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-sf90-spider-blu-america-brasilia/</loc>
     <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-spider-brasilia-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-spider-brasilia-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-spider-brasilia-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-spider-brasilia-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-spider-brasilia-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-spider-brasilia-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-sf90-spider-brasilia-exotics-brazil-7.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo/</loc>
     <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo-exotics-brazil-14.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mercedes-c63-amg-edition-507-sao-paulo/</loc>
     <lastmod>2026-11-20</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-16.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-17.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-18.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-c63-amg-edition-507-sao-paulo-exotics-brazil-19.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-touring-992-2-nordic-gold-belo-horizonte/</loc>
     <lastmod>2026-11-19</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-nordic-gold-belo-horizonte-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-nordic-gold-belo-horizonte-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-nordic-gold-belo-horizonte-exotics-brazil-3.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto/</loc>
     <lastmod>2026-11-18</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m8-competition-gran-coupe-sao-jose-do-rio-preto-exotics-brazil-12.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-turbo-s-992-1-antunes-custom-ac001-loro-piana-sao-paulo/</loc>
     <lastmod>2026-11-18</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-02-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-03-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-04-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-05-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-06-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-07-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-08-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-09-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-10-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-11-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-12-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-13-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-14-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-15-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-16-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-992-1-ac001-sao-paulo-exotics-brazil-17-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-458-speciale-aperta-giallo-sao-paulo/</loc>
     <lastmod>2026-11-17</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-458-speciale-aperta-sao-paulo-exotics-brazil-15.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/lamborghini-gallardo-lp550-2-valentino-balboni-arancio-borealis-brasilia/</loc>
     <lastmod>2026-11-14</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-gallardo-lp550-2-valentino-balboni-brasilia-frente-tres-quartos-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-gallardo-lp550-2-valentino-balboni-brasilia-frontal-listra-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-gallardo-lp550-2-valentino-balboni-brasilia-perfil-lateral-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-gallardo-lp550-2-valentino-balboni-brasilia-detalhe-lp550-2-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-gallardo-lp550-2-valentino-balboni-brasilia-roda-traseira-lateral-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-gallardo-lp550-2-valentino-balboni-brasilia-cofre-motor-vidro-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-gallardo-lp550-2-valentino-balboni-brasilia-capo-faixa-escudo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-gallardo-lp550-2-valentino-balboni-brasilia-traseira-tres-quartos-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-gallardo-lp550-2-valentino-balboni-brasilia-traseira-tres-quartos-2-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-gallardo-lp550-2-valentino-balboni-brasilia-roda-dianteira-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-touring-992-2-cream-white-brasilia/</loc>
     <lastmod>2026-11-14</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-cream-white-brasilia-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-cream-white-brasilia-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-cream-white-brasilia-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-cream-white-brasilia-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-cream-white-brasilia-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-cream-white-brasilia-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-cream-white-brasilia-exotics-brazil-7.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-turbo-s-cabriolet-991-2-hre-p200-sao-paulo/</loc>
     <lastmod>2026-11-14</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-cabriolet-991-2-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-cabriolet-991-2-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-cabriolet-991-2-sao-paulo-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-cabriolet-991-2-sao-paulo-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-cabriolet-991-2-sao-paulo-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-cabriolet-991-2-sao-paulo-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-s-cabriolet-991-2-sao-paulo-exotics-brazil-7-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-sc-992-2-dupla-rio-de-janeiro/</loc>
     <lastmod>2026-11-13</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-dupla-rio-de-janeiro-exotics-brazil-01-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-dupla-rio-de-janeiro-exotics-brazil-02-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-dupla-rio-de-janeiro-exotics-brazil-03-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-dupla-rio-de-janeiro-exotics-brazil-04-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-dupla-rio-de-janeiro-exotics-brazil-05-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-dupla-rio-de-janeiro-exotics-brazil-06-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-812-gts-grigio-scuro-aracariguama/</loc>
     <lastmod>2026-11-18</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-gts-aracariguama-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-gts-aracariguama-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-gts-aracariguama-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-gts-aracariguama-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-gts-aracariguama-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-gts-aracariguama-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-gts-aracariguama-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-gts-aracariguama-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-gts-aracariguama-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-gts-aracariguama-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-gts-aracariguama-exotics-brazil-11.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/aston-martin-virage-joinville/</loc>
     <lastmod>2026-11-13</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-virage-joinville-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-virage-joinville-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-virage-joinville-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-virage-joinville-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-virage-joinville-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-virage-joinville-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-virage-joinville-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-virage-joinville-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-virage-joinville-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-virage-joinville-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-virage-joinville-exotics-brazil-11.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-12cilindri-rosso-corsa-piracicaba/</loc>
     <lastmod>2026-11-18</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-12cilindri-piracicaba-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-12cilindri-piracicaba-exotics-brazil-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/bmw-m5-touring-g99-rio-de-janeiro/</loc>
     <lastmod>2026-11-12</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-frente-palmeiras-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-rio-de-janeiro-exotics-brazil-1-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-rio-de-janeiro-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-frente-nublado-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-frente-reta-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-frente-baixa-palmeiras-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-detalhe-grade-frente-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-frente-calcada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-perfil-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-perfil-traseira-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-traseira-arvores-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-traseira-reta-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-traseira-baixa-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-detalhe-traseira-escape-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-volante-painel-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-detalhe-m2-volante-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-console-central-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-touring-g99-rio-de-janeiro-bancos-esportivos-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-sc-992-2-tres-unidades-sao-paulo/</loc>
     <lastmod>2026-11-12</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-02.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-03.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-04.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-05.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-06.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-07.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-08.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-09.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-16.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-17.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-18.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-19.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-20.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-21.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-22.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-trio-sao-paulo-exotics-brazil-23.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt2-rs-grande-america-naufragio/</loc>
     <lastmod>2026-11-12</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-porto-vitoria-frente-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-grande-america-marine-nationale-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-grande-america-incendio-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-interior-vermelho-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-porto-vitoria-galpao-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-porto-vitoria-traseira-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-porto-vitoria-lateral-detalhe-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-violeta-sao-paulo-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-violeta-sao-paulo-pista-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-preto-sao-paulo-lateral-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-branco-curitiba-frente-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-branco-curitiba-traseira-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-991-preto-belo-horizonte-oficina-tratada-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-sc-lancamento-sao-paulo/</loc>
     <lastmod>2026-11-11</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-lancamento-sao-paulo-exotics-brazil-16.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-touring-sonderwunsch-brasil/</loc>
     <lastmod>2026-11-11</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-16.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-sonderwunsch-sao-paulo-exotics-brazil-14.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-targa-4-gts-992-2-chega-ao-brasil/</loc>
     <lastmod>2026-11-11</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-showroom-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-showroom-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-showroom-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-showroom-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-showroom-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-showroom-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-targa-4-gts-992-2-showroom-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/bmw-m3-cs-g80-sao-paulo/</loc>
     <lastmod>2026-11-11</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-cs-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-cs-sao-paulo-exotics-brazil-2-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-cs-sao-paulo-exotics-brazil-3-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-cs-sao-paulo-exotics-brazil-4-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-cs-sao-paulo-exotics-brazil-5-4.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/cadillac-escalade-v-esv-santos/</loc>
     <lastmod>2026-11-23</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/cadillac-escalade-v-esv-santos-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/cadillac-escalade-v-esv-santos-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/cadillac-escalade-v-esv-santos-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/cadillac-escalade-v-esv-santos-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/cadillac-escalade-v-esv-santos-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/cadillac-escalade-v-esv-santos-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/cadillac-escalade-v-esv-santos-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/cadillac-escalade-v-esv-santos-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/cadillac-escalade-v-esv-santos-exotics-brazil-11.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ford-gt40-mk1-brasil-wilson-fittipaldi-greco/</loc>
     <lastmod>2026-11-11</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-gt40-mk1-cumbica-guarulhos-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-sc-992-2-ribeirao-preto/</loc>
     <lastmod>2026-11-10</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-ribeirao-preto-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-ribeirao-preto-exotics-brazil-2-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-ribeirao-preto-exotics-brazil-3-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-ribeirao-preto-exotics-brazil-4-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-ribeirao-preto-exotics-brazil-5-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-ribeirao-preto-exotics-brazil-6-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-ribeirao-preto-exotics-brazil-7-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-cs-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-cs-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-cs-sao-paulo-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-cs-sao-paulo-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-cs-sao-paulo-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mercedes-amg-sl-63-s-e-performance-curitiba/</loc>
     <lastmod>2026-11-08</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-sl-63-s-e-performance-curitiba-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-sl-63-s-e-performance-curitiba-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-sl-63-s-e-performance-curitiba-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-sl-63-s-e-performance-curitiba-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-sl-63-s-e-performance-curitiba-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-sl-63-s-e-performance-curitiba-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-sl-63-s-e-performance-curitiba-exotics-brazil-7.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/bmw-m3-competition-g80-ruby-star-sao-paulo/</loc>
     <lastmod>2026-11-08</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-ruby-star-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-ruby-star-sao-paulo-exotics-brazil-2-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-ruby-star-sao-paulo-vh-spotter-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-ruby-star-sao-paulo-vh-spotter-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-ruby-star-sao-paulo-vh-spotter-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-ruby-star-sao-paulo-vh-spotter-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-ruby-star-sao-paulo-vh-spotter-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-ruby-star-sao-paulo-vh-spotter-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-ruby-star-sao-paulo-vh-spotter-exotics-brazil-7-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-296-speciale-vermelha-sao-paulo/</loc>
     <lastmod>2026-11-08</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-17.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-7-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-9-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-11-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-296-speciale-sao-paulo-exotics-brazil-16.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-f40-museu-carde-raduno-ferrari-sao-paulo/</loc>
     <lastmod>2026-11-08</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-f40-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-f40-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-f40-sao-paulo-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-f40-sao-paulo-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-f40-sao-paulo-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-f40-sao-paulo-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-f40-sao-paulo-exotics-brazil-7-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-812-competizione-sao-carlos/</loc>
     <lastmod>2026-11-08</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-7-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-8-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-9-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-10-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-11-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-12-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-812-competizione-sao-carlos-exotics-brazil-13-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/bugatti-chiron-sport-sao-paulo-lavagem-sabado-f1/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bugatti-chiron-sport-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bugatti-chiron-sport-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bugatti-chiron-sport-sao-paulo-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bugatti-chiron-sport-sao-paulo-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bugatti-chiron-sport-sao-paulo-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/lotus-emeya-900-sao-paulo/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lotus-emeya-sao-paulo-exotics-brazil-2-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lotus-emeya-sao-paulo-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lotus-emeya-sao-paulo-exotics-brazil-3-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lotus-emeya-sao-paulo-exotics-brazil-4-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lotus-emeya-sao-paulo-exotics-brazil-5-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lotus-emeya-sao-paulo-exotics-brazil-6-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lotus-emeya-sao-paulo-exotics-brazil-7-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lotus-emeya-sao-paulo-exotics-brazil-8-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lotus-emeya-sao-paulo-exotics-brazil-9-3.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-rs-992-1-brasil-censo/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-sao-paulo-exotics-brazil-2-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-sao-paulo-exotics-brazil-3-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-sao-paulo-exotics-brazil-4-4.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/bmw-m5-competition-edition-35-jahre-sao-paulo/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-competition-edition-35-jahre-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-competition-edition-35-jahre-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-competition-edition-35-jahre-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-competition-edition-35-jahre-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-competition-edition-35-jahre-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-competition-edition-35-jahre-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-competition-edition-35-jahre-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m5-competition-edition-35-jahre-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mercedes-amg-g63-olive-metallic-sao-paulo/</loc>
     <lastmod>2026-11-18</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-olive-metallic-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-olive-metallic-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-olive-metallic-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-olive-metallic-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-olive-metallic-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-olive-metallic-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-olive-metallic-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-olive-metallic-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-olive-metallic-sao-paulo-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-g63-olive-metallic-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-992-2-dividido-preto-amarelo-sao-paulo/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-992-2-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-992-2-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mclaren-artura-coupe-lantana-purple-boa-vista/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-7-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-8-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-9-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-10-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-11-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-12-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/driver-experience-top-speed-2009-limeira/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/pagani-zonda-f-roadster-clubsport-limeira-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-19.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-2-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-3-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-4-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-5-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-6-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-7-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-8-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-9-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-10-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-11-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-12-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-limeira-exotics-brazil-13-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-estrada-bandeirantes-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-estacionamento-ferrari-bmw-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-revista-driver-limeira-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/pagani-zonda-shelby-gt500-limeira-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/driver-experience-2009-mercedes-amg-limeira-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-driver-experience-2009-limeira-exotics-brazil-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/gaucho-trail-motor-challenge-2026-brasil/</loc>
     <lastmod>2026-11-04</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-39-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-47-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-s-41-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911s-targa-40-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-dinamarques-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ac-cobra-289-23-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/datsun-240z-35-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-mustang-1966-belga-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-mustang-fastback-22-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-300-se-cabriolet-20-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-benz-450sl-46-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-39-datsun-240z-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/rover-p6-v8-31-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/datsun-240z-28-gaucho-trail-santa-cruz-do-sul-exotics-brazil-3.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/dodge-challenger-srt-demon-170-rio-de-janeiro/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-challenger-srt-demon-170-rio-de-janeiro-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-challenger-srt-demon-170-rio-de-janeiro-exotics-brazil-2-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-challenger-srt-demon-170-rio-de-janeiro-exotics-brazil-3-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-challenger-srt-demon-170-rio-de-janeiro-exotics-brazil-4-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-challenger-srt-demon-170-rio-de-janeiro-exotics-brazil-5-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-challenger-srt-demon-170-rio-de-janeiro-exotics-brazil-6-4.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/toyota-gr-yaris-roda-branca-florianopolis/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/toyota-gr-yaris-roda-branca-florianopolis-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/toyota-gr-yaris-roda-branca-florianopolis-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/toyota-gr-yaris-roda-branca-florianopolis-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/toyota-gr-yaris-roda-branca-florianopolis-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/toyota-gr-yaris-roda-branca-florianopolis-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/toyota-gr-yaris-roda-branca-florianopolis-exotics-brazil-7-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/lamborghini-temerario-arancio-anthaeus-balneario-camboriu/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-16.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-7-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-8-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-9-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-10-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-11-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-12-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-13-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-14-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/lamborghini-temerario-balneario-camboriu-exotics-brazil-15-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mercedes-amg-s65-coupe-facelift-sao-paulo/</loc>
     <lastmod>2026-11-18</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s65-coupe-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s65-coupe-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s65-coupe-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s65-coupe-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s65-coupe-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s65-coupe-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s65-coupe-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s65-coupe-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-gtc4lusso-sao-paulo/</loc>
     <lastmod>2026-11-18</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-gtc4lusso-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-gtc4lusso-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-gtc4lusso-sao-paulo-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-gtc4lusso-sao-paulo-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-gtc4lusso-sao-paulo-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-gtc4lusso-sao-paulo-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-gtc4lusso-sao-paulo-exotics-brazil-7-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-gtc4lusso-sao-paulo-exotics-brazil-8-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-gtc4lusso-sao-paulo-exotics-brazil-9-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/dodge-viper-rt10-ferrari-f355-sao-paulo/</loc>
     <lastmod>2026-11-18</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-viper-rt10-ferrari-f355-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-viper-rt10-ferrari-f355-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-viper-rt10-ferrari-f355-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/dodge-viper-rt10-ferrari-f355-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/aston-martin-dbs-770-ultimate-coupe-curitiba/</loc>
     <lastmod>2026-11-18</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-dbs-770-ultimate-coupe-curitiba-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-dbs-770-ultimate-coupe-curitiba-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-dbs-770-ultimate-coupe-curitiba-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-dbs-770-ultimate-coupe-curitiba-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-dbs-770-ultimate-coupe-curitiba-exotics-brazil-5-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/aston-martin-dbs-770-ultimate-coupe-curitiba-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/chevrolet-corvette-zr1x-joinville/</loc>
     <lastmod>2026-11-02</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1x-joinville-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1x-joinville-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1x-joinville-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1x-joinville-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1x-joinville-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/chevrolet-corvette-zr1x-ferrari-296-gts-joinville-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/bmw-m3-competition-g80-dravit-grey-brasilia/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-dravit-grey-brasilia-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-dravit-grey-brasilia-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-dravit-grey-brasilia-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-dravit-grey-brasilia-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-dravit-grey-brasilia-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-dravit-grey-brasilia-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-dravit-grey-brasilia-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-competition-g80-dravit-grey-brasilia-exotics-brazil-8.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mclaren-750s-spider-project-chromology-sao-paulo/</loc>
     <lastmod>2026-11-18</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-750s-spider-project-chromology-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-750s-spider-project-chromology-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-750s-spider-project-chromology-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-750s-spider-project-chromology-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-750s-spider-project-chromology-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-750s-spider-project-chromology-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-750s-spider-project-chromology-sao-paulo-showroom-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-750s-spider-project-chromology-sao-paulo-showroom-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-750s-spider-project-chromology-sao-paulo-showroom-exotics-brazil-3.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/audi-r8-v10-4s-1700-whp-aracariguama/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/audi-r8-v10-aracariguama-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/denza-z-spider-sao-paulo-testes/</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/denza-z-spider-sao-paulo.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/especificacoes-1-de-1-no-brasil/</loc>
     <lastmod>2026-11-18</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-gt-carbon-series-sao-paulo.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-de-pista-e-series-limitadas-no-brasil/</loc>
     <lastmod>2026-10-27</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-997-brasilia.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/censo-hipercarros-brasil-2026/</loc>
     <lastmod>2026-10-30</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/spotters-bugatti-chiron-sport-sao-paulo.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/chassidex-novidades-mes-marco-no-brasil/</loc>
@@ -467,6 +3152,9 @@
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/chegou-uma-mclaren-senna-no-brasil-fica-ou-vai-embora/</loc>
     <lastmod>2026-10-27</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-senna-sao-paulo.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/quando-a-koenigsegg-fez-um-carro-especialmente-para-o-brasil/</loc>
@@ -479,6 +3167,9 @@
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/voce-sabe-porque-algumas-mclaren-senna-tem-tres-escapes-e-outras-dois/</loc>
     <lastmod>2026-10-27</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-senna-sao-paulo.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ford-gt-heritage-edition-traz-de-volta-as-cores-da-gulf-oil/</loc>
@@ -491,6 +3182,12 @@
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/pts-paint-to-sample/</loc>
     <lastmod>2026-10-27</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/artigos/pts-amostras-por-253-e-por-137.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/artigos/pts-amostras-sobre-carroceria-amarela.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/9-carros-antigos-que-sao-icones-do-automobilismo/</loc>
@@ -531,6 +3228,9 @@
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mustang-vira-ao-brasil/</loc>
     <lastmod>2026-10-27</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-mustang-gt-conversivel-s550-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/dream-route-octapro-edition-esta-chegando/</loc>
@@ -555,6 +3255,9 @@
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/o-rolls-royce-phantom-e-seus-92-anos-de-luxo/</loc>
     <lastmod>2026-10-27</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/rolls-royce-phantom-viii-series-ii-sao-paulo.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/voce-ainda-pode-importar-um-lexus-lfa-0km-para-o-brasil-ou-quase-isso/</loc>
@@ -563,6 +3266,9 @@
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/a-ferrari-f40-foi-a-despedida-de-enzo-ferrari-vintage-cars-brazil/</loc>
     <lastmod>2026-10-27</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-f40-ribeirao-preto.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/jaguar-e-type-o-carro-mais-bonito-da-historia-vintage-cars-brazil/</loc>
@@ -603,6 +3309,9 @@
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/dicas-fotografia-automotiva/</loc>
     <lastmod>2026-10-27</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt2-rs-997-brasilia.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-918-spyder-brasil/</loc>
