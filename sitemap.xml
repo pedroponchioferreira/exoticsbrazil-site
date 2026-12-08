@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.exoticsbrazil.com.br/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/censo/</loc>
@@ -50,11 +50,18 @@
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/imprensa/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/studio/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/bmw-m-coupe-z3-paraguai-sao-paulo/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m-coupe-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/ferrari-458-italia-argento-nurburgring-brasilia/</loc>
