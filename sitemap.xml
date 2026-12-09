@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.exoticsbrazil.com.br/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/censo/</loc>
@@ -50,11 +50,39 @@
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/imprensa/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/studio/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/mclaren-artura-coupe-mantis-green-arapongas/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-mantis-green-arapongas-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-mantis-green-arapongas-exotics-brazil-2-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-mantis-green-arapongas-exotics-brazil-3-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-mantis-green-arapongas-exotics-brazil-4-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-mantis-green-arapongas-exotics-brazil-5-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-mantis-green-arapongas-exotics-brazil-6-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-mantis-green-arapongas-exotics-brazil-7-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-mantis-green-arapongas-exotics-brazil-8-3.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/lamborghini-aventador-sv-roadster-grigio-titans-sao-paulo/</loc>
