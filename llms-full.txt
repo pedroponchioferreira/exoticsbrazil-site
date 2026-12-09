@@ -1682,6 +1682,45 @@ Um Porsche 911 Carrera (993) prata montado como tributo ao RS, com os adesivos d
 
 Ficha técnica do Porsche 911 Carrera RS (993), segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 3.8 H6 aspirado, refrigerado a ar; Potência: 300cv; Torque: 36,2 kgfm; 0 a 100 km/h: de 5,0s a 5,2s, conforme a fonte; Velocidade máxima: 277 km/h; Peso: 1.280kg; Peso/Potência: 4,27kg/cv; Tração: traseira; Câmbio: manual de 6 marchas; Produção: 1995 a 1996 (1.014 unidades, segundo a fonte mais citada).
 
+### Mercedes-AMG S 63 E Performance, o Classe S de 802 cv que manteve o V8, aparece em São José do Rio Preto
+
+https://www.exoticsbrazil.com.br/revista/mercedes-amg-s-63-e-performance-w223-sao-jose-do-rio-preto/ · Flagras · por Pedro Ponchio · publicado em 29 de novembro de 2026
+Enquanto o C 63 trocou o V8 por um quatro cilindros, o S 63 manteve o 4.0 biturbo e ganhou um motor elétrico no eixo traseiro.
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Mercedes-AMG S 63 E Performance branco flagrado em São José do Rio Preto, SP, é o Classe S que manteve o V8 4.0 biturbo de 612 cv e somou um motor elétrico no eixo traseiro, chegando a 802 cv combinados e 145,8 kgfm de torque.
+
+## Um Classe S branco, fosco e discreto até o escapamento
+
+Num estacionamento de bloquete em São José do Rio Preto, o S 63 E Performance chama atenção por quase não precisar de ajuda. A carroceria branca tem aspecto fosco nas fotos, e as fotos não permitem afirmar se é cor de fábrica ou película. A grade de fendas verticais com a estrela iluminada, as rodas escuras de 21 polegadas e os quatro escapamentos, dois de cada lado, avisam que não é um Classe S de motorista.
+
+Por dentro, o luxo do Classe S ganha couro alaranjado perfurado, aplique de carbono nas portas e um volante de carbono com camurça. O painel digital marcava 26 km de autonomia elétrica quando o carro foi fotografado.
+
+## O V8 que ficou, e o elétrico que chegou
+
+A mecânica é o ponto da história. O V8 4.0 biturbo de 612 cv é montado à mão, no padrão AMG de um mecânico por motor, e trabalha com um motor elétrico no eixo traseiro. Juntos, entregam 802 cv e 145,8 kgfm, e o conjunto leva o sedã de 2.595 kg de 0 a 100 km/h em 3,3 segundos. O câmbio é automático de nove marchas, e a tração é integral 4MATIC+.
+
+A bateria tem 13,1 kWh, pequena perto das de um híbrido plug-in comum. A AMG a projetou para entregar e recuperar energia rápido, e não para rodar longe, e o resfriamento direto das células é solução que a marca diz vir da Fórmula 1.
+
+## Por que o V8 sobreviveu no S 63
+
+O caso é o contrário do C 63. Naquele, o V8 saiu e deu lugar a um quatro cilindros turbo híbrido, decisão que gerou debate entre os entusiastas, e que a Revista tratou na reportagem sobre o C 63 AMG Edition 507 sobre o carro. No S 63, a AMG fez a escolha oposta e ficou com o oito cilindros, acrescentando a eletrificação por cima.
+
+Isso tem lógica na história do modelo. O S 63 da geração anterior, o W222 reestilizado, já usava o mesmo V8 4.0 biturbo de 612 cv, que tinha substituído o 5.5 anterior. O E Performance parte dessa base e soma o elétrico, em vez de abandonar o motor que o público já conhece. É a mesma lógica do SL 63 S E Performance de Curitiba, outro AMG que adotou o sistema.
+
+O 63 do nome segue sendo herança dos antigos V8 6.3, e continua na tampa mesmo com o motor menor. A grade vertical, o emblema da preparadora no capô e as saias laterais deixam claro de que família o carro vem.
+
+## Sinais de AMG no mundo real
+
+O emblema V8 Biturbo E Performance na lateral resume a ideia do carro, e a roda de 21 polegadas calça um Michelin 255/40 ZR 21 com pinça de freio vermelha e disco furado. As molduras de carbono ao redor das saídas de ar completam o pacote visual, sem exagero.
+
+No banco de trás, o S 63 deixa de ser esportivo e volta a ser Classe S. Cada passageiro tem uma tela no encosto da frente, que na foto pedia a escolha do perfil do usuário, e os bancos têm apoios de cabeça tipo almofada.
+
+## O S 63 E Performance no mercado brasileiro
+
+A Mercedes-Benz do Brasil passou a vender o S 63 E Performance em junho de 2024, ao lado do GT 63 S E Performance, com as primeiras entregas a partir de julho. O Censo EB ainda não tem uma linha própria para a geração W223 do S 63, mas registra as anteriores, como o S 63 AMG W222, com 52 unidades na contagem de 2020. Para ver as outras Mercedes que a Revista já registrou, vale seguir o Censo EB e a Revista.
+
+Ficha técnica do Mercedes-AMG S 63 E Performance (W223), segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.0 V8 biturbo + motor elétrico no eixo traseiro; Potência do V8: 612 cv; Potência combinada: 802 cv; Torque combinado: 145,8 kgfm; 0 a 100 km/h: 3,3 s; Peso: 2.595 kg; Peso/Potência: 3,24 kg/cv; Tração: integral 4MATIC+; Câmbio: automático de 9 marchas; Bateria: 13,1 kWh.
+
 ### Porsche 911 Carrera (993) Tributo RS da 1000 Miglia Experience Florida chega a São Paulo
 
 https://www.exoticsbrazil.com.br/revista/porsche-911-carrera-rs-993-1000-miglia-sao-paulo/ · Raridades · por Pedro Ponchio · publicado em 29 de novembro de 2026
@@ -1751,45 +1790,6 @@ O GT3 RS 992.1 é o mais numeroso dos GT3 RS no país. Segundo o Censo EB, são 
 O número de unidades com Manthey Kit no Brasil não foi confirmado, então esta é uma das 94 só se o kit já estiver contado lá, e a conta fica para a próxima atualização do Censo.
 
 Ficha técnica do Porsche 911 GT3 RS 992.1 Manthey Kit, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.0 H6 aspirado; Potência: 525cv; Torque: 47,4 kgfm; 0-100km/h: 3,2s; Vel. Máxima: 296km/h; Peso: 1.525kg; Tração: traseira; Câmbio: PDK de 7 marchas; Produção: 2022–2025; Peso/Potência: 2,90kg/cv; Nürburgring: 6min45,389 (Manthey Kit).
-
-### Mercedes-AMG S 63 E Performance, o Classe S de 802 cv que manteve o V8, aparece em São José do Rio Preto
-
-https://www.exoticsbrazil.com.br/revista/mercedes-amg-s-63-e-performance-w223-sao-jose-do-rio-preto/ · Flagras · por Pedro Ponchio · publicado em 29 de novembro de 2026
-Enquanto o C 63 trocou o V8 por um quatro cilindros, o S 63 manteve o 4.0 biturbo e ganhou um motor elétrico no eixo traseiro.
-
-Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Mercedes-AMG S 63 E Performance branco flagrado em São José do Rio Preto, SP, é o Classe S que manteve o V8 4.0 biturbo de 612 cv e somou um motor elétrico no eixo traseiro, chegando a 802 cv combinados e 145,8 kgfm de torque.
-
-## Um Classe S branco, fosco e discreto até o escapamento
-
-Num estacionamento de bloquete em São José do Rio Preto, o S 63 E Performance chama atenção por quase não precisar de ajuda. A carroceria branca tem aspecto fosco nas fotos, e as fotos não permitem afirmar se é cor de fábrica ou película. A grade de fendas verticais com a estrela iluminada, as rodas escuras de 21 polegadas e os quatro escapamentos, dois de cada lado, avisam que não é um Classe S de motorista.
-
-Por dentro, o luxo do Classe S ganha couro alaranjado perfurado, aplique de carbono nas portas e um volante de carbono com camurça. O painel digital marcava 26 km de autonomia elétrica quando o carro foi fotografado.
-
-## O V8 que ficou, e o elétrico que chegou
-
-A mecânica é o ponto da história. O V8 4.0 biturbo de 612 cv é montado à mão, no padrão AMG de um mecânico por motor, e trabalha com um motor elétrico no eixo traseiro. Juntos, entregam 802 cv e 145,8 kgfm, e o conjunto leva o sedã de 2.595 kg de 0 a 100 km/h em 3,3 segundos. O câmbio é automático de nove marchas, e a tração é integral 4MATIC+.
-
-A bateria tem 13,1 kWh, pequena perto das de um híbrido plug-in comum. A AMG a projetou para entregar e recuperar energia rápido, e não para rodar longe, e o resfriamento direto das células é solução que a marca diz vir da Fórmula 1.
-
-## Por que o V8 sobreviveu no S 63
-
-O caso é o contrário do C 63. Naquele, o V8 saiu e deu lugar a um quatro cilindros turbo híbrido, decisão que gerou debate entre os entusiastas, e que a Revista tratou na reportagem sobre o C 63 AMG Edition 507 sobre o carro. No S 63, a AMG fez a escolha oposta e ficou com o oito cilindros, acrescentando a eletrificação por cima.
-
-Isso tem lógica na história do modelo. O S 63 da geração anterior, o W222 reestilizado, já usava o mesmo V8 4.0 biturbo de 612 cv, que tinha substituído o 5.5 anterior. O E Performance parte dessa base e soma o elétrico, em vez de abandonar o motor que o público já conhece. É a mesma lógica do SL 63 S E Performance de Curitiba, outro AMG que adotou o sistema.
-
-O 63 do nome segue sendo herança dos antigos V8 6.3, e continua na tampa mesmo com o motor menor. A grade vertical, o emblema da preparadora no capô e as saias laterais deixam claro de que família o carro vem.
-
-## Sinais de AMG no mundo real
-
-O emblema V8 Biturbo E Performance na lateral resume a ideia do carro, e a roda de 21 polegadas calça um Michelin 255/40 ZR 21 com pinça de freio vermelha e disco furado. As molduras de carbono ao redor das saídas de ar completam o pacote visual, sem exagero.
-
-No banco de trás, o S 63 deixa de ser esportivo e volta a ser Classe S. Cada passageiro tem uma tela no encosto da frente, que na foto pedia a escolha do perfil do usuário, e os bancos têm apoios de cabeça tipo almofada.
-
-## O S 63 E Performance no mercado brasileiro
-
-A Mercedes-Benz do Brasil passou a vender o S 63 E Performance em junho de 2024, ao lado do GT 63 S E Performance, com as primeiras entregas a partir de julho. O Censo EB ainda não tem uma linha própria para a geração W223 do S 63, mas registra as anteriores, como o S 63 AMG W222, com 52 unidades na contagem de 2020. Para ver as outras Mercedes que a Revista já registrou, vale seguir o Censo EB e a Revista.
-
-Ficha técnica do Mercedes-AMG S 63 E Performance (W223), segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.0 V8 biturbo + motor elétrico no eixo traseiro; Potência do V8: 612 cv; Potência combinada: 802 cv; Torque combinado: 145,8 kgfm; 0 a 100 km/h: 3,3 s; Peso: 2.595 kg; Peso/Potência: 3,24 kg/cv; Tração: integral 4MATIC+; Câmbio: automático de 9 marchas; Bateria: 13,1 kWh.
 
 ### Corvette ZR1 C6 fosco em São Paulo lembra o dia em que a Chevrolet foi ao Nürburgring
 
@@ -2532,45 +2532,6 @@ No Censo EB, a SF90 Stradale soma 44 unidades no país, com predominância de Ro
 
 Ficha técnica do Ferrari SF90 Spider, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: V8 4.0L biturbo; Potência (V8): 780cv; Potência elétrica: 220cv; Potência combinada: 1.000cv; Torque (V8): 81,6 kgfm; 0-100km/h: 2,5s; Velocidade máxima: 340km/h; Peso (a seco): 1.670kg; Peso/Potência: 1,67kg/cv; Tração: Integral; Câmbio: DCT 8 velocidades; Cor: Blu America; Interior: Grigio Chiaro e Blu Medio; Cidade: Brasília, DF; Crédito: @lh_spotterscars.
 
-### Porsche 911 GT3 Touring (992.2) em Coffee Black, um PTS cor de café, aparece em São Paulo
-
-https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo/ · Flagras · por Pedro Ponchio · publicado em 20 de novembro de 2026
-Unidade de câmbio manual de 6 marchas, interior claro e etiqueta de vendido no para-brisa aparece em showroom da capital paulista.
-
-Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um Porsche 911 GT3 Touring (992.2) em Coffee Black, cor do programa PTS (Paint to Sample), aparece em showroom de São Paulo com câmbio manual de 6 marchas e motor 4.0 aspirado de 510cv.
-
-Um Porsche 911 GT3 Touring (992.2) em Coffee Black apareceu em um showroom de São Paulo. O nome da cor diz preto, e o que as fotos mostram, sob a iluminação do ambiente, é um marrom escuro de reflexos claros.
-
-## O preto que as fotos leem como marrom
-
-Coffee Black é uma cor do programa PTS (Paint to Sample), o serviço da Porsche em que o comprador escolhe uma tinta fora da paleta de série e a fábrica pinta o carro. Nas fotos de @vca.automotive, a pintura aparece em marrom fechado, com reflexos claros no capô e nas colunas, e só nas áreas mais sombreadas chega perto do preto do nome. Por dentro, o couro claro contrasta com a pintura, e as rodas prata de cubo rápido com as pinças amarelas completam uma combinação pouco comum no segmento. Na foto de frente, a etiqueta de VENDIDO no para-brisa mostra que a unidade já tem dono.
-
-O Brasil é o maior produtor de café do mundo, e a comparação nasce sozinha: café preto sempre foi marrom na xícara, então o nome da cor soa mais como descrição de cafeteria que como item de paleta de montadora. A leitura combina com o couro claro fazendo o papel do leite, e com a alavanca do câmbio manual, que traz a alegria de dirigir de verdade.
-
-## Engenharia: 4.0 aspirado, câmbio manual e marchas mais curtas
-
-O GT3 Touring 992.2 usa o mesmo conjunto do GT3 da geração: um 4.0 boxer de seis cilindros aspirado, com 510cv e giro máximo de 9.000 rpm, tração traseira e a opção entre PDK de 7 marchas e manual de 6. Esta unidade é manual, e a alavanca com o desenho das marchas em amarelo aparece em uma das fotos.
-
-Em relação ao 992.1, o torque caiu de 47,9 para 45,9 kgfm (de 470 para 450 Nm), e a Porsche encurtou em 8% a relação final do câmbio. Relação mais curta significa que cada velocidade pede mais giro do motor, e giro é justamente o que um boxer de 9.000 rpm tem de sobra.
-
-Os números oficiais colocam o manual em 3,9 segundos de 0 a 100 km/h e 313 km/h de máxima, contra 3,4 segundos e 311 km/h do PDK. O manual perde 0,5 segundo na arrancada e ganha 2 km/h na ponta. O peso é de 1.439 kg segundo a Car Magazine, com a Porsche citando 1.420 kg na configuração mais leve, que reúne itens de série e opcionais, e a conta da ficha fica em 2,82 kg/cv.
-
-O que faz de um GT3 um Touring está do lado de fora: o carro dispensa a asa fixa do GT3 comum e usa um aerofólio retrátil, e a identificação se resume ao emblema GT3 touring em cursiva na grade da tampa traseira. Na geração 992.2, a Porsche passou a oferecer banco traseiro também no Touring.
-
-## A linhagem do Touring e a cor sob encomenda
-
-O nome Touring vem do Carrera RS 2.7 de 1973, que a Porsche vendeu em duas versões, Sport (M471) e Touring (M472). A Touring pesava cerca de 100 kg a mais e foi a escolhida pela grande maioria dos compradores. O nome voltou ao 911 com o GT3 991.2 de 2017, e a 992.2 foi revelada em outubro de 2024, nos 25 anos do GT3, com entregas no Brasil desde outubro de 2025.
-
-O outro eixo desta unidade é o PTS. A página da Porsche dedicada ao programa lista o Coffee Black entre as cores disponíveis para o 911. Uma história de origem dessa tinta nos anos 1970 aparece em bancos de dados de cores, mas não em material oficial da Porsche, e por isso fica fora desta matéria.
-
-## O Touring 992.2 no Brasil e no Censo
-
-A Revista já registrou outros Touring 992.2 em 2026, entre eles um Cream White em Brasília, um Nordic Gold Metallic em Belo Horizonte e os três Sonderwunsch que chegaram juntos. O que muda de uma unidade para outra é a cor e o interior.
-
-Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 20 de novembro de 2026, o Porsche 911 GT3 Touring (992.1) soma 15 unidades no país, com 8 cores diferentes. O 992.2 ainda não tem contagem própria no Censo, e esta unidade não recebe número aqui porque não há confirmação de quantas existem.
-
-Ficha técnica do Porsche 911 GT3 Touring (992.2) · Coffee Black, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.0 H6 aspirado; Potência: 510cv; Torque: 45,9 kgfm; 0-100km/h: 3,9s; Vel. Máxima: 313km/h; Peso: 1.439kg; Tração: traseira; Câmbio: manual 6v; Cor: Coffee Black (PTS); Produção: 2025–presente; Peso/Potência: 2,82kg/cv.
-
 ### Mercedes C63 AMG Edition 507, a única do Brasil, chegou dos EUA por importação especial
 
 https://www.exoticsbrazil.com.br/revista/mercedes-c63-amg-edition-507-sao-paulo/ · Flagras · por Pedro Ponchio · publicado em 20 de novembro de 2026
@@ -2609,6 +2570,45 @@ Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), a Edition 507 de S
 A fase W204.2 do sedã soma 108 unidades na contagem de 2020 do Censo, e a Edition 507 entra como linha própria, com uma. A família ainda tem os cupês C204, as peruas e as 13 C63 AMG Coupé Black Series, o carro de onde veio o capô desta edição, números que mudam e que a página do Censo mantém atualizados. Para ver outras Mercedes-AMG raras já registradas, vale conferir o SL 63 S E Performance fosco de Curitiba e o S 65 Coupé facelift de São Paulo.
 
 Ficha técnica do Mercedes-Benz C63 AMG Edition 507, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 6.2 V8 aspirado (M156, 6.208 cc); Potência: 507cv a 6.800 rpm; Torque: 62,2 kgfm (610 Nm) a 5.200 rpm; 0-100km/h: 4,2s; Velocidade máxima: 280km/h (limitada); Peso: 1.730kg (padrão europeu, com condutor); Peso/Potência: 3,41kg/cv; Tração: traseira; Câmbio: AMG SPEEDSHIFT MCT de 7 marchas; Produção: 2013–2014.
+
+### Porsche 911 GT3 Touring (992.2) em Coffee Black, um PTS cor de café, aparece em São Paulo
+
+https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-touring-992-2-coffee-black-sao-paulo/ · Flagras · por Pedro Ponchio · publicado em 20 de novembro de 2026
+Unidade de câmbio manual de 6 marchas, interior claro e etiqueta de vendido no para-brisa aparece em showroom da capital paulista.
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um Porsche 911 GT3 Touring (992.2) em Coffee Black, cor do programa PTS (Paint to Sample), aparece em showroom de São Paulo com câmbio manual de 6 marchas e motor 4.0 aspirado de 510cv.
+
+Um Porsche 911 GT3 Touring (992.2) em Coffee Black apareceu em um showroom de São Paulo. O nome da cor diz preto, e o que as fotos mostram, sob a iluminação do ambiente, é um marrom escuro de reflexos claros.
+
+## O preto que as fotos leem como marrom
+
+Coffee Black é uma cor do programa PTS (Paint to Sample), o serviço da Porsche em que o comprador escolhe uma tinta fora da paleta de série e a fábrica pinta o carro. Nas fotos de @vca.automotive, a pintura aparece em marrom fechado, com reflexos claros no capô e nas colunas, e só nas áreas mais sombreadas chega perto do preto do nome. Por dentro, o couro claro contrasta com a pintura, e as rodas prata de cubo rápido com as pinças amarelas completam uma combinação pouco comum no segmento. Na foto de frente, a etiqueta de VENDIDO no para-brisa mostra que a unidade já tem dono.
+
+O Brasil é o maior produtor de café do mundo, e a comparação nasce sozinha: café preto sempre foi marrom na xícara, então o nome da cor soa mais como descrição de cafeteria que como item de paleta de montadora. A leitura combina com o couro claro fazendo o papel do leite, e com a alavanca do câmbio manual, que traz a alegria de dirigir de verdade.
+
+## Engenharia: 4.0 aspirado, câmbio manual e marchas mais curtas
+
+O GT3 Touring 992.2 usa o mesmo conjunto do GT3 da geração: um 4.0 boxer de seis cilindros aspirado, com 510cv e giro máximo de 9.000 rpm, tração traseira e a opção entre PDK de 7 marchas e manual de 6. Esta unidade é manual, e a alavanca com o desenho das marchas em amarelo aparece em uma das fotos.
+
+Em relação ao 992.1, o torque caiu de 47,9 para 45,9 kgfm (de 470 para 450 Nm), e a Porsche encurtou em 8% a relação final do câmbio. Relação mais curta significa que cada velocidade pede mais giro do motor, e giro é justamente o que um boxer de 9.000 rpm tem de sobra.
+
+Os números oficiais colocam o manual em 3,9 segundos de 0 a 100 km/h e 313 km/h de máxima, contra 3,4 segundos e 311 km/h do PDK. O manual perde 0,5 segundo na arrancada e ganha 2 km/h na ponta. O peso é de 1.439 kg segundo a Car Magazine, com a Porsche citando 1.420 kg na configuração mais leve, que reúne itens de série e opcionais, e a conta da ficha fica em 2,82 kg/cv.
+
+O que faz de um GT3 um Touring está do lado de fora: o carro dispensa a asa fixa do GT3 comum e usa um aerofólio retrátil, e a identificação se resume ao emblema GT3 touring em cursiva na grade da tampa traseira. Na geração 992.2, a Porsche passou a oferecer banco traseiro também no Touring.
+
+## A linhagem do Touring e a cor sob encomenda
+
+O nome Touring vem do Carrera RS 2.7 de 1973, que a Porsche vendeu em duas versões, Sport (M471) e Touring (M472). A Touring pesava cerca de 100 kg a mais e foi a escolhida pela grande maioria dos compradores. O nome voltou ao 911 com o GT3 991.2 de 2017, e a 992.2 foi revelada em outubro de 2024, nos 25 anos do GT3, com entregas no Brasil desde outubro de 2025.
+
+O outro eixo desta unidade é o PTS. A página da Porsche dedicada ao programa lista o Coffee Black entre as cores disponíveis para o 911. Uma história de origem dessa tinta nos anos 1970 aparece em bancos de dados de cores, mas não em material oficial da Porsche, e por isso fica fora desta matéria.
+
+## O Touring 992.2 no Brasil e no Censo
+
+A Revista já registrou outros Touring 992.2 em 2026, entre eles um Cream White em Brasília, um Nordic Gold Metallic em Belo Horizonte e os três Sonderwunsch que chegaram juntos. O que muda de uma unidade para outra é a cor e o interior.
+
+Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 20 de novembro de 2026, o Porsche 911 GT3 Touring (992.1) soma 15 unidades no país, com 8 cores diferentes. O 992.2 ainda não tem contagem própria no Censo, e esta unidade não recebe número aqui porque não há confirmação de quantas existem.
+
+Ficha técnica do Porsche 911 GT3 Touring (992.2) · Coffee Black, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.0 H6 aspirado; Potência: 510cv; Torque: 45,9 kgfm; 0-100km/h: 3,9s; Vel. Máxima: 313km/h; Peso: 1.439kg; Tração: traseira; Câmbio: manual 6v; Cor: Coffee Black (PTS); Produção: 2025–presente; Peso/Potência: 2,82kg/cv.
 
 ### Porsche 911 GT3 Touring (992.2) em Nordic Gold Metallic aparece em Belo Horizonte
 
