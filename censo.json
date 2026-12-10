@@ -1615,13 +1615,13 @@
       "marca": "Alpina",
       "modelo": "XB7 (G07)",
       "nome_completo": "Alpina XB7 (G07)",
-      "unidades_no_brasil": 1,
-      "unidades_texto": "1",
+      "unidades_no_brasil": 2,
+      "unidades_texto": "2",
       "saiu_do_pais": false,
       "ano_da_contagem": 2026,
-      "destaques": "Exemplar único no Brasil, configurado na cor Mineral White Metallic.",
+      "destaques": "Frota nacional composta por 1 Mineral White Metallic e 1 Brooklyn Grey Metallic.",
       "fonte": "Apuração Exotics Brazil (@exoticsbrazil)",
-      "fato": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 10 de dezembro de 2026, existe 1 unidade do Alpina XB7 (G07) no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Exemplar único no Brasil, configurado na cor Mineral White Metallic.",
+      "fato": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 10 de dezembro de 2026, existem 2 unidades do Alpina XB7 (G07) no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Frota nacional composta por 1 Mineral White Metallic e 1 Brooklyn Grey Metallic.",
       "materia": null
     },
     {
@@ -1888,13 +1888,13 @@
       "marca": "Aston Martin",
       "modelo": "DB7",
       "nome_completo": "Aston Martin DB7",
-      "unidades_no_brasil": 1,
-      "unidades_texto": "1",
+      "unidades_no_brasil": 2,
+      "unidades_texto": "2",
       "saiu_do_pais": false,
       "ano_da_contagem": 2026,
-      "destaques": "Exemplar único no Brasil, configurado na cor British Racing Green.",
+      "destaques": "Frota nacional de 2 unidades: 1 British Racing Green e uma segunda unidade 1996/1997, com o seis cilindros 3.2 com compressor.",
       "fonte": "Apuração Exotics Brazil (@exoticsbrazil)",
-      "fato": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 10 de dezembro de 2026, existe 1 unidade do Aston Martin DB7 no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Exemplar único no Brasil, configurado na cor British Racing Green.",
+      "fato": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 10 de dezembro de 2026, existem 2 unidades do Aston Martin DB7 no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Frota nacional de 2 unidades: 1 British Racing Green e uma segunda unidade 1996/1997, com o seis cilindros 3.2 com compressor.",
       "materia": null
     },
     {
@@ -2628,6 +2628,25 @@
       "destaques": "Cupê V12 de 2011 a 2012, posicionado entre o DB9 e o DBS. Uma das 7 unidades é cinza, com escape da Secret Weapon.",
       "fonte": "Apuração Exotics Brazil (@exoticsbrazil)",
       "fato": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 10 de dezembro de 2026, existem 7 unidades do Aston Martin Virage no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Cupê V12 de 2011 a 2012, posicionado entre o DB9 e o DBS. Uma das 7 unidades é cinza, com escape da Secret Weapon.",
+      "materia": null
+    },
+    {
+      "id": "aston-martin-virage-limited-edition-coupe",
+      "url": "https://www.exoticsbrazil.com.br/censo/#aston-martin-virage-limited-edition-coupe",
+      "abas": [
+        "principal",
+        "reino-unido"
+      ],
+      "marca": "Aston Martin",
+      "modelo": "Virage Limited Edition Coupé",
+      "nome_completo": "Aston Martin Virage Limited Edition Coupé",
+      "unidades_no_brasil": 1,
+      "unidades_texto": "1",
+      "saiu_do_pais": false,
+      "ano_da_contagem": 2026,
+      "destaques": "Exemplar único no Brasil, na cor British Racing Green. Geração anterior à do Virage de 2011.",
+      "fonte": "Apuração Exotics Brazil (@exoticsbrazil)",
+      "fato": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 10 de dezembro de 2026, existe 1 unidade do Aston Martin Virage Limited Edition Coupé no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Exemplar único no Brasil, na cor British Racing Green. Geração anterior à do Virage de 2011.",
       "materia": null
     },
     {
@@ -25955,13 +25974,13 @@
       "marca": "Lamborghini",
       "modelo": "Huracán Tecnica",
       "nome_completo": "Lamborghini Huracán Tecnica",
-      "unidades_no_brasil": 21,
-      "unidades_texto": "21",
+      "unidades_no_brasil": 22,
+      "unidades_texto": "22",
       "saiu_do_pais": false,
       "ano_da_contagem": 2026,
-      "destaques": "Frota diversa, com 15 cores diferentes, entre elas Verde Selvans (3), Viola Pasifae (3) e Nero Noctis (2), além de 11 cores com um único exemplar.",
+      "destaques": "Frota diversa, com 16 cores diferentes, entre elas Verde Selvans (3), Viola Pasifae (3) e Nero Noctis (2), além de 12 cores com um único exemplar, como a primeira em Bianco Monocerus.",
       "fonte": "Apuração Exotics Brazil (@exoticsbrazil)",
-      "fato": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 10 de dezembro de 2026, existem 21 unidades do Lamborghini Huracán Tecnica no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Frota diversa, com 15 cores diferentes, entre elas Verde Selvans (3), Viola Pasifae (3) e Nero Noctis (2), além de 11 cores com um único exemplar.",
+      "fato": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 10 de dezembro de 2026, existem 22 unidades do Lamborghini Huracán Tecnica no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Frota diversa, com 16 cores diferentes, entre elas Verde Selvans (3), Viola Pasifae (3) e Nero Noctis (2), além de 12 cores com um único exemplar, como a primeira em Bianco Monocerus.",
       "materia": null
     },
     {
@@ -50387,6 +50406,25 @@
       "destaques": "Frota nacional composta por 1 Pomelo Yellow Metallic e 1 Tornado Red.",
       "fonte": "Apuração Exotics Brazil (@exoticsbrazil)",
       "fato": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 10 de dezembro de 2026, existem 2 unidades do Volkswagen Golf GTI 40th Anniversary Edition (MK8) no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Frota nacional composta por 1 Pomelo Yellow Metallic e 1 Tornado Red.",
+      "materia": null
+    },
+    {
+      "id": "volkswagen-golf-gti-edition-50-mk8",
+      "url": "https://www.exoticsbrazil.com.br/censo/#volkswagen-golf-gti-edition-50-mk8",
+      "abas": [
+        "principal",
+        "alemanha"
+      ],
+      "marca": "Volkswagen",
+      "modelo": "Golf GTI Edition 50 (MK8)",
+      "nome_completo": "Volkswagen Golf GTI Edition 50 (MK8)",
+      "unidades_no_brasil": 1,
+      "unidades_texto": "1",
+      "saiu_do_pais": false,
+      "ano_da_contagem": 2026,
+      "destaques": "Exemplar único no Brasil, configurado na cor Dark Moss Green Metallic. Série que celebra os 50 anos do GTI.",
+      "fonte": "Apuração Exotics Brazil (@exoticsbrazil)",
+      "fato": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 10 de dezembro de 2026, existe 1 unidade do Volkswagen Golf GTI Edition 50 (MK8) no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Exemplar único no Brasil, configurado na cor Dark Moss Green Metallic. Série que celebra os 50 anos do GTI.",
       "materia": null
     },
     {
