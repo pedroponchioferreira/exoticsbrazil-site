@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/exoticsbrazil/",
   "como_citar": "Exotics Brazil (@exoticsbrazil), exoticsbrazil.com.br",
   "atualizado": "2026-12-10",
-  "total": 817,
+  "total": 818,
   "fatos": [
     {
       "id": "org-fundacao",
@@ -4503,6 +4503,14 @@
       "fonte": "https://www.exoticsbrazil.com.br/censo/#porsche-911-speedster-997-2"
     },
     {
+      "id": "censo-porsche-911-spirit-70-992-2",
+      "afirmacao": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 10 de dezembro de 2026, existem 16 unidades do Porsche 911 Spirit 70 (992.2) no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Série Heritage Design de 1.500 unidades. A 16ª a chegar, em São Paulo, é Sonderwunsch em Anthracite Brown Metallic (PTS) com faixas White Gold, e há ao menos uma South Sea Blue em Brasília.",
+      "entidade": "Porsche 911 Spirit 70 (992.2)",
+      "valor": 16,
+      "ano": 2026,
+      "fonte": "https://www.exoticsbrazil.com.br/censo/#porsche-911-spirit-70-992-2"
+    },
+    {
       "id": "censo-porsche-911-sport-classic-997-2",
       "afirmacao": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 10 de dezembro de 2026, existem 4 unidades do Porsche 911 Sport Classic (997.2) no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Frota nacional composta por 4 Sport Classic Grey.",
       "entidade": "Porsche 911 Sport Classic (997.2)",
@@ -5352,7 +5360,7 @@
     },
     {
       "id": "materia-porsche-911-spirit-70-anthracite-brown-sonderwunsch-sao-paulo",
-      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), chegou a São Paulo um Porsche 911 Spirit 70, unidade 0021 de 1.500, configurado em Anthracite Brown Metallic pelo Paint to Sample, com faixas em White Gold e interior Sonderwunsch em couro Espresso e tecido Pasha nos tons Truffle Brown e Classic Cognac. A série de fábrica sai em Olive Neo com couro preto, e quase nada dessa receita de cores sobrou nesta unidade.",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), chegou a São Paulo o 16º Porsche 911 Spirit 70 do Brasil, unidade 0021 de 1.500, configurado em Anthracite Brown Metallic pelo Paint to Sample, com faixas em White Gold e interior Sonderwunsch em couro Espresso e tecido Pasha nos tons Truffle Brown e Classic Cognac. A série de fábrica sai em Olive Neo com couro preto, e quase nada dessa receita de cores sobrou nesta unidade.",
       "autor": "Pedro Ponchio",
       "data": "2026-12-10",
       "fonte": "https://www.exoticsbrazil.com.br/revista/porsche-911-spirit-70-anthracite-brown-sonderwunsch-sao-paulo/"
