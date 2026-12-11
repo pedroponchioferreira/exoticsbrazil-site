@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.exoticsbrazil.com.br/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/censo/</loc>
@@ -50,11 +50,36 @@
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/imprensa/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/studio/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/denza-z-racing-goiania/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/denza-z-racing-goiania-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/denza-z-racing-goiania-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/denza-z-racing-goiania-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/denza-z-racing-goiania-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/denza-z-racing-goiania-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/denza-z-racing-goiania-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/denza-z-racing-goiania-exotics-brazil-7.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mitsubishi-pajero-evolution-v55w-sao-paulo/</loc>
