@@ -6,8 +6,53 @@
     <atom:link href="https://www.exoticsbrazil.com.br/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Reportagens especiais, dossiês de censo nacional, história automotiva e análises técnicas assinadas pela redação do Exotics Brazil (@exoticsbrazil), que mantém o Censo EB.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 18:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:00:00 -0300</lastBuildDate>
     <image><url>https://www.exoticsbrazil.com.br/assets/img/identidade/icone-192.png</url><title>Revista Exotics Brazil</title><link>https://www.exoticsbrazil.com.br/revista/</link></image>
+    <item>
+      <title>BMW M3 Touring e M5 Touring paraguaias lado a lado em Foz do Iguaçu</title>
+      <link>https://www.exoticsbrazil.com.br/revista/bmw-m3-touring-m5-touring-paraguai-foz-do-iguacu/</link>
+      <guid isPermaLink="true">https://www.exoticsbrazil.com.br/revista/bmw-m3-touring-m5-touring-paraguai-foz-do-iguacu/</guid>
+      <pubDate>Sat, 12 Dec 2026 20:00:00 -0300</pubDate>
+      <dc:creator>Pedro Ponchio</dc:creator>
+      <category>Flagras</category>
+      <description>Duas peruas da BMW M que a marca nunca vendeu oficialmente no Brasil, com placas BBMW 003 e BBMW 005, flagradas juntas na fronteira</description>
+      <enclosure url="https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-touring-m5-touring-foz-do-iguacu-exotics-brazil.jpg" length="552861" type="image/jpeg"/>
+      <content:encoded><![CDATA[<p>Uma BMW M3 Touring branca e uma BMW M5 Touring preta, lado a lado, com placas paraguaias que só faltam dizer a marca, BBMW 003 e BBMW 005. A cena, registrada à noite em Foz do Iguaçu, junta as duas peruas mais desejadas da divisão M, e nenhuma delas foi vendida oficialmente no Brasil.</p>
+<p>Para quem gosta de carro, perua esportiva é quase um código de tribo. O espaço de um carro de família somado ao motor de um esportivo de pista é a receita que fez a fama de nomes como a Audi RS6 Avant, e ver duas peruas da BMW M na mesma foto, no país, é coisa rara.</p>
+<h2>As duas peruas da divisão M</h2>
+<p>A M3 Touring, de código G81, foi a primeira perua de série da história da M3, e chegou ao mercado europeu em 2022. Ela usa o seis cilindros em linha 3.0 biturbo de 510cv, com tração integral M xDrive e câmbio automático de oito marchas. A unidade branca de Foz, pelo farol, é da fase anterior à atualização de 2024, que passou a perua para 530cv.</p>
+<p>A M5 Touring, de código G99, começou a ser produzida em Dingolfing em novembro de 2024 e é a primeira M5 perua híbrida plug-in. O V8 4.4 biturbo de 585cv trabalha com um motor elétrico de 197cv, e o conjunto entrega 727cv combinados e 1.000 Nm, cerca de 102 kgfm.</p>
+<h2>Mesmo 0 a 100, pesos muito diferentes</h2>
+<p>O detalhe que mais diverte na comparação é que as duas fazem o 0 a 100 km/h nos mesmos 3,6 segundos, segundo a BMW. A M5 Touring tem 217cv a mais, só que é maior e carrega o conjunto híbrido plug-in, e pesa cerca de 610 kg a mais que a M3 Touring nas mesmas condições de medição (1.865 contra 2.475 kg, sem motorista). As duas têm velocidade máxima limitada a 250 km/h, que só sobe com o pacote opcional M Driver&#x27;s Package.</p>
+<figure class="border-2 border-ink bg-black">
+  <button type="button" class="galeria-foto relative block w-full cursor-zoom-in bg-black" data-indice="2" aria-label="Ampliar foto: BMW M5 Touring preta e BMW M3 Touring branca vistas de frente à noite sob a cobertura de um posto em Foz do Iguaçu">
+    <img src="https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m3-touring-m5-touring-foz-do-iguacu-exotics-brazil-2.jpg" width="1732" height="1732" alt="BMW M5 Touring preta e BMW M3 Touring branca vistas de frente à noite sob a cobertura de um posto em Foz do Iguaçu" loading="lazy" class="foto-carro">
+    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true">🔍 Toque para ampliar</span>
+  </button>
+  <figcaption class="bg-paper px-4 py-3 font-display text-xs font-semibold uppercase leading-relaxed tracking-[0.12em] text-zinc-600">BMW M5 Touring e M3 Touring · Foz do Iguaçu, PR · 📷 <a href="https://www.instagram.com/bmwclubsouth/" target="_blank" rel="noopener">@bmwclubsouth</a></figcaption>
+</figure>
+<aside class="ficha border-2 border-ink bg-white" aria-label="Ficha técnica: BMW M3 Competition Touring (G81) ✖️ BMW M5 Touring (G99)">
+  <p class="flex items-center justify-between gap-3 bg-ink px-4 py-2 font-display text-sm font-bold uppercase tracking-[0.14em] text-white"><span>Ficha técnica</span><span class="text-rosso">Censo EB</span></p>
+  <p class="px-4 pt-4 font-display text-2xl font-black uppercase leading-none tracking-tight text-ink">BMW M3 Competition Touring (G81) ✖️ BMW M5 Touring (G99)</p>
+  <dl class="px-4 pb-3 pt-2 font-mono text-[13px] leading-snug">
+    <div class="flex justify-between gap-4 py-2 border-b border-zinc-200"><dt class="shrink-0 text-zinc-500">Motor</dt><dd class="text-right">3.0 seis em linha biturbo ✖️ 4.4 V8 biturbo + elétrico</dd></div>
+    <div class="flex justify-between gap-4 py-2 border-b border-zinc-200"><dt class="shrink-0 text-zinc-500">Potência</dt><dd class="text-right">510cv ✖️ 727cv (combinada)</dd></div>
+    <div class="flex justify-between gap-4 py-2 border-b border-zinc-200"><dt class="shrink-0 text-zinc-500">Torque</dt><dd class="text-right">66,3 kgfm ✖️ 102,0 kgfm</dd></div>
+    <div class="flex justify-between gap-4 py-2 border-b border-zinc-200"><dt class="shrink-0 text-zinc-500">0-100 km/h</dt><dd class="text-right">3,6s ✖️ 3,6s</dd></div>
+    <div class="flex justify-between gap-4 py-2 border-b border-zinc-200"><dt class="shrink-0 text-zinc-500">Velocidade máxima</dt><dd class="text-right">250 km/h ✖️ 250 km/h (limitadas)</dd></div>
+    <div class="flex justify-between gap-4 py-2 border-b border-zinc-200"><dt class="shrink-0 text-zinc-500">Peso</dt><dd class="text-right">1.865 kg ✖️ 2.475 kg</dd></div>
+    <div class="flex justify-between gap-4 py-2 border-b border-zinc-200"><dt class="shrink-0 text-zinc-500">Tração</dt><dd class="text-right">M xDrive ✖️ M xDrive</dd></div>
+    <div class="flex justify-between gap-4 py-2 border-b border-zinc-200"><dt class="shrink-0 text-zinc-500">Câmbio</dt><dd class="text-right">automático 8v ✖️ automático 8v</dd></div>
+    <div class="flex justify-between gap-4 py-2 border-b border-zinc-200"><dt class="shrink-0 text-zinc-500">Produção</dt><dd class="text-right">2022–presente ✖️ 2024–presente</dd></div>
+    <div class="flex justify-between gap-4 py-2"><dt class="shrink-0 font-medium text-rosso">Peso/Potência</dt><dd class="text-right font-medium text-rosso">3,66kg/cv ✖️ 3,40kg/cv</dd></div>
+  </dl>
+</aside>
+<h2>Por que elas são tão raras no Brasil</h2>
+<p>A BMW nunca vendeu oficialmente nenhuma das duas no país. As unidades emplacadas por aqui chegaram por importação independente, que exige papelada, paciência e um bom custo a mais em comparação com a compra numa concessionária. No <a href="https://www.exoticsbrazil.com.br/censo/#bmw-m3-touring-g81">Censo EB</a> há uma M3 Touring registrada, e a <a href="https://www.exoticsbrazil.com.br/censo/#bmw-m5-touring-g99">M5 Touring</a> soma duas unidades, uma europeia no Rio de Janeiro e uma americana em São Paulo, contadas na reportagem da <a href="https://www.exoticsbrazil.com.br/revista/bmw-m5-touring-g99-rio-de-janeiro/">M5 Touring do Rio</a>. As duas de Foz, com placa do Paraguai, ficam fora dessa contagem.</p>
+<p>A fronteira explica a cena. Foz do Iguaçu vê com frequência carros que circulam com placa paraguaia, e foi pela fronteira que muitos modelos fora do catálogo brasileiro apareceram por aqui pela primeira vez.</p>
+<h2>A rainha das peruas</h2>
+<p>No Brasil, a referência em perua esportiva sempre foi a Audi, uma das poucas marcas que vendem perua oficialmente no país, do A5 Avant à RS6 Avant performance, com seus 630cv e 3,4 segundos de 0 a 100. É a pergunta que essas fotos deixam no ar: se a BMW vendesse a M3 Touring e a M5 Touring oficialmente por aqui, a Audi ainda conseguiria reinar sozinha?</p>]]></content:encoded>
+    </item>
     <item>
       <title>Porsche 911 GT3 S/C no Brasil: unidade Street Style aparece em São Paulo, e a venda oficial do lote de 37 termina em 2026</title>
       <link>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-sc-992-2-street-style-sao-paulo/</link>
