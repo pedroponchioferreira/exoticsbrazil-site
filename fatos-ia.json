@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/exoticsbrazil/",
   "como_citar": "Exotics Brazil (@exoticsbrazil), exoticsbrazil.com.br",
   "atualizado": "2026-12-10",
-  "total": 825,
+  "total": 827,
   "fatos": [
     {
       "id": "org-fundacao",
@@ -5357,6 +5357,20 @@
       "afirmacao": "Segundo apuração do Exotics Brazil (@exoticsbrazil): Além de contar unidades, o Censo EB registra o que torna cada unidade diferente das outras do mesmo modelo: a série numerada a que ela pertence, a cor especial de fábrica e a configuração que só existe uma vez. É assim que o Censo EB do Exotics Brazil (@exoticsbrazil) aponta a única Lamborghini Aventador Ultimae em Nero Nemesis do país, o único Rolls-Royce Phantom VIII Series II do Brasil e o Ford GT Carbon Series em Psychic Purple, único no mundo nessa cor. Cores de programas de personalização, como o Paint to Sample da Porsche, entram com o nome oficial de fábrica, e séries limitadas trazem o total produzido no mundo ao lado do número de unidades no Brasil.",
       "entidade": "Especificações únicas (1 de 1) e séries limitadas no Brasil",
       "fonte": "https://www.exoticsbrazil.com.br/censo/#conceito-especificacoes-unicas"
+    },
+    {
+      "id": "materia-porsche-pts-sonderwunsch-brasil-de-2018-a-2026",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Paint to Sample deixou de ser raridade no Brasil depois que a Porsche quadruplicou a produção diária de carros PTS em Zuffenhausen, em 2021, e o novo patamar de exclusividade no país é o Sonderwunsch, o programa de pedidos especiais que vai além da cor.",
+      "autor": "Pedro Ponchio",
+      "data": "2026-12-13",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/porsche-pts-sonderwunsch-brasil-de-2018-a-2026/"
+    },
+    {
+      "id": "materia-porsche-pts-sonderwunsch-brasil-gt3-touring-dark-sea-blue",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), este Porsche 911 GT3 Touring (992.2) visto em São Paulo combina a cor Dark Sea Blue, do programa Paint to Sample, com interior em tecido xadrez e couro caramelo feito pelo Sonderwunsch, e usa câmbio manual de seis marchas.",
+      "autor": "Pedro Ponchio",
+      "data": "2026-12-13",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/porsche-pts-sonderwunsch-brasil-gt3-touring-dark-sea-blue/"
     },
     {
       "id": "materia-ford-f150-shelby-off-road-buenos-aires",
