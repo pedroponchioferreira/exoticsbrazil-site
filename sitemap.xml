@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.exoticsbrazil.com.br/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/censo/</loc>
@@ -50,11 +50,36 @@
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/imprensa/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/studio/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-sc-992-2-street-style-piracicaba/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-piracicaba-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-piracicaba-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-piracicaba-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-piracicaba-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-piracicaba-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-piracicaba-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-sc-street-style-piracicaba-exotics-brazil-7.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-pts-sonderwunsch-brasil-de-2018-a-2026/</loc>
@@ -196,6 +221,31 @@
     </image:image>
     <image:image>
       <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-f150-shelby-off-road-buenos-aires-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/bmw-m4-f82-liberty-walk-sao-paulo/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m4-liberty-walk-sao-paulo-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m4-liberty-walk-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m4-liberty-walk-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m4-liberty-walk-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m4-liberty-walk-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m4-liberty-walk-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m4-liberty-walk-sao-paulo-exotics-brazil-7.jpg</image:loc>
     </image:image>
   </url>
   <url>

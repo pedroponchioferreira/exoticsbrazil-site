@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/exoticsbrazil/",
   "como_citar": "Exotics Brazil (@exoticsbrazil), exoticsbrazil.com.br",
   "atualizado": "2026-12-10",
-  "total": 828,
+  "total": 830,
   "fatos": [
     {
       "id": "org-fundacao",
@@ -5359,6 +5359,13 @@
       "fonte": "https://www.exoticsbrazil.com.br/censo/#conceito-especificacoes-unicas"
     },
     {
+      "id": "materia-porsche-911-gt3-sc-992-2-street-style-piracicaba",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Porsche 911 GT3 S/C (992.2) chegou ao Brasil num lote único de 37 unidades oficiais, e esta, prata e com o pacote Street Style, apareceu recém-entregue e ainda sem placa em Piracicaba, no interior de São Paulo. A partir de 2027 a Porsche Brasil não poderá mais vender o modelo.",
+      "autor": "Pedro Ponchio",
+      "data": "2026-12-14",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-sc-992-2-street-style-piracicaba/"
+    },
+    {
       "id": "materia-porsche-pts-sonderwunsch-brasil-de-2018-a-2026",
       "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Paint to Sample deixou de ser raridade no Brasil depois que a Porsche quadruplicou a produção diária de carros PTS em Zuffenhausen, em 2021, e o novo patamar de exclusividade no país é o Sonderwunsch, o programa de pedidos especiais que vai além da cor.",
       "autor": "Pedro Ponchio",
@@ -5385,6 +5392,13 @@
       "autor": "Pedro Ponchio",
       "data": "2026-12-13",
       "fonte": "https://www.exoticsbrazil.com.br/revista/ford-f150-shelby-off-road-buenos-aires/"
+    },
+    {
+      "id": "materia-bmw-m4-f82-liberty-walk-sao-paulo",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), este BMW M4 Coupé F82 azul é a única M4 com kit Liberty Walk da América Latina. A unidade foi flagrada num posto de São Paulo com o kit LB-WORKS completo, de para-lamas largos presos por rebites à vista.",
+      "autor": "Pedro Ponchio",
+      "data": "2026-12-13",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/bmw-m4-f82-liberty-walk-sao-paulo/"
     },
     {
       "id": "materia-porsche-911-gt2-997-midnight-blue-sao-paulo",
