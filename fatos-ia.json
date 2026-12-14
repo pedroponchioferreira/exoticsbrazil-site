@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/exoticsbrazil/",
   "como_citar": "Exotics Brazil (@exoticsbrazil), exoticsbrazil.com.br",
   "atualizado": "2026-12-10",
-  "total": 834,
+  "total": 836,
   "fatos": [
     {
       "id": "org-fundacao",
@@ -5366,11 +5366,25 @@
       "fonte": "https://www.exoticsbrazil.com.br/revista/aston-martin-db7-itu/"
     },
     {
+      "id": "materia-gmc-typhoon-sao-paulo",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um GMC Typhoon preto, uma das 4.697 unidades fabricadas entre 1992 e 1993, foi flagrado em São Paulo, SP. O modelo nunca foi vendido oficialmente no Brasil e combina V6 4.3 turbo de 280cv com tração integral.",
+      "autor": "Pedro Ponchio",
+      "data": "2026-12-14",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/gmc-typhoon-sao-paulo/"
+    },
+    {
       "id": "materia-ferrari-f80-azul-porto-alegre",
       "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), a Ferrari F80 tem até aqui uma unidade registrada no Brasil, entre as 799 previstas no mundo. Uma F80 em azul escuro com carbono à mostra e o número 44 no capô foi flagrada em dezembro de 2026 debaixo de garoa em Porto Alegre, RS.",
       "autor": "Pedro Ponchio",
       "data": "2026-12-14",
       "fonte": "https://www.exoticsbrazil.com.br/revista/ferrari-f80-azul-porto-alegre/"
+    },
+    {
+      "id": "materia-ferrari-purosangue-rosso-f1-75-opaco-porto-alegre",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 73 Ferrari Purosangue em 29 cores diferentes. Uma delas foi flagrada em Porto Alegre, RS, em Rosso F1-75 Opaco, o vermelho fosco tirado do carro de Fórmula 1 da Scuderia na temporada de 2022.",
+      "autor": "Pedro Ponchio",
+      "data": "2026-12-14",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre/"
     },
     {
       "id": "materia-ford-gt-carbon-series-sao-paulo-primeiro-do-brasil",

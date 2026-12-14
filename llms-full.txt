@@ -760,6 +760,45 @@ Da mesma família inglesa, a Revista já contou a história do Aston Martin Vira
 
 Ficha técnica do Aston Martin DB7 i6 Coupé, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 3.2 seis cilindros em linha com compressor; Potência: 340cv; Torque: 49,9 kgfm; 0-100 km/h: 6,9s (automático); Velocidade máxima: 257 km/h (automático); Peso: 1.725 kg; Tração: traseira; Câmbio: automático de 4 marchas; Produção: 1994–1999; Peso/Potência: 5,07kg/cv.
 
+### GMC Typhoon em São Paulo: o SUV turbo de 1992 que inventou o utilitário esportivo
+
+https://www.exoticsbrazil.com.br/revista/gmc-typhoon-sao-paulo/ · Flagras · por Pedro Ponchio · publicado em 14 de dezembro de 2026
+Uma das 4.697 unidades do Typhoon, o Jimmy de duas portas com V6 turbo e tração integral que fazia 0 a 60 milhas em 5,3 segundos, foi flagrada pelo @carsbysfs em São Paulo.
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um GMC Typhoon preto, uma das 4.697 unidades fabricadas entre 1992 e 1993, foi flagrado em São Paulo, SP. O modelo nunca foi vendido oficialmente no Brasil e combina V6 4.3 turbo de 280cv com tração integral.
+
+Antes de existir Urus, Cayenne Turbo ou X5 M, a GMC já tinha respondido a pergunta que a indústria inteira faria duas décadas depois. Em 1992 ela pegou o Jimmy de duas portas, um utilitário de família bem comum nas garagens americanas, e entregou nele uma receita de esportivo: V6 turbo, tração integral e acerto de suspensão próprio. O resultado foi o GMC Typhoon, e uma unidade preta foi flagrada pelo @carsbysfs rodando por São Paulo.
+
+## A crônica do flagra
+
+Num carro de 1992 nada assusta à primeira vista. A carroceria é quadrada, o rack de teto continua lá e o para-brisa tem a altura de utilitário de verdade. Quem conhece repara nos detalhes. A grade preta com o logo GMC em vermelho, os adesivos Typhoon na lateral e na tampa traseira e as rodas originais de alumínio com a calotinha da marca entregam que essa não é uma Blazer qualquer.
+
+O detalhe que mais conta sobre essa unidade está no chão. Os pneus são Toyo R888R, um pneu de pista homologado para a rua, escolha de quem usa o carro como ele foi pensado e não só como peça de coleção.
+
+## A engenharia: um V6 de picape que virou arma
+
+O coração do Typhoon é o 4.3 V6 da família LB4, o mesmo bloco que a GM usava em picapes e utilitários, só que reconstruído por dentro com pistões próprios, coletores próprios e um turbo com intercooler. O resultado oficial era de 280 hp, lançados na ficha como 280cv pelo padrão da casa para carro americano, e 350 lb-ft de torque, cerca de 48,4 kgfm, que aparecem logo no começo do giro.
+
+Tanto torque num utilitário alto pedia uma solução para não virar fumaça de pneu. A GMC montou tração integral permanente, com a maior parte da força indo para o eixo traseiro, e um câmbio automático de 4 marchas reforçado. É por isso que o Typhoon arranca sem patinar mesmo pesando cerca de 1.734kg na base americana, sem motorista.
+
+O teste da Car and Driver de 1992 mediu 5,3 segundos de 0 a 60 milhas por hora (cerca de 96km/h), número de esportivo de verdade naquele começo de anos 90. A velocidade máxima era limitada eletronicamente em 124 milhas por hora, perto de 200km/h, uma prudência compreensível num carro de aerodinâmica de armário.
+
+## A história: a picape que envergonhou uma Ferrari
+
+O Typhoon é o irmão de um carro ainda mais improvável. Em 1991 a GMC lançou a Syclone, uma picape pequena com a mesma mecânica turbo e integral, e a Car and Driver colocou a picape lado a lado com uma Ferrari 348ts. A Syclone chegou primeiro às 60 milhas por hora, e a reportagem virou lenda entre os entusiastas.
+
+A GMC aproveitou a fama e levou a receita para o Jimmy no ano seguinte, agora com banco traseiro e espaço para a família. Foram 2.497 Typhoon em 1992 e 2.200 em 1993, um total de 4.697 unidades, e a linha acabou ali. A ideia de um utilitário que anda como esportivo só voltou com força anos depois, pelas mãos de marcas que hoje dominam o segmento.
+
+Na cultura pop o Typhoon ganhou nova geração de fãs pelos games. O 1992 GMC Typhoon chegou ao Forza Horizon 5 no pacote Upgrade Heroes, ao lado da Syclone de 1991.
+
+## O Typhoon no Brasil
+
+A GM nunca vendeu essa geração do Jimmy no Brasil. A nossa Blazer chegou só em 1995, já com outra carroceria e sem nenhuma versão parecida com o Typhoon, então toda unidade que roda por aqui veio por importação independente. O Typhoon ainda não tem linha própria no Censo EB, e o flagra de São Paulo abre o registro do modelo no portal.
+
+No universo dos americanos de alto desempenho do Censo, a companhia do Typhoon é de outra família, como o Corvette ZR1 C7 de Balneário Camboriú e o Ford Bronco Raptor de São Paulo, também trazido de fora.
+
+Ficha técnica do GMC Typhoon, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.3 V6 turbo com intercooler; Potência: 280cv; Torque: 48,4 kgfm; 0-96km/h: 5,3s (Car and Driver, 1992); Velocidade máxima: 200km/h (limitada); Peso: 1.734kg (base americana, sem motorista); Tração: integral; Câmbio: automático de 4 marchas; Produção: 1992–1993 (4.697 unidades); Peso/Potência: 6,19kg/cv.
+
 ### Ferrari F80 de 1.200cv em azul com carbono à mostra encara a garoa de Porto Alegre
 
 https://www.exoticsbrazil.com.br/revista/ferrari-f80-azul-porto-alegre/ · Flagras · por Pedro Ponchio · publicado em 14 de dezembro de 2026
@@ -796,6 +835,47 @@ Na cultura pop, a F80 estreou em game no The Crew Motorfest, em julho de 2025.
 A produção é fechada em 799 unidades no mundo, e o Censo EB registra até aqui uma F80 no país, configurada no Tailor Made em azul com carbono à mostra (veja a linha do modelo no Censo). Para comparar com a geração anterior, o Brasil tem quatro LaFerrari, três cupês e uma Aperta, todas reunidas na reportagem da LaFerrari Giallo Triplo Strato.
 
 Ficha técnica do Ferrari F80, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor (combustão): V6 3.0L biturbo; Potência (combustão): 900cv; Potência elétrica: 300cv; Potência combinada: 1.200cv; Torque (V6): 86,7 kgfm; 0-100km/h: 2,15s; Vel. Máxima: 350km/h; Peso (a seco): 1.525kg; Tração: Integral; Câmbio: DCT 8 velocidades; Produção: 2025–presente (799 unidades); Peso/Potência: 1,27kg/cv.
+
+### Ferrari Purosangue no Brasil em Rosso F1-75 Opaco, o vermelho fosco do carro de F1 de 2022, é flagrada em Porto Alegre
+
+https://www.exoticsbrazil.com.br/revista/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre/ · Flagras · por Pedro Ponchio · publicado em 14 de dezembro de 2026
+A cor saiu do monoposto que celebrou os 75 anos da Ferrari, e no V12 aspirado de 725cv a Purosangue guarda o que a Scuderia tem de mais tradicional
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 73 Ferrari Purosangue em 29 cores diferentes. Uma delas foi flagrada em Porto Alegre, RS, em Rosso F1-75 Opaco, o vermelho fosco tirado do carro de Fórmula 1 da Scuderia na temporada de 2022.
+
+Uma Ferrari Purosangue em vermelho fosco foi flagrada em Porto Alegre, e a cor é o assunto. Ela se chama Rosso F1-75 Opaco e saiu direto do carro com que a Scuderia Ferrari disputou o Mundial de Fórmula 1 de 2022. Debaixo dela continua o motor que fez a fama do modelo, um V12 6.5 aspirado de 725cv.
+
+## Um vermelho de pista numa garagem subterrânea
+
+O flagra do @lmcarspotter aconteceu num estacionamento subterrâneo da capital gaúcha, sob luz fria, tubulação aparente e faixas de pedestre pintadas no chão. É o tipo de luz que achata qualquer pintura, e mesmo assim o vermelho dessa Purosangue segurou a cena.
+
+O motivo está no acabamento. Sem verniz brilhante, a carroceria quase não devolve reflexo do teto da garagem, e quem desenha o carro é a luz batendo nos volumes. Nas fotos o capô longo vai do vermelho vivo ao vinho conforme a curva da lata, e o difusor em fibra de carbono, os arcos de roda escuros e as pinças amarelas fazem o contraste de tudo o que ainda brilha.
+
+## De onde vem a Rosso F1-75 Opaco?
+
+Do pit lane. F1-75 foi o nome do monoposto da Ferrari na temporada de 2022, escolhido para marcar os 75 anos da primeira Ferrari, a 125 S de 1947. Em março daquele ano a fábrica liberou a mesma cor para os carros de rua, numa versão mais escura que o Rosso Corsa clássico e com acabamento acetinado no lugar do brilho.
+
+A estreia do carro de corrida ajudou a cor a ganhar fama. No Grande Prêmio do Bahrein, primeira etapa de 2022, Charles Leclerc venceu com Carlos Sainz em segundo, e por algumas semanas a torcida acreditou que o título voltaria a Maranello. O campeonato terminou com Max Verstappen e a Red Bull, mas o F1-75 ficou na memória de quem acompanhou aquele começo de temporada, e de quem pilotou o carro no jogo F1 22, que trazia o grid daquele ano.
+
+## Como funciona a pintura fosca, e o que ela cobra do dono
+
+Tinta fosca trabalha ao contrário da brilhante. O verniz tem uma textura microscópica que espalha a luz em várias direções em vez de refleti-la de volta, e é isso que tira o efeito de espelho e deixa o tom mais denso. O preço aparece na manutenção, porque acabamento fosco não aceita polimento, cera comum nem lavagem automática de rolo, e qualquer brilho que surja na superfície vira mancha difícil de desfazer.
+
+As fotos não permitem dizer se a unidade saiu assim da fábrica ou se recebeu película, já que as duas soluções existem no mercado. O que elas mostram é o conjunto de cor fosca com o carbono brilhante, uma combinação que valoriza as superfícies largas da Purosangue.
+
+## O V12 aspirado e a engenharia da Purosangue
+
+A Purosangue foi apresentada em setembro de 2022 como a primeira Ferrari de série com quatro portas e quatro lugares, e a fábrica sempre recusou a palavra SUV para ela. O motor é o V12 6.5 aspirado da família da 812, com 725cv a 7.750 rpm e 80% do torque já disponível a 2.100 rpm. Ele fica atrás do eixo dianteiro, e o câmbio de dupla embreagem de oito marchas mora atrás, junto do eixo traseiro, o que deixa a divisão de peso em 49:51.
+
+A peça mais curiosa é a suspensão ativa, com um motor elétrico de 48V em cada amortecedor, um sistema que dispensa a barra estabilizadora e controla a carroceria em curva. Essa eletricidade não move roda nenhuma, e a Purosangue segue sem qualquer hibridização, algo cada vez mais raro no segmento.
+
+## Quantas Ferrari Purosangue existem no Brasil?
+
+Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), são 73 unidades no país, numa frota espalhada por 29 cores, com Rosso Corsa (9), Nero Purosangue (7) e Nero Daytona (6) na frente e 14 cores com um único exemplar. É uma frota grande para uma Ferrari que a fábrica limita a cerca de 20% das entregas anuais, e mostra como o cliente brasileiro usa a Purosangue para personalizar. A contagem completa está na linha da Purosangue no Censo EB.
+
+Porto Alegre já tinha aparecido na Revista com outra Purosangue, ao lado de uma 812 GTS e do mesmo V12, na reportagem Ferrari Purosangue e 812 GTS são flagradas juntas em Porto Alegre. Fosca e com cor de Fórmula 1, a unidade desse flagra mostra outro lado do modelo.
+
+Ficha técnica do Ferrari Purosangue, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: V12 6.5L aspirado; Potência: 725cv; Torque: 73,0 kgfm; 0-100km/h: 3,3s; Velocidade máxima: >310km/h; Peso (a seco): 2.033kg; Tração: Integral; Câmbio: DCT 8 velocidades; Cor: Rosso F1-75 Opaco; Produção: 2022–presente; Peso/Potência: 2,80kg/cv.
 
 ### Ford GT Carbon Series: 1.350 no mundo, 3 no Brasil, e este foi o primeiro a chegar
 
