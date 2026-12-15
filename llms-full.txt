@@ -285,7 +285,7 @@ Unidades no Brasil confirmadas pela apuração do Exotics Brazil (@exoticsbrazil
 - Ferrari F12tdf: 8 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Giallo Triplo Strato (3), Bianco Italia (2) e Rosso Corsa (2), além de exemplar único em Grigio Scuro. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f12tdf
 - Ferrari F40: 2 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Uma chegou em 1990, trazida pela Fiat para o Salão do Automóvel. A outra pertence ao acervo do museu CARDE e veio da França em 2025 por importação temporária. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f40
 - Ferrari F50: 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Exemplar único no Brasil, configurado na cor Rosso Corsa. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f50
-- Ferrari F80: 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). A primeira do Brasil, uma das 799 do mundo, configurada no programa Tailor Made com a carroceria inteira em carbono azul à mostra, rodas de carbono e escudos pintados à mão nos para-lamas. Flagrada em São Paulo em dezembro de 2026. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f80
+- Ferrari F80: 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). A primeira do Brasil, uma das 799 do mundo, configurada no programa Tailor Made com a carroceria inteira em carbono azul à mostra, rodas de carbono, escudos pintados à mão nos para-lamas e o número 44 no capô. Flagrada em São Paulo e em Porto Alegre em dezembro de 2026. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f80
 - Ferrari F430: 56 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Rosso Scuderia (30), Giallo Modena (9) e Nero Daytona (7), além de exemplar único em Argento Nürburgring e Bianco Avus. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f430
 - Ferrari F430 Spider: 46 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Rosso Scuderia (23), Giallo Modena (8) e Nero Daytona (5), além de exemplar único em Argento Nurburgring e Rubino Micalizzato. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f430-spider
 - Ferrari F512 M: 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Exemplar único no Brasil, configurado na cor Rosso Corsa. Fonte: https://www.exoticsbrazil.com.br/censo/#ferrari-f512-m
@@ -799,14 +799,14 @@ No universo dos americanos de alto desempenho do Censo, a companhia do Typhoon �
 
 Ficha técnica do GMC Typhoon, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.3 V6 turbo com intercooler; Potência: 280cv; Torque: 48,4 kgfm; 0-96km/h: 5,3s (Car and Driver, 1992); Velocidade máxima: 200km/h (limitada); Peso: 1.734kg (base americana, sem motorista); Tração: integral; Câmbio: automático de 4 marchas; Produção: 1992–1993 (4.697 unidades); Peso/Potência: 6,19kg/cv.
 
-### Ferrari F80 de 1.200cv em azul com carbono à mostra encara a garoa de Porto Alegre
+### A primeira Ferrari F80 do Brasil, de 1.200cv, encara a garoa de Porto Alegre
 
 https://www.exoticsbrazil.com.br/revista/ferrari-f80-azul-porto-alegre/ · Flagras · por Pedro Ponchio · publicado em 14 de dezembro de 2026
 O hypercar de 799 unidades, com V6 derivado do 499P campeão de Le Mans, apareceu numa segunda-feira chuvosa e desceu de caminhão fechado diante de uma plateia de spotters
 
-Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), a Ferrari F80 tem até aqui uma unidade registrada no Brasil, entre as 799 previstas no mundo. Uma F80 em azul escuro com carbono à mostra e o número 44 no capô foi flagrada em dezembro de 2026 debaixo de garoa em Porto Alegre, RS.
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), a Ferrari F80 tem uma unidade no Brasil, entre as 799 previstas no mundo. A primeira F80 do país, em azul escuro com carbono à mostra e o número 44 no capô, flagrada antes em São Paulo, apareceu em dezembro de 2026 debaixo de garoa em Porto Alegre, RS.
 
-Uma Ferrari F80, o carro de rua mais potente que a casa de Maranello já fez, apareceu numa segunda-feira de garoa em Porto Alegre. Azul escura com o carbono aparecendo por baixo da pintura, o número 44 em branco no capô e o escudo do Cavallino no para-lama, ela dividiu a rua molhada com SUVs, hatches e gente de mochila indo para o trabalho.
+A primeira Ferrari F80 do Brasil, o carro de rua mais potente que a casa de Maranello já fez, apareceu numa segunda-feira de garoa em Porto Alegre. Azul escura com o carbono aparecendo por baixo da pintura, o número 44 em branco no capô e o escudo do Cavallino no para-lama, ela dividiu a rua molhada com SUVs, hatches e gente de mochila indo para o trabalho.
 
 ## Um hypercar na rotina de uma segundona
 
@@ -832,7 +832,7 @@ Na cultura pop, a F80 estreou em game no The Crew Motorfest, em julho de 2025.
 
 ## A F80 no Brasil
 
-A produção é fechada em 799 unidades no mundo, e o Censo EB registra até aqui uma F80 no país, configurada no Tailor Made em azul com carbono à mostra (veja a linha do modelo no Censo). Para comparar com a geração anterior, o Brasil tem quatro LaFerrari, três cupês e uma Aperta, todas reunidas na reportagem da LaFerrari Giallo Triplo Strato.
+A produção é fechada em 799 unidades no mundo, e o Censo EB registra uma F80 no país, justamente esta unidade, configurada no Tailor Made em azul com carbono à mostra e flagrada também em São Paulo (veja a linha do modelo no Censo). Para comparar com a geração anterior, o Brasil tem quatro LaFerrari, três cupês e uma Aperta, todas reunidas na reportagem da LaFerrari Giallo Triplo Strato.
 
 Ficha técnica do Ferrari F80, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor (combustão): V6 3.0L biturbo; Potência (combustão): 900cv; Potência elétrica: 300cv; Potência combinada: 1.200cv; Torque (V6): 86,7 kgfm; 0-100km/h: 2,15s; Vel. Máxima: 350km/h; Peso (a seco): 1.525kg; Tração: Integral; Câmbio: DCT 8 velocidades; Produção: 2025–presente (799 unidades); Peso/Potência: 1,27kg/cv.
 
