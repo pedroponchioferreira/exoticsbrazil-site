@@ -442,7 +442,7 @@ Unidades no Brasil confirmadas pela apuração do Exotics Brazil (@exoticsbrazil
 - McLaren P1: 3 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Frota nacional composta por 1 Graphite Grey, 1 Volcano Orange e 1 Volcano Yellow. Fonte: https://www.exoticsbrazil.com.br/censo/#mclaren-p1
 - McLaren Senna: 10 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Uma de cada cor, menos a Volcano Yellow, que tem duas: Exposed Carbon Fiber, Volcano Yellow (2), British Racing Green, Burton Blue Carbon Fiber, Kyanos Blue, Marlboro Livery, Mira Orange, Saros Grey e Victory Grey. Fonte: https://www.exoticsbrazil.com.br/censo/#mclaren-senna
 - McLaren Senna GTR: 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Configuração Papaya Spark com Blue Carbon, chassi de final 100006. Fonte: https://www.exoticsbrazil.com.br/censo/#mclaren-senna-gtr
-- McLaren Senna LM: 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Pintura Gulf, em azul e laranja, com escapamento de titânio, recortes aerodinâmicos nos para-lamas e rodas ultraleves. Fonte: https://www.exoticsbrazil.com.br/censo/#mclaren-senna-lm
+- McLaren Senna LM: 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Pintura Gulf, em azul e laranja, com o número 41, escapamento de titânio, recortes aerodinâmicos nos para-lamas e rodas ultraleves OZ de porca central. Fonte: https://www.exoticsbrazil.com.br/censo/#mclaren-senna-lm
 - Mercedes-Benz AMG C63 S Edition 1 (W205): 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Exemplar único no Brasil, configurado na cor Selenite Grey Magno. Fonte: https://www.exoticsbrazil.com.br/censo/#mercedes-benz-amg-c63-s-edition-1-w205
 - Mercedes-Benz AMG C63S E Performance F1 Edition (W206): 39 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Alpine Grey (39). Fonte: https://www.exoticsbrazil.com.br/censo/#mercedes-benz-amg-c63s-e-performance-f1-edition-w206
 - Mercedes-Benz AMG G63 Grand Edition (W463): 16 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Night Black Magno (16). Fonte: https://www.exoticsbrazil.com.br/censo/#mercedes-benz-amg-g63-grand-edition-w463
@@ -726,6 +726,41 @@ Unidades no Brasil confirmadas pela apuração do Exotics Brazil (@exoticsbrazil
 - Como fotógrafos e spotters colaboram com o acervo do Exotics Brazil? Pelo Direct do @exoticsbrazil, com a foto em boa resolução, a cidade e a arroba de quem fotografou. Toda foto publicada leva o crédito do autor na legenda, inclusive quando o flagra chega repassado por outra página.
 
 ## Revista Exotics Brazil, texto integral
+
+### McLaren Senna LM no Brasil: a única unidade do país veste o azul e laranja da Gulf
+
+https://www.exoticsbrazil.com.br/revista/mclaren-senna-lm-gulf-mogi-guacu/ · Flagras · por Pedro Ponchio · publicado em 15 de dezembro de 2026
+Feita em 2020 para os 25 anos da vitória do McLaren F1 GTR em Le Mans, a Senna LM de 825cv apareceu num box do Velocitta com o número 41 que a Gulf levou ao pódio de 1997
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), existe 1 McLaren Senna LM no Brasil, dentro de uma família Senna de 12 carros no país. A unidade, com pintura Gulf azul e laranja e o número 41, foi fotografada em dezembro de 2026 num box do Autódromo Velocitta, em Mogi Guaçu, SP.
+
+## Uma Senna LM no box do Velocitta
+
+A única McLaren Senna LM do Brasil apareceu com as duas portas diedrais erguidas dentro de um box do Autódromo Velocitta, em Mogi Guaçu, no interior paulista. Azul claro com laranja, o número 41 no capô e na porta, a Union Jack ao lado e o "powered by McLaren" escrito na lateral, ela parecia ter saído de um grid dos anos 90 direto para o concreto do pit lane.
+
+Quem chegava perto descobria que a pintura continua por dentro. As conchas de carbono dos bancos vêm forradas de alcântara azul, com LM bordado nos encostos e nas proteções dos cintos de quatro pontos, a soleira de carbono traz LM gravado, e o topo do volante leva uma marcação azul e laranja no lugar da faixa de centro.
+
+## O que muda da McLaren Senna para a Senna LM?
+
+Muda o fôlego e muda a roupa. A Senna de série já usa o V8 4.0 biturbo de 800cv, preso a um monocoque de carbono e a uma aerodinâmica ativa que gera até 800 kg de downforce. Na LM o mesmo V8 sobe para 825cv (814 hp), número igual ao da Senna GTR de pista, com os 800 Nm de torque mantidos, o que dá 81,6 kgfm.
+
+O desenho das rodas é a parte que mais denuncia a homenagem. A LM troca as rodas da Senna por rodas OZ de porca central em estilo retrô, inspiradas nas do McLaren F1 LM de 1995, e nesta unidade elas saem em laranja, calçando Pirelli P Zero Trofeo R. As ponteiras do escape quádruplo saem em dourado acetinado, e o resto do pacote fica na decoração, nos bordados e nos detalhes de cabine. A homologação continua de rua, a mesma da Senna.
+
+## A história por trás das duas letras
+
+LM é Le Mans. Em 1995 o McLaren F1 GTR, na primeira participação do carro, venceu as 24 Horas no geral, e a Senna LM foi feita em 2020 para os 25 anos daquela vitória, pela McLaren Special Operations com participação da Lanzante, a equipe britânica ligada ao carro vencedor. As fontes divergem sobre o total produzido, entre 20 e 35 unidades, e todas concordam em cinco destinadas aos Estados Unidos.
+
+A pintura conta um capítulo à parte. O F1 GTR vencedor de 1995, o número 59, corria nas cores da Ueno Clinic. O azul e laranja da Gulf estava em outro carro da mesma prova, o número 24, que terminou em quarto com o brasileiro Maurizio Sandro Sala dividindo o volante com Ray Bellm e Mark Blundell. Dois anos depois, na evolução Longtail, o F1 GTR número 41 da Gulf Team Davidoff terminou em segundo no geral em Le Mans, e é esse mesmo 41 que aparece no capô desta Senna LM.
+
+As cores da Gulf já tinham virado sinônimo de Le Mans muito antes da McLaren. O Ford GT40 venceu as 24 Horas de 1968 e 1969 nessa pintura, e o filme Le Mans, de 1971, colocou Steve McQueen ao volante de um Porsche 917 azul e laranja, imagem que fixou a combinação na cabeça de gerações de entusiastas.
+
+## Quantas McLaren Senna existem no Brasil?
+
+Doze, somando as três versões. Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), existe 1 McLaren Senna LM no país, esta, ao lado de 1 Senna GTR, em Papaya Spark com Blue Carbon, e de 10 Senna de rua, uma de cada cor, menos a Volcano Yellow, que tem duas. A chegada da primeira Senna ao país e a explicação de por que algumas têm três escapes e outras dois estão em Chegou uma McLaren Senna no Brasil! Fica ou vai embora? e em Você sabe porque algumas McLaren Senna têm três escapes e outras dois?.
+
+Para um modelo de tiragem tão curta, ter a Senna de rua, a GTR de pista e a LM no mesmo país é raro fora da Europa e dos Estados Unidos. E entre todas, a única que carrega o azul e laranja da Gulf é esta, que estava parada num box do interior paulista com as portas para o alto.
+
+Ficha técnica do McLaren Senna LM, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.0 V8 biturbo; Potência: 825cv; Torque: 81,6 kgfm; 0-100km/h: 2,8s (Senna de série); Vel. Máxima: 340km/h (Senna de série); Peso (a seco): 1.198kg (Senna de série); Tração: Traseira; Câmbio: SSG de 7 marchas; Pintura: Gulf, azul e laranja, número 41; Produção: 2020 (entre 20 e 35 unidades, conforme a fonte); Peso/Potência: 1,45kg/cv.
 
 ### Hyundai Elantra N paraguaio em Foz do Iguaçu, o esportivo da Hyundai que o Brasil não conhece
 
