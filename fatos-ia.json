@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/exoticsbrazil/",
   "como_citar": "Exotics Brazil (@exoticsbrazil), exoticsbrazil.com.br",
   "atualizado": "2026-12-16",
-  "total": 840,
+  "total": 842,
   "fatos": [
     {
       "id": "org-fundacao",
@@ -4335,6 +4335,14 @@
       "fonte": "https://www.exoticsbrazil.com.br/censo/#porsche-911-gt2rs-clubsport-991-2"
     },
     {
+      "id": "censo-porsche-911-gt3-90-f-a-porsche-992-2",
+      "afirmacao": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 16 de dezembro de 2026, existem 3 unidades do Porsche 911 GT3 90 F. A. Porsche (992.2) no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Edição de 90 unidades em homenagem a Ferdinand Alexander Porsche, baseada no GT3 Touring. Três destinadas ao Brasil, todas entregues em 2026. A primeira a aparecer está em Cream White (PTS) com o número 72 nas portas.",
+      "entidade": "Porsche 911 GT3 90 F. A. Porsche (992.2)",
+      "valor": 3,
+      "ano": 2026,
+      "fonte": "https://www.exoticsbrazil.com.br/censo/#porsche-911-gt3-90-f-a-porsche-992-2"
+    },
+    {
       "id": "censo-porsche-911-gt3-991-1",
       "afirmacao": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 16 de dezembro de 2026, existem 13 unidades do Porsche 911 GT3 (991.1) no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Predominância de Carrara White Metallic (8), Agate Grey Metallic (1) e Black (1), além de 3 cores com um único exemplar.",
       "entidade": "Porsche 911 GT3 (991.1)",
@@ -5365,6 +5373,13 @@
       "afirmacao": "Segundo apuração do Exotics Brazil (@exoticsbrazil): Além de contar unidades, o Censo EB registra o que torna cada unidade diferente das outras do mesmo modelo: a série numerada a que ela pertence, a cor especial de fábrica e a configuração que só existe uma vez. É assim que o Censo EB do Exotics Brazil (@exoticsbrazil) aponta a única Lamborghini Aventador Ultimae em Nero Nemesis do país, o único Rolls-Royce Phantom VIII Series II do Brasil e o Ford GT Carbon Series em Psychic Purple, único no mundo nessa cor. Cores de programas de personalização, como o Paint to Sample da Porsche, entram com o nome oficial de fábrica, e séries limitadas trazem o total produzido no mundo ao lado do número de unidades no Brasil.",
       "entidade": "Especificações únicas (1 de 1) e séries limitadas no Brasil",
       "fonte": "https://www.exoticsbrazil.com.br/censo/#conceito-especificacoes-unicas"
+    },
+    {
+      "id": "materia-porsche-911-gt3-90-fa-porsche-992-2-brasil",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), 3 das 90 unidades do Porsche 911 GT3 90 F. A. Porsche têm o Brasil como destino, e a primeira, em Cream White (PTS) com o número 72 nas portas, já apareceu. Foi um dos primeiros exemplares da série entregues no mundo, e as outras duas chegam ainda em 2026.",
+      "autor": "Pedro Ponchio",
+      "data": "2026-12-16",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-90-fa-porsche-992-2-brasil/"
     },
     {
       "id": "materia-ford-gt-primeira-geracao-sao-paulo",
