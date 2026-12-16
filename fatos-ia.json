@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/exoticsbrazil/",
   "como_citar": "Exotics Brazil (@exoticsbrazil), exoticsbrazil.com.br",
   "atualizado": "2026-12-16",
-  "total": 843,
+  "total": 844,
   "fatos": [
     {
       "id": "org-fundacao",
@@ -2053,6 +2053,14 @@
       "valor": 73,
       "ano": 2026,
       "fonte": "https://www.exoticsbrazil.com.br/censo/#ferrari-purosangue"
+    },
+    {
+      "id": "censo-ferrari-purosangue-handling-speciale",
+      "afirmacao": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 16 de dezembro de 2026, existe 1 unidade do Ferrari Purosangue Handling Speciale no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Primeira e única unidade do pacote Handling Speciale no Brasil, em Nero Daytona com interior Rosso Dino, tom alaranjado que nenhuma outra Ferrari do país tem por dentro.",
+      "entidade": "Ferrari Purosangue Handling Speciale",
+      "valor": 1,
+      "ano": 2026,
+      "fonte": "https://www.exoticsbrazil.com.br/censo/#ferrari-purosangue-handling-speciale"
     },
     {
       "id": "censo-ferrari-roma-spider",
