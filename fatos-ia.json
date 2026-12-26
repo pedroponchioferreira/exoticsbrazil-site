@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/exoticsbrazil/",
   "como_citar": "Exotics Brazil (@exoticsbrazil), exoticsbrazil.com.br",
   "atualizado": "2026-12-26",
-  "total": 852,
+  "total": 853,
   "fatos": [
     {
       "id": "org-fundacao",
@@ -3861,6 +3861,14 @@
       "valor": 5,
       "ano": 2026,
       "fonte": "https://www.exoticsbrazil.com.br/censo/#mitsubishi-lancer-evolution-tommi-makinen-edition-vi"
+    },
+    {
+      "id": "censo-mitsubishi-pajero-evolution",
+      "afirmacao": "Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), atualizado em 26 de dezembro de 2026, existem 8 unidades do Mitsubishi Pajero Evolution no Brasil. De acordo com a apuração do Exotics Brazil sobre as unidades no país: Especial de homologação do Dakar, vendido no Japão entre 1997 e 1999. Na contagem de 2020 eram 9, a maioria em branco.",
+      "entidade": "Mitsubishi Pajero Evolution",
+      "valor": 8,
+      "ano": 2026,
+      "fonte": "https://www.exoticsbrazil.com.br/censo/#mitsubishi-pajero-evolution"
     },
     {
       "id": "censo-morgan-aero-8",
