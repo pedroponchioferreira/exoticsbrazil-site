@@ -2494,7 +2494,7 @@
 <figure class="border-2 border-ink bg-black">
   <button type="button" class="galeria-foto relative block w-full cursor-zoom-in bg-black" data-indice="9" aria-label="Ampliar foto: Mitsubishi Pajero Evolution V55W visto de trás sendo abastecido num posto de São Paulo">
     <img src="https://www.exoticsbrazil.com.br/assets/img/carros/mitsubishi-pajero-evolution-sao-paulo-exotics-brazil.jpg" width="1999" height="1500" alt="Mitsubishi Pajero Evolution V55W visto de trás sendo abastecido num posto de São Paulo" loading="lazy" class="foto-carro">
-    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true">🔍 Toque para ampliar</span>
+    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true"><svg class="mr-1.5 inline-block h-3.5 w-3.5 align-[-2px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>Toque para ampliar</span>
   </button>
   <figcaption class="bg-paper px-4 py-3 font-display text-xs font-semibold uppercase leading-relaxed tracking-[0.12em] text-zinc-600">Mitsubishi Pajero Evolution · São Paulo, SP · 📷 <a href="https://www.instagram.com/photosbybacon/" target="_blank" rel="noopener">@photosbybacon</a></figcaption>
 </figure>
@@ -2502,7 +2502,7 @@
 <figure class="border-2 border-ink bg-black">
   <button type="button" class="galeria-foto relative block w-full cursor-zoom-in bg-black" data-indice="10" aria-label="Ampliar foto: Traseira do Mitsubishi Pajero Evolution V55W com capa de estepe do Jurassic Park e aerofólios duplos, em São Paulo">
     <img src="https://www.exoticsbrazil.com.br/assets/img/carros/mitsubishi-pajero-evolution-sao-paulo-exotics-brazil-9.jpg" width="2000" height="1500" alt="Traseira do Mitsubishi Pajero Evolution V55W com capa de estepe do Jurassic Park e aerofólios duplos, em São Paulo" loading="lazy" class="foto-carro">
-    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true">🔍 Toque para ampliar</span>
+    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true"><svg class="mr-1.5 inline-block h-3.5 w-3.5 align-[-2px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>Toque para ampliar</span>
   </button>
   <figcaption class="bg-paper px-4 py-3 font-display text-xs font-semibold uppercase leading-relaxed tracking-[0.12em] text-zinc-600">Mitsubishi Pajero Evolution · São Paulo, SP · 📷 <a href="https://www.instagram.com/photosbybacon/" target="_blank" rel="noopener">@photosbybacon</a></figcaption>
 </figure>
@@ -2511,7 +2511,7 @@
 <figure class="border-2 border-ink bg-black">
   <button type="button" class="galeria-foto relative block w-full cursor-zoom-in bg-black" data-indice="11" aria-label="Ampliar foto: Lateral dianteira do Mitsubishi Pajero Evolution V55W com para-lama alargado, entradas de ar e roda de liga">
     <img src="https://www.exoticsbrazil.com.br/assets/img/carros/mitsubishi-pajero-evolution-sao-paulo-exotics-brazil-4.jpg" width="1999" height="1500" alt="Lateral dianteira do Mitsubishi Pajero Evolution V55W com para-lama alargado, entradas de ar e roda de liga" loading="lazy" class="foto-carro">
-    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true">🔍 Toque para ampliar</span>
+    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true"><svg class="mr-1.5 inline-block h-3.5 w-3.5 align-[-2px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>Toque para ampliar</span>
   </button>
   <figcaption class="bg-paper px-4 py-3 font-display text-xs font-semibold uppercase leading-relaxed tracking-[0.12em] text-zinc-600">Mitsubishi Pajero Evolution · São Paulo, SP · 📷 <a href="https://www.instagram.com/photosbybacon/" target="_blank" rel="noopener">@photosbybacon</a></figcaption>
 </figure>
@@ -2519,7 +2519,7 @@
 <figure class="border-2 border-ink bg-black">
   <button type="button" class="galeria-foto relative block w-full cursor-zoom-in bg-black" data-indice="12" aria-label="Ampliar foto: Frente do Mitsubishi Pajero Evolution V55W com grade MIVEC, faróis redondos e letreiro Evolution no para-choque">
     <img src="https://www.exoticsbrazil.com.br/assets/img/carros/mitsubishi-pajero-evolution-sao-paulo-exotics-brazil-3.jpg" width="1999" height="1500" alt="Frente do Mitsubishi Pajero Evolution V55W com grade MIVEC, faróis redondos e letreiro Evolution no para-choque" loading="lazy" class="foto-carro">
-    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true">🔍 Toque para ampliar</span>
+    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true"><svg class="mr-1.5 inline-block h-3.5 w-3.5 align-[-2px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>Toque para ampliar</span>
   </button>
   <figcaption class="bg-paper px-4 py-3 font-display text-xs font-semibold uppercase leading-relaxed tracking-[0.12em] text-zinc-600">Mitsubishi Pajero Evolution · São Paulo, SP · 📷 <a href="https://www.instagram.com/photosbybacon/" target="_blank" rel="noopener">@photosbybacon</a></figcaption>
 </figure>
@@ -2528,17 +2528,17 @@
 <figure class="border-2 border-ink bg-black">
   <button type="button" class="galeria-foto relative block w-full cursor-zoom-in bg-black" data-indice="13" aria-label="Ampliar foto: Mitsubishi Pajero Evolution V55W em vista traseira de três quartos com para-barros vermelhos, em São Paulo">
     <img src="https://www.exoticsbrazil.com.br/assets/img/carros/mitsubishi-pajero-evolution-sao-paulo-exotics-brazil-8.jpg" width="1999" height="1500" alt="Mitsubishi Pajero Evolution V55W em vista traseira de três quartos com para-barros vermelhos, em São Paulo" loading="lazy" class="foto-carro">
-    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true">🔍 Toque para ampliar</span>
+    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true"><svg class="mr-1.5 inline-block h-3.5 w-3.5 align-[-2px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>Toque para ampliar</span>
   </button>
   <figcaption class="bg-paper px-4 py-3 font-display text-xs font-semibold uppercase leading-relaxed tracking-[0.12em] text-zinc-600">Mitsubishi Pajero Evolution · São Paulo, SP · 📷 <a href="https://www.instagram.com/photosbybacon/" target="_blank" rel="noopener">@photosbybacon</a></figcaption>
 </figure>
 <p>O resultado veio no deserto. A Mitsubishi venceu o Dakar de 1998 com o Pajero, numa história de vitórias da marca no rali que atravessou duas décadas. Nos mercados em que o Pajero se chama Montero, o carro ficou conhecido como Montero Evolution, nome com que ele aparece até no game Forza.</p>
 <h2>Existe Pajero Evolution no Brasil?</h2>
-<p>Existe, e este flagra de São Paulo prova. O modelo ainda não tem linha no <a href="https://www.exoticsbrazil.com.br/censo/">Censo EB</a>, então a contagem de unidades no país segue aberta. Com pouco mais de 2.500 unidades feitas para o mercado japonês, cada uma que aparece por aqui para quem passa. Ele faz companhia, entre os utilitários de pegada esportiva que já passaram pela Revista, ao <a href="https://www.exoticsbrazil.com.br/revista/ford-bronco-raptor-sao-paulo-importacao-independente/">Ford Bronco Raptor de importação independente</a>.</p>
+<p>Existe, e este flagra de São Paulo prova. O <a href="https://www.exoticsbrazil.com.br/censo/#mitsubishi-pajero-evolution">Censo EB</a> conta 8 unidades do modelo no país. Com pouco mais de 2.500 unidades feitas para o mercado japonês, cada uma que aparece por aqui para quem passa. Ele faz companhia, entre os utilitários de pegada esportiva que já passaram pela Revista, ao <a href="https://www.exoticsbrazil.com.br/revista/ford-bronco-raptor-sao-paulo-importacao-independente/">Ford Bronco Raptor de importação independente</a>.</p>
 <figure class="border-2 border-ink bg-black">
   <button type="button" class="galeria-foto relative block w-full cursor-zoom-in bg-black" data-indice="14" aria-label="Ampliar foto: Mitsubishi Pajero Evolution V55W em vista dianteira de três quartos saindo de um posto em São Paulo">
     <img src="https://www.exoticsbrazil.com.br/assets/img/carros/mitsubishi-pajero-evolution-sao-paulo-exotics-brazil-6.jpg" width="2000" height="1500" alt="Mitsubishi Pajero Evolution V55W em vista dianteira de três quartos saindo de um posto em São Paulo" loading="lazy" class="foto-carro">
-    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true">🔍 Toque para ampliar</span>
+    <span class="selo-ampliar-eb pointer-events-none absolute bottom-3 right-3 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-[0.14em]" aria-hidden="true"><svg class="mr-1.5 inline-block h-3.5 w-3.5 align-[-2px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>Toque para ampliar</span>
   </button>
   <figcaption class="bg-paper px-4 py-3 font-display text-xs font-semibold uppercase leading-relaxed tracking-[0.12em] text-zinc-600">Mitsubishi Pajero Evolution · São Paulo, SP · 📷 <a href="https://www.instagram.com/photosbybacon/" target="_blank" rel="noopener">@photosbybacon</a></figcaption>
 </figure>
