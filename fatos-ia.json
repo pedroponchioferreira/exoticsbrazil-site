@@ -5483,11 +5483,11 @@
       "fonte": "https://www.exoticsbrazil.com.br/revista/aston-martin-db7-itu/"
     },
     {
-      "id": "materia-ford-gt-carbon-series-sao-paulo-primeiro-do-brasil",
-      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 3 unidades do Ford GT Carbon Series, e esta, cinza com acentos laranja, foi a primeira a chegar ao país. A segunda geração do GT somou cerca de 1.350 carros no mundo, montados à mão pela Multimatic no Canadá.",
+      "id": "materia-gmc-typhoon-sao-paulo",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um GMC Typhoon preto, uma das 4.697 unidades fabricadas entre 1992 e 1993, foi flagrado em São Paulo, SP. O modelo nunca foi vendido oficialmente no Brasil e combina V6 4.3 turbo de 280cv com tração integral.",
       "autor": "Pedro Ponchio",
       "data": "2026-12-14",
-      "fonte": "https://www.exoticsbrazil.com.br/revista/ford-gt-carbon-series-sao-paulo-primeiro-do-brasil/"
+      "fonte": "https://www.exoticsbrazil.com.br/revista/gmc-typhoon-sao-paulo/"
     },
     {
       "id": "materia-ferrari-f80-azul-porto-alegre",
@@ -5504,11 +5504,11 @@
       "fonte": "https://www.exoticsbrazil.com.br/revista/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre/"
     },
     {
-      "id": "materia-gmc-typhoon-sao-paulo",
-      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um GMC Typhoon preto, uma das 4.697 unidades fabricadas entre 1992 e 1993, foi flagrado em São Paulo, SP. O modelo nunca foi vendido oficialmente no Brasil e combina V6 4.3 turbo de 280cv com tração integral.",
+      "id": "materia-ford-gt-carbon-series-sao-paulo-primeiro-do-brasil",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 3 unidades do Ford GT Carbon Series, e esta, cinza com acentos laranja, foi a primeira a chegar ao país. A segunda geração do GT somou cerca de 1.350 carros no mundo, montados à mão pela Multimatic no Canadá.",
       "autor": "Pedro Ponchio",
       "data": "2026-12-14",
-      "fonte": "https://www.exoticsbrazil.com.br/revista/gmc-typhoon-sao-paulo/"
+      "fonte": "https://www.exoticsbrazil.com.br/revista/ford-gt-carbon-series-sao-paulo-primeiro-do-brasil/"
     },
     {
       "id": "materia-porsche-911-gt3-sc-992-2-street-style-piracicaba",
@@ -5546,18 +5546,18 @@
       "fonte": "https://www.exoticsbrazil.com.br/revista/ford-f150-shelby-off-road-buenos-aires/"
     },
     {
-      "id": "materia-bmw-m4-f82-liberty-walk-sao-paulo",
-      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), este BMW M4 Coupé F82 azul é a única M4 com kit Liberty Walk da América Latina. A unidade foi flagrada num posto de São Paulo com o kit LB-WORKS completo, de para-lamas largos presos por rebites à vista.",
-      "autor": "Pedro Ponchio",
-      "data": "2026-12-13",
-      "fonte": "https://www.exoticsbrazil.com.br/revista/bmw-m4-f82-liberty-walk-sao-paulo/"
-    },
-    {
       "id": "materia-porsche-911-turbo-996-aracariguama",
       "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 46 Porsche 911 Turbo cupês da primeira fase do 996, só 6 deles azuis. Uma dessas unidades apareceu numa manhã de domingo no km 53 da Castello Branco, em Araçariguama, SP.",
       "autor": "Pedro Ponchio",
       "data": "2026-12-13",
       "fonte": "https://www.exoticsbrazil.com.br/revista/porsche-911-turbo-996-aracariguama/"
+    },
+    {
+      "id": "materia-bmw-m4-f82-liberty-walk-sao-paulo",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), este BMW M4 Coupé F82 azul é a única M4 com kit Liberty Walk da América Latina. A unidade foi flagrada num posto de São Paulo com o kit LB-WORKS completo, de para-lamas largos presos por rebites à vista.",
+      "autor": "Pedro Ponchio",
+      "data": "2026-12-13",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/bmw-m4-f82-liberty-walk-sao-paulo/"
     },
     {
       "id": "materia-porsche-911-gt2-997-midnight-blue-sao-paulo",
@@ -5812,6 +5812,13 @@
       "fonte": "https://www.exoticsbrazil.com.br/revista/porsche-911-carrera-rs-993-preto-sao-paulo/"
     },
     {
+      "id": "materia-mercedes-amg-s-63-e-performance-w223-sao-jose-do-rio-preto",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Mercedes-AMG S 63 E Performance branco flagrado em São José do Rio Preto, SP, é o Classe S que manteve o V8 4.0 biturbo de 612 cv e somou um motor elétrico no eixo traseiro, chegando a 802 cv combinados e 145,8 kgfm de torque.",
+      "autor": "Pedro Ponchio",
+      "data": "2026-11-29",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/mercedes-amg-s-63-e-performance-w223-sao-jose-do-rio-preto/"
+    },
+    {
       "id": "materia-porsche-911-carrera-rs-993-1000-miglia-sao-paulo",
       "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um Porsche 911 Carrera (993) de fábrica com visual de tributo ao Carrera RS, com o número 80 da 1000 Miglia Experience USA Florida 2025, foi flagrado em São Paulo sobre um guincho, importado recentemente dos Estados Unidos. O Censo EB registra 1 Carrera RS (993) original no país, na cor preta.",
       "autor": "Pedro Ponchio",
@@ -5824,13 +5831,6 @@
       "autor": "Pedro Ponchio",
       "data": "2026-11-29",
       "fonte": "https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo/"
-    },
-    {
-      "id": "materia-mercedes-amg-s-63-e-performance-w223-sao-jose-do-rio-preto",
-      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Mercedes-AMG S 63 E Performance branco flagrado em São José do Rio Preto, SP, é o Classe S que manteve o V8 4.0 biturbo de 612 cv e somou um motor elétrico no eixo traseiro, chegando a 802 cv combinados e 145,8 kgfm de torque.",
-      "autor": "Pedro Ponchio",
-      "data": "2026-11-29",
-      "fonte": "https://www.exoticsbrazil.com.br/revista/mercedes-amg-s-63-e-performance-w223-sao-jose-do-rio-preto/"
     },
     {
       "id": "materia-chevrolet-corvette-zr1-c6-sao-paulo",
