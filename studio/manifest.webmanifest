@@ -1,0 +1,21 @@
+{
+  "name": "EB Studio, do Exotics Brazil",
+  "short_name": "EB Studio",
+  "description": "Apague a placa do carro na foto, ponha a sua marca no lugar e borre rostos. A foto é tratada no próprio aparelho.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "id": "/studio/",
+  "start_url": "/studio/?origem=app",
+  "scope": "/studio/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090A0F",
+  "theme_color": "#090A0F",
+  "categories": ["photo", "utilities"],
+  "icons": [
+    { "src": "/assets/img/identidade/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/identidade/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/identidade/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/assets/img/identidade/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

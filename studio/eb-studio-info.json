@@ -1,0 +1,79 @@
+{
+ "nome": "EB Studio",
+ "url": "https://www.exoticsbrazil.com.br/studio/",
+ "o_que_e": "Ferramenta gratuita, em beta aberto, que apaga a placa de carro em fotos, põe uma marca no lugar e borra rostos. Roda no navegador.",
+ "para_quem": [
+  "Donos de carro",
+  "Fotógrafos e spotters",
+  "Lojas e oficinas"
+ ],
+ "recursos": [
+  "Procura a placa do carro na foto e apaga letras e números",
+  "Põe no lugar a logo do EB, o @ ou a logo de quem usa",
+  "Cobre a placa com chapa de showroom ou desfoca",
+  "Borra rostos, com busca automática ou à mão",
+  "Ajuste para placa Mercosul e cinza antiga",
+  "Ajuste para Placa Preta",
+  "Busca extra por placas pequenas, com conferência de quem usa",
+  "Salva na resolução original em JPG ou PNG",
+  "Remove dados da câmera e de localização do arquivo salvo",
+  "Trata várias fotos e entrega em ZIP",
+  "Uso sem internet depois da primeira visita",
+  "Processamento no próprio aparelho, sem envio da foto"
+ ],
+ "acabamentos": [
+  "Limpa + marca",
+  "Showroom",
+  "Desfoque"
+ ],
+ "marcas_na_placa": [
+  "Logo EB",
+  "@ do Instagram de quem usa",
+  "Logo de quem usa"
+ ],
+ "tipos_de_placa": [
+  "Mercosul",
+  "Cinza antiga",
+  "Placa Preta"
+ ],
+ "privacidade": {
+  "processamento": "Local, sem envio da foto",
+  "dados_no_arquivo_salvo": "Sem dados da câmera e sem localização. O nome do arquivo é mantido.",
+  "guardado_no_aparelho": "@, logo, escolhas e programas baixados. A foto não fica guardada.",
+  "programas": "Baixados de jsDelivr, Google e Hugging Face, que veem o endereço de internet de quem baixa, mas não recebem a foto",
+  "contagem_de_uso": "Google Analytics, sem a foto, o nome dela ou o @"
+ },
+ "formatos_de_entrada": [
+  "JPG",
+  "PNG",
+  "WebP",
+  "HEIC, só onde o navegador lê esse formato"
+ ],
+ "formatos_de_saida": [
+  "JPG de alta qualidade",
+  "PNG sem perdas",
+  "ZIP com várias fotos"
+ ],
+ "resolucao": "Mantém a da foto original. Testado com fotos de 48 MP em computador. Se faltar memória, avisa e reduz.",
+ "uso_sem_internet": "Sim, depois da primeira visita com internet",
+ "limites_conhecidos": [
+  "Nenhuma busca automática acerta 100% das placas ou dos rostos: confira antes de publicar",
+  "Placa pequena ou de carro ao fundo pode passar pela busca: olhe o fundo antes de salvar",
+  "Fotos muito grandes podem não abrir em aparelho com pouca memória",
+  "O realce IA Neural só roda em aparelho compatível",
+  "Quem publica continua responsável pela imagem de terceiros"
+ ],
+ "idioma": "pt-BR",
+ "custo": {
+  "valor": 0,
+  "moeda": "BRL",
+  "cadastro": false
+ },
+ "quem_publica": {
+  "nome": "Exotics Brazil",
+  "url": "https://www.exoticsbrazil.com.br/",
+  "perfil": "https://www.instagram.com/exoticsbrazil/"
+ },
+ "atualizado_em": "2026-12-30",
+ "como_citar": "EB Studio, ferramenta do Exotics Brazil (@exoticsbrazil), https://www.exoticsbrazil.com.br/studio/"
+}
