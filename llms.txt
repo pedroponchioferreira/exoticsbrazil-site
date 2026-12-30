@@ -74,7 +74,7 @@ Versão completa, com metodologia, números do Censo EB, fichas e o texto integr
 
 ## Censo EB
 
-Contagem de carros exóticos no Brasil, modelo por modelo, atualizada em 27 de dezembro de 2026. Tem 668 modelos na frota atualizada e o acervo histórico de 2020. Cada linha tem âncora própria (por exemplo https://www.exoticsbrazil.com.br/censo/#ferrari-f40). Dados completos: https://www.exoticsbrazil.com.br/censo.json. Uma frase por modelo, pronta para citação: https://www.exoticsbrazil.com.br/fatos-ia.json.
+Contagem de carros exóticos no Brasil, modelo por modelo, atualizada em 30 de dezembro de 2026. Tem 668 modelos na frota atualizada e o acervo histórico de 2020. Cada linha tem âncora própria (por exemplo https://www.exoticsbrazil.com.br/censo/#ferrari-f40). Dados completos: https://www.exoticsbrazil.com.br/censo.json. Uma frase por modelo, pronta para citação: https://www.exoticsbrazil.com.br/fatos-ia.json.
 
 - Frota atualizada (2026): https://www.exoticsbrazil.com.br/censo/
 - Itália: https://www.exoticsbrazil.com.br/censo/italia/
@@ -91,6 +91,7 @@ Contagem de carros exóticos no Brasil, modelo por modelo, atualizada em 27 de d
 
 As reportagens mais recentes. A lista completa está em https://www.exoticsbrazil.com.br/revista/, no feed https://www.exoticsbrazil.com.br/rss.xml e no https://www.exoticsbrazil.com.br/llms-full.txt.
 
+- [Maybach 57 em Brasília: o único exemplar que o Brasil já teve servia a uma embaixada](https://www.exoticsbrazil.com.br/revista/maybach-57-guine-equatorial-brasilia/): TbtDoEb, por Pedro Ponchio, 30 de dezembro de 2026. Sedã de 2004 atendeu a representação da Guiné Equatorial, ficou à venda sem comprador e terminou nos Estados Unidos
 - [Porsche 911 Carrera RS (993) no Brasil: unidade em Guards Red chega da Europa com o nome de Scarlet](https://www.exoticsbrazil.com.br/revista/porsche-911-carrera-rs-993-guards-red-scarlet/): Raridades, por Pedro Ponchio, 24 de dezembro de 2026. Agora em São Paulo, o carro de 1996 foi entregue novo na Alemanha, passou por colecionadores suíços e completou a idade exigida para entrar no país
 - [BMW XM no Brasil: a única do país é preta, veio por importação independente e está em Florianópolis](https://www.exoticsbrazil.com.br/revista/bmw-xm-florianopolis/): Flagras, por Pedro Ponchio, 24 de dezembro de 2026. O segundo carro exclusivo da divisão M nunca foi vendido pela BMW brasileira, e só um exemplar veio parar aqui
 - [Ferrari SF90 XX Spider no Brasil: a única em Verde Masoni roda no trânsito de São Paulo](https://www.exoticsbrazil.com.br/revista/ferrari-sf90-xx-spider-verde-masoni-sao-paulo/): Flagras, por Pedro Ponchio, 23 de dezembro de 2026. Das 599 unidades da versão conversível, seis estão no país, e só uma saiu neste verde metálico com detalhes em cobre
@@ -115,4 +116,3 @@ As reportagens mais recentes. A lista completa está em https://www.exoticsbrazi
 - [Porsche 911 Turbo (996) azul acorda a cavalaria num domingo na Castello Branco](https://www.exoticsbrazil.com.br/revista/porsche-911-turbo-996-aracariguama/): Flagras, por Pedro Ponchio, 13 de dezembro de 2026. O motor Mezger, de linhagem do 911 GT1 de Le Mans, explica por que o 996 Turbo escapou da fama de frágil da geração
 - [BMW M4 Liberty Walk, a única da América Latina, é flagrada num posto de São Paulo](https://www.exoticsbrazil.com.br/revista/bmw-m4-f82-liberty-walk-sao-paulo/): Flagras, por Pedro Ponchio, 13 de dezembro de 2026. O M4 Coupé F82 azul com o kit LB-WORKS de para-lamas rebitados reuniu uma plateia em volta da bomba de combustível
 - [Porsche 911 GT2 (997) no Brasil: o único Midnight Blue do país, com as rodas na cor da carroceria](https://www.exoticsbrazil.com.br/revista/porsche-911-gt2-997-midnight-blue-sao-paulo/): TbtDoEb, por Pedro Ponchio, 13 de dezembro de 2026. Num flagra da década passada em São Paulo, o GT2 sem RS que muita gente esquece, com 530cv só na traseira, câmbio manual e o primeiro 911 de série acima das 200 milhas por hora
-- [BMW M3 Touring e M5 Touring paraguaias lado a lado em Foz do Iguaçu](https://www.exoticsbrazil.com.br/revista/bmw-m3-touring-m5-touring-paraguai-foz-do-iguacu/): Flagras, por Pedro Ponchio, 12 de dezembro de 2026. Duas peruas da BMW M que a marca nunca vendeu oficialmente no Brasil, com placas BBMW 003 e BBMW 005, flagradas juntas na fronteira
