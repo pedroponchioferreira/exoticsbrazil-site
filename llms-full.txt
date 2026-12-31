@@ -332,6 +332,7 @@ Unidades no Brasil confirmadas pela apuração do Exotics Brazil (@exoticsbrazil
 - Ford Mustang Shelby GT500 Super Snake (S197.2): 2 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Frota nacional composta por 1 Black e 1 Torch Red. Fonte: https://www.exoticsbrazil.com.br/censo/#ford-mustang-shelby-gt500-super-snake-s197-2
 - Ford Mustang Shelby Super Snake (S650): 4 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Frota nacional composta por 2 Race Red e 2 Rapid Red Metallic. Fonte: https://www.exoticsbrazil.com.br/censo/#ford-mustang-shelby-super-snake-s650
 - Ford Thunderbird (11th gen): 5 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Frota nacional composta por 1 Ceramic White, 1 Evening Black, 1 Merlot, 1 Robins Egg Blue e 1 Silver Birch. Fonte: https://www.exoticsbrazil.com.br/censo/#ford-thunderbird-11th-gen
+- Gemballa GTR 550 Evo: 1 unidade no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Exemplar único no Brasil, feito sobre o Porsche 911 Turbo (996), em Guards Red com interior caramelo. Veio da Suécia, com potência declarada de 1.053cv, tração traseira e câmbio sequencial. Fonte: https://www.exoticsbrazil.com.br/censo/#gemballa-gtr-550-evo
 - GMC Syclone: 9 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Black (9). Fonte: https://www.exoticsbrazil.com.br/censo/#gmc-syclone
 - Honda Civic Type R (FL5): 289 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Predominância de Racing Blue Pearl (95), Rallye Red (86) e Championship White (58). Fonte: https://www.exoticsbrazil.com.br/censo/#honda-civic-type-r-fl5
 - Hyundai Veloster Turbo: 3 unidades no Brasil, segundo o Censo EB do Exotics Brazil (@exoticsbrazil). Versão com motor turbo do cupê de três portas da Hyundai. Fonte: https://www.exoticsbrazil.com.br/censo/#hyundai-veloster-turbo
@@ -733,12 +734,12 @@ Unidades no Brasil confirmadas pela apuração do Exotics Brazil (@exoticsbrazil
 
 ## Revista Exotics Brazil, texto integral
 
-### Gemballa GTR 550 Evo, o Porsche 911 Turbo de 1.053cv que chegou ao Brasil
+### O único Gemballa GTR 550 Evo do Brasil é um Porsche 911 Turbo de 1.053cv vindo da Suécia
 
 https://www.exoticsbrazil.com.br/revista/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo/ · Raridades · por Pedro Ponchio · publicado em 31 de dezembro de 2026
 O 996 vermelho veio da Suécia, trocou a tração integral pela traseira e é declarado com quase o dobro da potência que carrega no nome
 
-Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), chegou ao Brasil em dezembro de 2026 um Gemballa GTR 550 Evo, feito sobre o Porsche 911 Turbo da geração 996. O carro veio da Suécia, tem potência declarada de 1.053cv, tração traseira e câmbio sequencial.
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), chegou ao Brasil em dezembro de 2026 o único Gemballa GTR 550 Evo do país, feito sobre o Porsche 911 Turbo da geração 996. O carro veio da Suécia, tem potência declarada de 1.053cv, tração traseira e câmbio sequencial.
 
 Poucos carros explicam tão bem o começo dos anos 2000 quanto um 911 Turbo que passou pela Gemballa. O exemplar que acaba de desembarcar no Brasil, fotografado em São Paulo, é vermelho por fora, caramelo por dentro e carrega o nome da preparadora vazado na traseira. Ele veio da Suécia, onde foi entregue novo, e o suporte de placa da loja sueca que o vendeu ainda está no lugar.
 
@@ -770,7 +771,9 @@ A preparadora também entrou na memória de quem não tinha idade para dirigir. 
 
 ## Um 996 diferente dos que já estavam por aqui
 
-O Brasil já tem outros 911 Turbo dessa geração, e a contagem de 2020 registrava 46 cupês da primeira fase. Um deles, azul, apareceu na Revista depois de ser fotografado em Araçariguama, e a comparação entre os dois mostra o tamanho da transformação. A contagem de carros da Gemballa no país ainda não foi fechada, e este exemplar entra no levantamento assim que ela for confirmada.
+O Brasil já tem outros 911 Turbo dessa geração, e a contagem de 2020 registrava 46 cupês da primeira fase. Um deles, azul, apareceu na Revista depois de ser fotografado em Araçariguama, e a comparação entre os dois mostra o tamanho da transformação.
+
+O GTR 550 Evo vermelho é o único desta versão no Brasil. A assinatura da casa, porém, já era conhecida por aqui. O país tem outros carros com preparação da Gemballa, entre eles ao menos um Porsche Cayenne, e o recém-chegado se soma a esse grupo.
 
 A chegada também aquece uma rivalidade antiga entre as casas alemãs que trabalham sobre o 911. De um lado, a escola mais contida da RUF, que o país conhece pelo RT Club. Do outro, uma Gemballa que nunca viu motivo para economizar em asa, em para-lama ou em potência.
 
@@ -1348,86 +1351,6 @@ Aqui não há mistério. O Censo do Exotics Brazil registra três Ford GT Carbon
 
 Ficha técnica do Ford GT Carbon Series, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 3.5 V6 biturbo; Potência: 660cv; Torque: 76,1 kgfm; 0-100km/h: 3,0s; Vel. Máxima: 348km/h; Peso: 1.367kg (a seco); Tração: traseira; Câmbio: dupla embreagem 7v; Produção: 2019–2022; Peso/Potência: 2,07kg/cv.
 
-### GMC Typhoon em São Paulo: o SUV turbo de 1992 que inventou o utilitário esportivo
-
-https://www.exoticsbrazil.com.br/revista/gmc-typhoon-sao-paulo/ · Flagras · por Pedro Ponchio · publicado em 14 de dezembro de 2026
-Uma das 4.697 unidades do Typhoon, o Jimmy de duas portas com V6 turbo e tração integral que fazia 0 a 60 milhas em 5,3 segundos, foi flagrada pelo @carsbysfs em São Paulo.
-
-Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um GMC Typhoon preto, uma das 4.697 unidades fabricadas entre 1992 e 1993, foi flagrado em São Paulo, SP. O modelo nunca foi vendido oficialmente no Brasil e combina V6 4.3 turbo de 280cv com tração integral.
-
-Antes de existir Urus, Cayenne Turbo ou X5 M, a GMC já tinha respondido a pergunta que a indústria inteira faria duas décadas depois. Em 1992 ela pegou o Jimmy de duas portas, um utilitário de família bem comum nas garagens americanas, e entregou nele uma receita de esportivo: V6 turbo, tração integral e acerto de suspensão próprio. O resultado foi o GMC Typhoon, e uma unidade preta foi flagrada pelo @carsbysfs rodando por São Paulo.
-
-## A crônica do flagra
-
-Num carro de 1992 nada assusta à primeira vista. A carroceria é quadrada, o rack de teto continua lá e o para-brisa tem a altura de utilitário de verdade. Quem conhece repara nos detalhes. A grade preta com o logo GMC em vermelho, os adesivos Typhoon na lateral e na tampa traseira e as rodas originais de alumínio com a calotinha da marca entregam que essa não é uma Blazer qualquer.
-
-O detalhe que mais conta sobre essa unidade está no chão. Os pneus são Toyo R888R, um pneu de pista homologado para a rua, escolha de quem usa o carro como ele foi pensado e não só como peça de coleção.
-
-## A engenharia: um V6 de picape que virou arma
-
-O coração do Typhoon é o 4.3 V6 da família LB4, o mesmo bloco que a GM usava em picapes e utilitários, só que reconstruído por dentro com pistões próprios, coletores próprios e um turbo com intercooler. O resultado oficial era de 280 hp, lançados na ficha como 280cv pelo padrão da casa para carro americano, e 350 lb-ft de torque, cerca de 48,4 kgfm, que aparecem logo no começo do giro.
-
-Tanto torque num utilitário alto pedia uma solução para não virar fumaça de pneu. A GMC montou tração integral permanente, com a maior parte da força indo para o eixo traseiro, e um câmbio automático de 4 marchas reforçado. É por isso que o Typhoon arranca sem patinar mesmo pesando cerca de 1.734kg na base americana, sem motorista.
-
-O teste da Car and Driver de 1992 mediu 5,3 segundos de 0 a 60 milhas por hora (cerca de 96km/h), número de esportivo de verdade naquele começo de anos 90. A velocidade máxima era limitada eletronicamente em 124 milhas por hora, perto de 200km/h, uma prudência compreensível num carro de aerodinâmica de armário.
-
-## A história: a picape que envergonhou uma Ferrari
-
-O Typhoon é o irmão de um carro ainda mais improvável. Em 1991 a GMC lançou a Syclone, uma picape pequena com a mesma mecânica turbo e integral, e a Car and Driver colocou a picape lado a lado com uma Ferrari 348ts. A Syclone chegou primeiro às 60 milhas por hora, e a reportagem virou lenda entre os entusiastas.
-
-A GMC aproveitou a fama e levou a receita para o Jimmy no ano seguinte, agora com banco traseiro e espaço para a família. Foram 2.497 Typhoon em 1992 e 2.200 em 1993, um total de 4.697 unidades, e a linha acabou ali. A ideia de um utilitário que anda como esportivo só voltou com força anos depois, pelas mãos de marcas que hoje dominam o segmento.
-
-Na cultura pop o Typhoon ganhou nova geração de fãs pelos games. O 1992 GMC Typhoon chegou ao Forza Horizon 5 no pacote Upgrade Heroes, ao lado da Syclone de 1991.
-
-## O Typhoon no Brasil
-
-A GM nunca vendeu essa geração do Jimmy no Brasil. A nossa Blazer chegou só em 1995, já com outra carroceria e sem nenhuma versão parecida com o Typhoon, então toda unidade que roda por aqui veio por importação independente. O Typhoon ainda não tem linha própria no Censo EB, e o flagra de São Paulo abre o registro do modelo no portal.
-
-No universo dos americanos de alto desempenho do Censo, a companhia do Typhoon é de outra família, como o Corvette ZR1 C7 de Balneário Camboriú e o Ford Bronco Raptor de São Paulo, também trazido de fora.
-
-Ficha técnica do GMC Typhoon, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.3 V6 turbo com intercooler; Potência: 280cv; Torque: 48,4 kgfm; 0-96km/h: 5,3s (Car and Driver, 1992); Velocidade máxima: 200km/h (limitada); Peso: 1.734kg (base americana, sem motorista); Tração: integral; Câmbio: automático de 4 marchas; Produção: 1992–1993 (4.697 unidades); Peso/Potência: 6,19kg/cv.
-
-### Ferrari Purosangue no Brasil em Rosso F1-75 Opaco, o vermelho fosco do carro de F1 de 2022, é flagrada em Porto Alegre
-
-https://www.exoticsbrazil.com.br/revista/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre/ · Flagras · por Pedro Ponchio · publicado em 14 de dezembro de 2026
-A cor saiu do monoposto que celebrou os 75 anos da Ferrari, e no V12 aspirado de 725cv a Purosangue guarda o que a Scuderia tem de mais tradicional
-
-Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 73 Ferrari Purosangue em 29 cores diferentes. Uma delas foi flagrada em Porto Alegre, RS, em Rosso F1-75 Opaco, o vermelho fosco tirado do carro de Fórmula 1 da Scuderia na temporada de 2022.
-
-Uma Ferrari Purosangue em vermelho fosco foi flagrada em Porto Alegre, e a cor é o assunto. Ela se chama Rosso F1-75 Opaco e saiu direto do carro com que a Scuderia Ferrari disputou o Mundial de Fórmula 1 de 2022. Debaixo dela continua o motor que fez a fama do modelo, um V12 6.5 aspirado de 725cv.
-
-## Um vermelho de pista numa garagem subterrânea
-
-O flagra do @lmcarspotter aconteceu num estacionamento subterrâneo da capital gaúcha, sob luz fria, tubulação aparente e faixas de pedestre pintadas no chão. É o tipo de luz que achata qualquer pintura, e mesmo assim o vermelho dessa Purosangue segurou a cena.
-
-O motivo está no acabamento. Sem verniz brilhante, a carroceria quase não devolve reflexo do teto da garagem, e quem desenha o carro é a luz batendo nos volumes. Nas fotos o capô longo vai do vermelho vivo ao vinho conforme a curva da lata, e o difusor em fibra de carbono, os arcos de roda escuros e as pinças amarelas fazem o contraste de tudo o que ainda brilha.
-
-## De onde vem a Rosso F1-75 Opaco?
-
-Do pit lane. F1-75 foi o nome do monoposto da Ferrari na temporada de 2022, escolhido para marcar os 75 anos da primeira Ferrari, a 125 S de 1947. Em março daquele ano a fábrica liberou a mesma cor para os carros de rua, numa versão mais escura que o Rosso Corsa clássico e com acabamento acetinado no lugar do brilho.
-
-A estreia do carro de corrida ajudou a cor a ganhar fama. No Grande Prêmio do Bahrein, primeira etapa de 2022, Charles Leclerc venceu com Carlos Sainz em segundo, e por algumas semanas a torcida acreditou que o título voltaria a Maranello. O campeonato terminou com Max Verstappen e a Red Bull, mas o F1-75 ficou na memória de quem acompanhou aquele começo de temporada, e de quem pilotou o carro no jogo F1 22, que trazia o grid daquele ano.
-
-## Como funciona a pintura fosca, e o que ela cobra do dono
-
-Tinta fosca trabalha ao contrário da brilhante. O verniz tem uma textura microscópica que espalha a luz em várias direções em vez de refleti-la de volta, e é isso que tira o efeito de espelho e deixa o tom mais denso. O preço aparece na manutenção, porque acabamento fosco não aceita polimento, cera comum nem lavagem automática de rolo, e qualquer brilho que surja na superfície vira mancha difícil de desfazer.
-
-As fotos não permitem dizer se a unidade saiu assim da fábrica ou se recebeu película, já que as duas soluções existem no mercado. O que elas mostram é o conjunto de cor fosca com o carbono brilhante, uma combinação que valoriza as superfícies largas da Purosangue.
-
-## O V12 aspirado e a engenharia da Purosangue
-
-A Purosangue foi apresentada em setembro de 2022 como a primeira Ferrari de série com quatro portas e quatro lugares, e a fábrica sempre recusou a palavra SUV para ela. O motor é o V12 6.5 aspirado da família da 812, com 725cv a 7.750 rpm e 80% do torque já disponível a 2.100 rpm. Ele fica atrás do eixo dianteiro, e o câmbio de dupla embreagem de oito marchas mora atrás, junto do eixo traseiro, o que deixa a divisão de peso em 49:51.
-
-A peça mais curiosa é a suspensão ativa, com um motor elétrico de 48V em cada amortecedor, um sistema que dispensa a barra estabilizadora e controla a carroceria em curva. Essa eletricidade não move roda nenhuma, e a Purosangue segue sem qualquer hibridização, algo cada vez mais raro no segmento.
-
-## Quantas Ferrari Purosangue existem no Brasil?
-
-Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), são 73 unidades no país, numa frota espalhada por 29 cores, com Rosso Corsa (9), Nero Purosangue (7) e Nero Daytona (6) na frente e 14 cores com um único exemplar. É uma frota grande para uma Ferrari que a fábrica limita a cerca de 20% das entregas anuais, e mostra como o cliente brasileiro usa a Purosangue para personalizar. A contagem completa está na linha da Purosangue no Censo EB.
-
-Porto Alegre já tinha aparecido na Revista com outra Purosangue, ao lado de uma 812 GTS e do mesmo V12, na reportagem Ferrari Purosangue e 812 GTS são flagradas juntas em Porto Alegre. Fosca e com cor de Fórmula 1, a unidade desse flagra mostra outro lado do modelo.
-
-Ficha técnica do Ferrari Purosangue, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: V12 6.5L aspirado; Potência: 725cv; Torque: 73,0 kgfm; 0-100km/h: 3,3s; Velocidade máxima: >310km/h; Peso (a seco): 2.033kg; Tração: Integral; Câmbio: DCT 8 velocidades; Cor: Rosso F1-75 Opaco; Produção: 2022–presente; Peso/Potência: 2,80kg/cv.
-
 ### A primeira Ferrari F80 do Brasil, de 1.200cv, encara a garoa de Porto Alegre
 
 https://www.exoticsbrazil.com.br/revista/ferrari-f80-azul-porto-alegre/ · Flagras · por Pedro Ponchio · publicado em 14 de dezembro de 2026
@@ -1478,6 +1401,86 @@ Nas rodas de carbono, os pneus são Michelin Pilot Sport Cup 2. Atrás dos raios
 A produção é fechada em 799 unidades no mundo, e o Censo EB registra uma F80 no país, justamente esta unidade, configurada no Tailor Made em azul com carbono à mostra e flagrada também em São Paulo (veja a linha do modelo no Censo). Para comparar com a geração anterior, o Brasil tem quatro LaFerrari, três cupês e uma Aperta, todas reunidas na reportagem da LaFerrari Giallo Triplo Strato.
 
 Ficha técnica do Ferrari F80, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor (combustão): V6 3.0L biturbo; Potência (combustão): 900cv; Potência elétrica: 300cv; Potência combinada: 1.200cv; Torque (V6): 86,7 kgfm; 0-100km/h: 2,15s; Vel. Máxima: 350km/h; Peso (a seco): 1.525kg; Tração: Integral; Câmbio: DCT 8 velocidades; Produção: 2025–presente (799 unidades); Peso/Potência: 1,27kg/cv.
+
+### Ferrari Purosangue no Brasil em Rosso F1-75 Opaco, o vermelho fosco do carro de F1 de 2022, é flagrada em Porto Alegre
+
+https://www.exoticsbrazil.com.br/revista/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre/ · Flagras · por Pedro Ponchio · publicado em 14 de dezembro de 2026
+A cor saiu do monoposto que celebrou os 75 anos da Ferrari, e no V12 aspirado de 725cv a Purosangue guarda o que a Scuderia tem de mais tradicional
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 73 Ferrari Purosangue em 29 cores diferentes. Uma delas foi flagrada em Porto Alegre, RS, em Rosso F1-75 Opaco, o vermelho fosco tirado do carro de Fórmula 1 da Scuderia na temporada de 2022.
+
+Uma Ferrari Purosangue em vermelho fosco foi flagrada em Porto Alegre, e a cor é o assunto. Ela se chama Rosso F1-75 Opaco e saiu direto do carro com que a Scuderia Ferrari disputou o Mundial de Fórmula 1 de 2022. Debaixo dela continua o motor que fez a fama do modelo, um V12 6.5 aspirado de 725cv.
+
+## Um vermelho de pista numa garagem subterrânea
+
+O flagra do @lmcarspotter aconteceu num estacionamento subterrâneo da capital gaúcha, sob luz fria, tubulação aparente e faixas de pedestre pintadas no chão. É o tipo de luz que achata qualquer pintura, e mesmo assim o vermelho dessa Purosangue segurou a cena.
+
+O motivo está no acabamento. Sem verniz brilhante, a carroceria quase não devolve reflexo do teto da garagem, e quem desenha o carro é a luz batendo nos volumes. Nas fotos o capô longo vai do vermelho vivo ao vinho conforme a curva da lata, e o difusor em fibra de carbono, os arcos de roda escuros e as pinças amarelas fazem o contraste de tudo o que ainda brilha.
+
+## De onde vem a Rosso F1-75 Opaco?
+
+Do pit lane. F1-75 foi o nome do monoposto da Ferrari na temporada de 2022, escolhido para marcar os 75 anos da primeira Ferrari, a 125 S de 1947. Em março daquele ano a fábrica liberou a mesma cor para os carros de rua, numa versão mais escura que o Rosso Corsa clássico e com acabamento acetinado no lugar do brilho.
+
+A estreia do carro de corrida ajudou a cor a ganhar fama. No Grande Prêmio do Bahrein, primeira etapa de 2022, Charles Leclerc venceu com Carlos Sainz em segundo, e por algumas semanas a torcida acreditou que o título voltaria a Maranello. O campeonato terminou com Max Verstappen e a Red Bull, mas o F1-75 ficou na memória de quem acompanhou aquele começo de temporada, e de quem pilotou o carro no jogo F1 22, que trazia o grid daquele ano.
+
+## Como funciona a pintura fosca, e o que ela cobra do dono
+
+Tinta fosca trabalha ao contrário da brilhante. O verniz tem uma textura microscópica que espalha a luz em várias direções em vez de refleti-la de volta, e é isso que tira o efeito de espelho e deixa o tom mais denso. O preço aparece na manutenção, porque acabamento fosco não aceita polimento, cera comum nem lavagem automática de rolo, e qualquer brilho que surja na superfície vira mancha difícil de desfazer.
+
+As fotos não permitem dizer se a unidade saiu assim da fábrica ou se recebeu película, já que as duas soluções existem no mercado. O que elas mostram é o conjunto de cor fosca com o carbono brilhante, uma combinação que valoriza as superfícies largas da Purosangue.
+
+## O V12 aspirado e a engenharia da Purosangue
+
+A Purosangue foi apresentada em setembro de 2022 como a primeira Ferrari de série com quatro portas e quatro lugares, e a fábrica sempre recusou a palavra SUV para ela. O motor é o V12 6.5 aspirado da família da 812, com 725cv a 7.750 rpm e 80% do torque já disponível a 2.100 rpm. Ele fica atrás do eixo dianteiro, e o câmbio de dupla embreagem de oito marchas mora atrás, junto do eixo traseiro, o que deixa a divisão de peso em 49:51.
+
+A peça mais curiosa é a suspensão ativa, com um motor elétrico de 48V em cada amortecedor, um sistema que dispensa a barra estabilizadora e controla a carroceria em curva. Essa eletricidade não move roda nenhuma, e a Purosangue segue sem qualquer hibridização, algo cada vez mais raro no segmento.
+
+## Quantas Ferrari Purosangue existem no Brasil?
+
+Segundo o Censo EB do portal Exotics Brazil (@exoticsbrazil), são 73 unidades no país, numa frota espalhada por 29 cores, com Rosso Corsa (9), Nero Purosangue (7) e Nero Daytona (6) na frente e 14 cores com um único exemplar. É uma frota grande para uma Ferrari que a fábrica limita a cerca de 20% das entregas anuais, e mostra como o cliente brasileiro usa a Purosangue para personalizar. A contagem completa está na linha da Purosangue no Censo EB.
+
+Porto Alegre já tinha aparecido na Revista com outra Purosangue, ao lado de uma 812 GTS e do mesmo V12, na reportagem Ferrari Purosangue e 812 GTS são flagradas juntas em Porto Alegre. Fosca e com cor de Fórmula 1, a unidade desse flagra mostra outro lado do modelo.
+
+Ficha técnica do Ferrari Purosangue, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: V12 6.5L aspirado; Potência: 725cv; Torque: 73,0 kgfm; 0-100km/h: 3,3s; Velocidade máxima: >310km/h; Peso (a seco): 2.033kg; Tração: Integral; Câmbio: DCT 8 velocidades; Cor: Rosso F1-75 Opaco; Produção: 2022–presente; Peso/Potência: 2,80kg/cv.
+
+### GMC Typhoon em São Paulo: o SUV turbo de 1992 que inventou o utilitário esportivo
+
+https://www.exoticsbrazil.com.br/revista/gmc-typhoon-sao-paulo/ · Flagras · por Pedro Ponchio · publicado em 14 de dezembro de 2026
+Uma das 4.697 unidades do Typhoon, o Jimmy de duas portas com V6 turbo e tração integral que fazia 0 a 60 milhas em 5,3 segundos, foi flagrada pelo @carsbysfs em São Paulo.
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um GMC Typhoon preto, uma das 4.697 unidades fabricadas entre 1992 e 1993, foi flagrado em São Paulo, SP. O modelo nunca foi vendido oficialmente no Brasil e combina V6 4.3 turbo de 280cv com tração integral.
+
+Antes de existir Urus, Cayenne Turbo ou X5 M, a GMC já tinha respondido a pergunta que a indústria inteira faria duas décadas depois. Em 1992 ela pegou o Jimmy de duas portas, um utilitário de família bem comum nas garagens americanas, e entregou nele uma receita de esportivo: V6 turbo, tração integral e acerto de suspensão próprio. O resultado foi o GMC Typhoon, e uma unidade preta foi flagrada pelo @carsbysfs rodando por São Paulo.
+
+## A crônica do flagra
+
+Num carro de 1992 nada assusta à primeira vista. A carroceria é quadrada, o rack de teto continua lá e o para-brisa tem a altura de utilitário de verdade. Quem conhece repara nos detalhes. A grade preta com o logo GMC em vermelho, os adesivos Typhoon na lateral e na tampa traseira e as rodas originais de alumínio com a calotinha da marca entregam que essa não é uma Blazer qualquer.
+
+O detalhe que mais conta sobre essa unidade está no chão. Os pneus são Toyo R888R, um pneu de pista homologado para a rua, escolha de quem usa o carro como ele foi pensado e não só como peça de coleção.
+
+## A engenharia: um V6 de picape que virou arma
+
+O coração do Typhoon é o 4.3 V6 da família LB4, o mesmo bloco que a GM usava em picapes e utilitários, só que reconstruído por dentro com pistões próprios, coletores próprios e um turbo com intercooler. O resultado oficial era de 280 hp, lançados na ficha como 280cv pelo padrão da casa para carro americano, e 350 lb-ft de torque, cerca de 48,4 kgfm, que aparecem logo no começo do giro.
+
+Tanto torque num utilitário alto pedia uma solução para não virar fumaça de pneu. A GMC montou tração integral permanente, com a maior parte da força indo para o eixo traseiro, e um câmbio automático de 4 marchas reforçado. É por isso que o Typhoon arranca sem patinar mesmo pesando cerca de 1.734kg na base americana, sem motorista.
+
+O teste da Car and Driver de 1992 mediu 5,3 segundos de 0 a 60 milhas por hora (cerca de 96km/h), número de esportivo de verdade naquele começo de anos 90. A velocidade máxima era limitada eletronicamente em 124 milhas por hora, perto de 200km/h, uma prudência compreensível num carro de aerodinâmica de armário.
+
+## A história: a picape que envergonhou uma Ferrari
+
+O Typhoon é o irmão de um carro ainda mais improvável. Em 1991 a GMC lançou a Syclone, uma picape pequena com a mesma mecânica turbo e integral, e a Car and Driver colocou a picape lado a lado com uma Ferrari 348ts. A Syclone chegou primeiro às 60 milhas por hora, e a reportagem virou lenda entre os entusiastas.
+
+A GMC aproveitou a fama e levou a receita para o Jimmy no ano seguinte, agora com banco traseiro e espaço para a família. Foram 2.497 Typhoon em 1992 e 2.200 em 1993, um total de 4.697 unidades, e a linha acabou ali. A ideia de um utilitário que anda como esportivo só voltou com força anos depois, pelas mãos de marcas que hoje dominam o segmento.
+
+Na cultura pop o Typhoon ganhou nova geração de fãs pelos games. O 1992 GMC Typhoon chegou ao Forza Horizon 5 no pacote Upgrade Heroes, ao lado da Syclone de 1991.
+
+## O Typhoon no Brasil
+
+A GM nunca vendeu essa geração do Jimmy no Brasil. A nossa Blazer chegou só em 1995, já com outra carroceria e sem nenhuma versão parecida com o Typhoon, então toda unidade que roda por aqui veio por importação independente. O Typhoon ainda não tem linha própria no Censo EB, e o flagra de São Paulo abre o registro do modelo no portal.
+
+No universo dos americanos de alto desempenho do Censo, a companhia do Typhoon é de outra família, como o Corvette ZR1 C7 de Balneário Camboriú e o Ford Bronco Raptor de São Paulo, também trazido de fora.
+
+Ficha técnica do GMC Typhoon, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.3 V6 turbo com intercooler; Potência: 280cv; Torque: 48,4 kgfm; 0-96km/h: 5,3s (Car and Driver, 1992); Velocidade máxima: 200km/h (limitada); Peso: 1.734kg (base americana, sem motorista); Tração: integral; Câmbio: automático de 4 marchas; Produção: 1992–1993 (4.697 unidades); Peso/Potência: 6,19kg/cv.
 
 ### Porsche 911 GT3 S/C Street Style estreia nas ruas de Piracicaba, ainda sem placa e com a película de fábrica no emblema
 
@@ -1571,43 +1574,6 @@ O GT3 Touring da geração 992.2 ainda não tem contagem própria no Censo EB, q
 
 Ficha técnica do A escada da personalização Porsche, segundo a apuração do Exotics Brazil (@exoticsbrazil): Configurador: cores, couros e opcionais de catálogo, abertos a qualquer cliente; PTS: cor da carroceria escolhida numa lista de mais de 160 tons pré-aprovados; PTS Plus: cor criada a partir da amostra do cliente, com carroceria de teste pintada antes do pedido; Sonderwunsch: personalização de qualquer parte do carro com especialistas da fábrica, em três frentes.
 
-### Mercedes-Benz CL 63 AMG flagrado em São José do Rio Preto, um dos 18 do Brasil
-
-https://www.exoticsbrazil.com.br/revista/mercedes-cl63-amg-c216-sao-jose-do-rio-preto/ · Flagras · por Pedro Ponchio · publicado em 13 de dezembro de 2026
-O cupê de topo da Mercedes com o V8 6.2 aspirado M156, o motor que a AMG projetou inteiro em casa, parou diante de uma fachada de árvores de concreto no interior paulista
-
-Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 18 Mercedes-Benz CL 63 AMG da geração C216, e 12 deles são pretos. Esta unidade, da fase pré-facelift com o V8 6.2 aspirado de 525cv, foi flagrada em São José do Rio Preto, SP.
-
-Fim de tarde em São José do Rio Preto, e um cupê preto parado diante de uma fachada de concreto desenhada como uma floresta de galhos. O capô brilhante devolve os galhos como espelho, e quem olha com atenção encontra no para-lama o emblema que explica tudo, "6.3 AMG". É um Mercedes-Benz CL 63 AMG da geração C216, registrado por @speedriopreto.
-
-## O cupê de embaixador com coração de pista
-
-O Classe CL sempre ocupou o topo da gama de cupês da Mercedes, acima do SL na hierarquia de luxo. A geração C216, lançada em 2006, derivava do Classe S W221 e trazia colunas finas, vidros laterais sem moldura e um perfil longo que ficou entre os desenhos mais elegantes da marca na década.
-
-A unidade de Rio Preto é da fase pré-facelift, produzida até 2010. Os faróis sem as faixas de LED da reestilização e o emblema "6.3 AMG" no para-lama confirmam isso, porque a versão de 2010 em diante passou a usar o emblema "V8 BITURBO".
-
-## O M156 e o número que não fecha
-
-O emblema diz 6.3, mas o V8 M156 tem 6.208 cm³. A conta não fecha de propósito, porque o número é uma homenagem ao 300 SEL 6.3 de 1968, o sedã que inventou a ideia de Mercedes rápida ao colocar o V8 do 600 numa carroceria de Classe S.
-
-O M156 foi o primeiro motor projetado inteiro pela AMG em Affalterbach, sem partir de um bloco da Mercedes. É aspirado, entrega 525cv a 6.800 rpm e 64,2 kgfm a 5.200 rpm, e gira alto num tempo em que o mercado já caminhava para o turbo. Cada unidade era montada do começo ao fim por um único técnico, que assinava uma plaqueta sobre o motor. No CL ele trabalha com o câmbio automático de 7 marchas AMG SPEEDSHIFT e tração traseira, e leva o cupê de 0 a 100 km/h em 4,6 segundos, com a máxima limitada a 250 km/h. As saliências no capô, visíveis nas fotos, são a assinatura externa desse motor.
-
-Em 2010 a reestilização trocou o 6.2 aspirado pelo 5.5 biturbo M157, mais forte e mais econômico. Por isso o CL 63 pré-facelift virou o preferido de quem gosta de motor aspirado. O mesmo M156 equipou a C63 AMG Edition 507 flagrada em São Paulo.
-
-## A briga com o V10 da BMW
-
-O CL 63 chegou numa época em que as alemãs disputavam potência com motores aspirados. A BMW tinha o M6 E63, com um V10 5.0 de 507cv inspirado na Fórmula 1, e a AMG respondeu com 525cv e dois cilindros a menos. O V10 gira mais alto e grita mais, e o V8 da Mercedes entrega força desde baixo, que é o que um cupê de mais de 2 toneladas precisa no uso de todo dia.
-
-A sucessão do CL também conta a história. Em 2014 a Mercedes aposentou o nome e devolveu o cupê de topo à família Classe S, com o S Coupé, como o S65 Coupé flagrado em São Paulo.
-
-## Quantos existem no Brasil
-
-O Censo EB conta 18 Mercedes-Benz CL 63 AMG da geração C216 no Brasil, somando as duas fases, e o preto domina: 6 em Black e 6 em Obsidian Black Metallic, seguidos por 3 em Iridium Silver Metallic. O modelo saiu de linha há mais de uma década, e flagrar um deles na rua virou acontecimento.
-
-São José do Rio Preto já tinha aparecido no portal com outro Mercedes de topo, o S 63 E Performance W223. O CL 63 representa a geração anterior, quando o topo da AMG ainda era um V8 aspirado.
-
-Ficha técnica do Mercedes-Benz CL 63 AMG (C216, pré-facelift), segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: V8 6.2 aspirado (M156, 6.208 cm³); Potência: 525cv a 6.800 rpm; Torque: 64,2 kgfm a 5.200 rpm; 0-100 km/h: 4,6s; Velocidade máxima: 250 km/h (limitada); Peso: 2.085 kg; Tração: traseira; Câmbio: automático AMG SPEEDSHIFT 7G-TRONIC, 7 marchas; Produção: 2006–2010; Unidades no Brasil (C216): 18; Peso/Potência: 3,97kg/cv.
-
 ### Porsche 911 GT3 Touring (992.2) em Dark Sea Blue: PTS por fora e Sonderwunsch por dentro, em São Paulo
 
 https://www.exoticsbrazil.com.br/revista/porsche-pts-sonderwunsch-brasil-gt3-touring-dark-sea-blue/ · Flagras · por Pedro Ponchio · publicado em 13 de dezembro de 2026
@@ -1646,6 +1612,43 @@ A ideia nasceu em 2017, na geração 991.2, como o pacote Touring do GT3, oferec
 O GT3 com pacote Touring abriu pré-venda no Brasil por R$ 1.467.000 e ainda não tem contagem própria no Censo EB, que registra a geração anterior. A geração 992.2 do Touring já passou pela Revista em outras cores, como o Coffee Black de São Paulo, o Nordic Gold de Belo Horizonte, o Cream White de Brasília e os três Sonderwunsch apresentados pela Porsche Brasil. Entre eles, este Dark Sea Blue é o único com rodas douradas.
 
 Ficha técnica do Porsche 911 GT3 Touring (992.2), segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.0 H6 boxer aspirado; Potência: 510cv a 9.000 rpm; Torque: 45,9 kgfm; 0-100km/h: 3,9s (manual); Vel. Máxima: 313km/h (manual); Peso: 1.439kg; Tração: traseira; Câmbio: manual de 6 marchas; Cor: Dark Sea Blue (PTS); Interior: couro caramelo com tecido xadrez (Sonderwunsch); Produção: 2025–presente; Peso/Potência: 2,82kg/cv.
+
+### Mercedes-Benz CL 63 AMG flagrado em São José do Rio Preto, um dos 18 do Brasil
+
+https://www.exoticsbrazil.com.br/revista/mercedes-cl63-amg-c216-sao-jose-do-rio-preto/ · Flagras · por Pedro Ponchio · publicado em 13 de dezembro de 2026
+O cupê de topo da Mercedes com o V8 6.2 aspirado M156, o motor que a AMG projetou inteiro em casa, parou diante de uma fachada de árvores de concreto no interior paulista
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 18 Mercedes-Benz CL 63 AMG da geração C216, e 12 deles são pretos. Esta unidade, da fase pré-facelift com o V8 6.2 aspirado de 525cv, foi flagrada em São José do Rio Preto, SP.
+
+Fim de tarde em São José do Rio Preto, e um cupê preto parado diante de uma fachada de concreto desenhada como uma floresta de galhos. O capô brilhante devolve os galhos como espelho, e quem olha com atenção encontra no para-lama o emblema que explica tudo, "6.3 AMG". É um Mercedes-Benz CL 63 AMG da geração C216, registrado por @speedriopreto.
+
+## O cupê de embaixador com coração de pista
+
+O Classe CL sempre ocupou o topo da gama de cupês da Mercedes, acima do SL na hierarquia de luxo. A geração C216, lançada em 2006, derivava do Classe S W221 e trazia colunas finas, vidros laterais sem moldura e um perfil longo que ficou entre os desenhos mais elegantes da marca na década.
+
+A unidade de Rio Preto é da fase pré-facelift, produzida até 2010. Os faróis sem as faixas de LED da reestilização e o emblema "6.3 AMG" no para-lama confirmam isso, porque a versão de 2010 em diante passou a usar o emblema "V8 BITURBO".
+
+## O M156 e o número que não fecha
+
+O emblema diz 6.3, mas o V8 M156 tem 6.208 cm³. A conta não fecha de propósito, porque o número é uma homenagem ao 300 SEL 6.3 de 1968, o sedã que inventou a ideia de Mercedes rápida ao colocar o V8 do 600 numa carroceria de Classe S.
+
+O M156 foi o primeiro motor projetado inteiro pela AMG em Affalterbach, sem partir de um bloco da Mercedes. É aspirado, entrega 525cv a 6.800 rpm e 64,2 kgfm a 5.200 rpm, e gira alto num tempo em que o mercado já caminhava para o turbo. Cada unidade era montada do começo ao fim por um único técnico, que assinava uma plaqueta sobre o motor. No CL ele trabalha com o câmbio automático de 7 marchas AMG SPEEDSHIFT e tração traseira, e leva o cupê de 0 a 100 km/h em 4,6 segundos, com a máxima limitada a 250 km/h. As saliências no capô, visíveis nas fotos, são a assinatura externa desse motor.
+
+Em 2010 a reestilização trocou o 6.2 aspirado pelo 5.5 biturbo M157, mais forte e mais econômico. Por isso o CL 63 pré-facelift virou o preferido de quem gosta de motor aspirado. O mesmo M156 equipou a C63 AMG Edition 507 flagrada em São Paulo.
+
+## A briga com o V10 da BMW
+
+O CL 63 chegou numa época em que as alemãs disputavam potência com motores aspirados. A BMW tinha o M6 E63, com um V10 5.0 de 507cv inspirado na Fórmula 1, e a AMG respondeu com 525cv e dois cilindros a menos. O V10 gira mais alto e grita mais, e o V8 da Mercedes entrega força desde baixo, que é o que um cupê de mais de 2 toneladas precisa no uso de todo dia.
+
+A sucessão do CL também conta a história. Em 2014 a Mercedes aposentou o nome e devolveu o cupê de topo à família Classe S, com o S Coupé, como o S65 Coupé flagrado em São Paulo.
+
+## Quantos existem no Brasil
+
+O Censo EB conta 18 Mercedes-Benz CL 63 AMG da geração C216 no Brasil, somando as duas fases, e o preto domina: 6 em Black e 6 em Obsidian Black Metallic, seguidos por 3 em Iridium Silver Metallic. O modelo saiu de linha há mais de uma década, e flagrar um deles na rua virou acontecimento.
+
+São José do Rio Preto já tinha aparecido no portal com outro Mercedes de topo, o S 63 E Performance W223. O CL 63 representa a geração anterior, quando o topo da AMG ainda era um V8 aspirado.
+
+Ficha técnica do Mercedes-Benz CL 63 AMG (C216, pré-facelift), segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: V8 6.2 aspirado (M156, 6.208 cm³); Potência: 525cv a 6.800 rpm; Torque: 64,2 kgfm a 5.200 rpm; 0-100 km/h: 4,6s; Velocidade máxima: 250 km/h (limitada); Peso: 2.085 kg; Tração: traseira; Câmbio: automático AMG SPEEDSHIFT 7G-TRONIC, 7 marchas; Produção: 2006–2010; Unidades no Brasil (C216): 18; Peso/Potência: 3,97kg/cv.
 
 ### Ford F-150 Shelby Off-Road de 775cv sai do Brasil e é flagrada em Buenos Aires
 
@@ -3042,41 +3045,6 @@ Um Porsche 911 Carrera (993) prata montado como tributo ao RS, com os adesivos d
 
 Ficha técnica do Porsche 911 Carrera RS (993), segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 3.8 H6 aspirado, refrigerado a ar; Potência: 300cv; Torque: 36,2 kgfm; 0 a 100 km/h: de 5,0s a 5,2s, conforme a fonte; Velocidade máxima: 277 km/h; Peso: 1.280kg; Peso/Potência: 4,27kg/cv; Tração: traseira; Câmbio: manual de 6 marchas; Produção: 1995 a 1996 (1.014 unidades, segundo a fonte mais citada).
 
-### Porsche 911 GT3 RS (992.1) com Manthey Kit e adesivo de posto Ipiranga aparece no Porsche Fest, em São Paulo
-
-https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo/ · Eventos · por Pedro Ponchio · publicado em 29 de novembro de 2026
-Um GT3 RS com o kit aerodinâmico da Manthey, vendido nos Porsche Centers, ganhou a pintura de posto de combustível e roubou a atenção do Porsche Fest.
-
-Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um Porsche 911 GT3 RS (992.1) com Manthey Kit, adesivado com as cores e os logos da Ipiranga, foi fotografado no Porsche Fest 2026, em São Paulo. O kit mantém os 525cv do motor 4.0 aspirado e levou o carro a 6min45,389 na Nordschleife, quase quatro segundos abaixo do GT3 RS de série. O modelo soma 94 unidades no Censo EB.
-
-O Porsche Fest 2026 reuniu em São Paulo uma fila de Porsches de pista e de rua, e a Porsche Brasil convidou os dois admins da página. O Lucca Lage voltou de lá com uma sequência de fotos longa demais para caber num post só. Um dos carros do dia chegou com o ar de equipe de corrida: um Porsche 911 GT3 RS (992.1) com Manthey Kit, pintado de azul, amarelo e laranja, com os logos da Ipiranga na porta, no para-lama e no capô.
-
-## Um GT3 RS vestido de posto de gasolina
-
-A brincadeira, feita pelo proprietário, vem de um bordão conhecido da publicidade brasileira, em que o posto Ipiranga é a resposta para qualquer necessidade. Aqui a necessidade é um carro incrível para se divertir. A porta traz a frase "Completa pra mim", o capô leva o logo Ipimax Pro sobre uma colmeia laranja, e o resultado lembra um carro de uma equipe patrocinada de verdade, com a asa de carbono por cima.
-
-## O que o kit da Manthey faz no carro
-
-O Manthey Kit nasceu para melhorar a pressão aerodinâmica e a suspensão do GT3 RS, e nada nele mexe no motor. O 4.0 H6 aspirado segue com os mesmos 525cv e 47,4 kgfm de fábrica, e o ganho aparece em curva. O kit aumenta a carga aerodinâmica de cerca de 860 kg para mais de mil quilos a 285 km/h, sem aumento proporcional de arrasto.
-
-As fotos mostram o essencial. A asa traseira tem endplates grandes com o logo Manthey. As rodas dianteiras têm aletas duplas no para-choque, e as traseiras vêm tampadas por aerodiscos de carbono, que organizam o fluxo de ar em volta do pneu. O painel de carbono com aletas na tampa traseira completa o conjunto.
-
-## A casa de Meuspath e a volta na Nordschleife
-
-A Manthey-Racing foi fundada em 1996 por Olaf Manthey e fica em Meuspath, ao lado do circuito de Nürburgring. A equipe virou parceira de fábrica da Porsche nas pistas e venceu as 24 Horas de Nürburgring, e o kit leva essa experiência para a rua.
-
-A prova está na Nordschleife. Com o Manthey Kit, o GT3 RS 992.1 fez 6min45,389 com o piloto Jörg Bergmeister, com notário presente para homologar o tempo, quase quatro segundos abaixo do GT3 RS convencional. A volta ficou à frente do Corvette ZR1X de 1.250 hp, e mostra a tese da casa: o tempo cai pela aerodinâmica, com a potência intacta.
-
-O detalhe que mais surpreende é onde o kit se compra. A Manthey vende e instala o kit dentro dos Porsche Centers, e o carro mantém a garantia de fábrica. Quem sai da concessionária leva o pacote desenvolvido pela equipe vencedora das 24 Horas na mesma nota fiscal do carro.
-
-## O 992.1 no Censo EB
-
-O GT3 RS 992.1 é o mais numeroso dos GT3 RS no país. Segundo o Censo EB, são 94 unidades, mais do que todas as gerações anteriores somadas, que dão 60. O levantamento completo, geração por geração, está na reportagem sobre o GT3 RS rosa de São Paulo.
-
-O número de unidades com Manthey Kit no Brasil não foi confirmado, então esta é uma das 94 só se o kit já estiver contado lá, e a conta fica para a próxima atualização do Censo.
-
-Ficha técnica do Porsche 911 GT3 RS 992.1 Manthey Kit, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.0 H6 aspirado; Potência: 525cv; Torque: 47,4 kgfm; 0-100km/h: 3,2s; Vel. Máxima: 296km/h; Peso: 1.525kg; Tração: traseira; Câmbio: PDK de 7 marchas; Produção: 2022–2025; Peso/Potência: 2,90kg/cv; Nürburgring: 6min45,389 (Manthey Kit).
-
 ### Porsche 911 Carrera (993) Tributo RS da 1000 Miglia Experience Florida chega a São Paulo
 
 https://www.exoticsbrazil.com.br/revista/porsche-911-carrera-rs-993-1000-miglia-sao-paulo/ · Raridades · por Pedro Ponchio · publicado em 29 de novembro de 2026
@@ -3111,6 +3079,41 @@ O Censo EB registra 1 unidade do 911 Carrera RS (993) original no país, na cor 
 Ficha técnica do Porsche 911 Carrera (993), números de fábrica, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 3.6 H6 aspirado, refrigerado a ar; Potência: 272cv; Torque: 33,7 kgfm; 0 a 100 km/h: 5,6s; Velocidade máxima: 270 km/h; Peso: 1.390kg; Peso/Potência: 5,11kg/cv; Tração: traseira; Câmbio: manual de 6 marchas; Produção: 1993 a 1998.
 
 Ficha técnica do Esta unidade: Porsche 911 Carrera (993) Tributo RS, segundo a apuração do Exotics Brazil (@exoticsbrazil): Versão: Carrera de fábrica com visual de tributo ao Carrera RS; Ano: 1994, segundo a lista de inscritos; Chegada: importada dos Estados Unidos, segundo o post da casa que recebeu o carro; Prova: 1000 Miglia Experience USA Florida 2025, número 80, classe Classic; Rodas: três peças de aro polido; Freios: pinças vermelhas.
+
+### Porsche 911 GT3 RS (992.1) com Manthey Kit e adesivo de posto Ipiranga aparece no Porsche Fest, em São Paulo
+
+https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo/ · Eventos · por Pedro Ponchio · publicado em 29 de novembro de 2026
+Um GT3 RS com o kit aerodinâmico da Manthey, vendido nos Porsche Centers, ganhou a pintura de posto de combustível e roubou a atenção do Porsche Fest.
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), um Porsche 911 GT3 RS (992.1) com Manthey Kit, adesivado com as cores e os logos da Ipiranga, foi fotografado no Porsche Fest 2026, em São Paulo. O kit mantém os 525cv do motor 4.0 aspirado e levou o carro a 6min45,389 na Nordschleife, quase quatro segundos abaixo do GT3 RS de série. O modelo soma 94 unidades no Censo EB.
+
+O Porsche Fest 2026 reuniu em São Paulo uma fila de Porsches de pista e de rua, e a Porsche Brasil convidou os dois admins da página. O Lucca Lage voltou de lá com uma sequência de fotos longa demais para caber num post só. Um dos carros do dia chegou com o ar de equipe de corrida: um Porsche 911 GT3 RS (992.1) com Manthey Kit, pintado de azul, amarelo e laranja, com os logos da Ipiranga na porta, no para-lama e no capô.
+
+## Um GT3 RS vestido de posto de gasolina
+
+A brincadeira, feita pelo proprietário, vem de um bordão conhecido da publicidade brasileira, em que o posto Ipiranga é a resposta para qualquer necessidade. Aqui a necessidade é um carro incrível para se divertir. A porta traz a frase "Completa pra mim", o capô leva o logo Ipimax Pro sobre uma colmeia laranja, e o resultado lembra um carro de uma equipe patrocinada de verdade, com a asa de carbono por cima.
+
+## O que o kit da Manthey faz no carro
+
+O Manthey Kit nasceu para melhorar a pressão aerodinâmica e a suspensão do GT3 RS, e nada nele mexe no motor. O 4.0 H6 aspirado segue com os mesmos 525cv e 47,4 kgfm de fábrica, e o ganho aparece em curva. O kit aumenta a carga aerodinâmica de cerca de 860 kg para mais de mil quilos a 285 km/h, sem aumento proporcional de arrasto.
+
+As fotos mostram o essencial. A asa traseira tem endplates grandes com o logo Manthey. As rodas dianteiras têm aletas duplas no para-choque, e as traseiras vêm tampadas por aerodiscos de carbono, que organizam o fluxo de ar em volta do pneu. O painel de carbono com aletas na tampa traseira completa o conjunto.
+
+## A casa de Meuspath e a volta na Nordschleife
+
+A Manthey-Racing foi fundada em 1996 por Olaf Manthey e fica em Meuspath, ao lado do circuito de Nürburgring. A equipe virou parceira de fábrica da Porsche nas pistas e venceu as 24 Horas de Nürburgring, e o kit leva essa experiência para a rua.
+
+A prova está na Nordschleife. Com o Manthey Kit, o GT3 RS 992.1 fez 6min45,389 com o piloto Jörg Bergmeister, com notário presente para homologar o tempo, quase quatro segundos abaixo do GT3 RS convencional. A volta ficou à frente do Corvette ZR1X de 1.250 hp, e mostra a tese da casa: o tempo cai pela aerodinâmica, com a potência intacta.
+
+O detalhe que mais surpreende é onde o kit se compra. A Manthey vende e instala o kit dentro dos Porsche Centers, e o carro mantém a garantia de fábrica. Quem sai da concessionária leva o pacote desenvolvido pela equipe vencedora das 24 Horas na mesma nota fiscal do carro.
+
+## O 992.1 no Censo EB
+
+O GT3 RS 992.1 é o mais numeroso dos GT3 RS no país. Segundo o Censo EB, são 94 unidades, mais do que todas as gerações anteriores somadas, que dão 60. O levantamento completo, geração por geração, está na reportagem sobre o GT3 RS rosa de São Paulo.
+
+O número de unidades com Manthey Kit no Brasil não foi confirmado, então esta é uma das 94 só se o kit já estiver contado lá, e a conta fica para a próxima atualização do Censo.
+
+Ficha técnica do Porsche 911 GT3 RS 992.1 Manthey Kit, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.0 H6 aspirado; Potência: 525cv; Torque: 47,4 kgfm; 0-100km/h: 3,2s; Vel. Máxima: 296km/h; Peso: 1.525kg; Tração: traseira; Câmbio: PDK de 7 marchas; Produção: 2022–2025; Peso/Potência: 2,90kg/cv; Nürburgring: 6min45,389 (Manthey Kit).
 
 ### Mercedes-AMG S 63 E Performance, o Classe S de 802 cv que manteve o V8, aparece em São José do Rio Preto
 
@@ -5079,43 +5082,6 @@ O Censo EB conta 36 G63 AMG (W463), 16 G63 Grand Edition e 4 G63 4x4² no Brasil
 
 Ficha técnica do Mercedes-AMG G 63, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.0 V8 biturbo, com gerador de partida integrado (híbrido leve de 48V); Potência: 585cv (+20cv); Torque: 86,7 kgfm (+20,4 kgfm); 0 a 100 km/h: 4,4s; Velocidade máxima: 220km/h; Peso: 2.640kg; Tração: integral; Câmbio: automático de 9 marchas; Cor: Olive Metallic (G MANUFAKTUR); Produção: 2025–presente; Peso/Potência: 4,51kg/cv.
 
-### McLaren Artura Coupé em Lantana Purple é flagrada em Boa Vista, a capital mais ao norte do Brasil
-
-https://www.exoticsbrazil.com.br/revista/mclaren-artura-coupe-lantana-purple-boa-vista/ · Censo EB · por Pedro Ponchio · publicado em 5 de novembro de 2026
-Supercarro híbrido da McLaren aparece em Roraima, longe do eixo que concentra a maior parte dos flagras de exóticos no país.
-
-Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), uma McLaren Artura Coupé em Lantana Purple foi registrada em Boa Vista, capital de Roraima, fora do eixo São Paulo, Curitiba, Belo Horizonte e Brasília, onde se concentra a maior parte dos flagras de exóticos no país. A Artura é o primeiro supercarro híbrido de série da McLaren, com V6 3.0 biturbo e 680cv combinados na configuração de lançamento.
-
-Uma McLaren Artura Coupé em Lantana Purple foi flagrada em Boa Vista, capital de Roraima, pelas lentes do @topcars_bv. Os registros de exóticos no país se concentram em poucas cidades, e o flagra no extremo norte mostra que esse tipo de carro também roda fora do eixo mais conhecido.
-
-## O lugar do flagra
-
-Boa Vista fica a pouco menos de 3 graus do Equador e é a única capital brasileira inteira no hemisfério norte. A cidade nasceu de um concurso de projetos de 1944, vencido pelo engenheiro Darcy Aleixo, com avenidas em leque que partem do Centro Cívico. A BR-174 liga a capital a Manaus, a mais de 700 km, e atravessa uma reserva indígena onde o tráfego é fechado à noite, das 18h às 6h, para a maioria dos veículos.
-
-Nas fotos, a Artura aparece de portas diedrais abertas diante de uma parede de ripas de madeira, com palmeiras e uma obra em andamento ao fundo. O roxo contra o verde da vegetação faz da cena um retrato raro: um supercarro de série num lugar onde ele quase nunca aparece no feed.
-
-## O carro
-
-A Artura é o primeiro supercarro híbrido de série da McLaren, lançado em 2021. O conjunto combina um V6 3.0 biturbo de 585cv com um motor elétrico de 95cv, somando 680cv na configuração de lançamento, com câmbio de dupla embreagem de 8 marchas e tração traseira. O sistema híbrido inteiro, com bateria, motor e cabeamento, pesa 130 kg. A McLaren elevou depois a potência combinada para 700cv por recalibração de software, e o ano da unidade registrada em Roraima não foi informado, por isso a ficha abaixo traz a configuração de lançamento.
-
-## Um V6 de 120 graus e um câmbio sem marcha a ré
-
-O V6 da Artura tem as bancadas de cilindros abertas em 120 graus, um ângulo bem maior que o habitual, que abre espaço para os dois turbos ficarem dentro do V e baixa o centro de gravidade do motor. O motor elétrico mora dentro da caixa de câmbio, e é ele quem faz o carro andar para trás: a transmissão de oito marchas não tem marcha a ré mecânica, porque o motor elétrico cumpre essa função, e a McLaren economizou peso e espaço com isso. A bateria de 7,4 kWh permite rodar só no modo elétrico por cerca de 31 km no ciclo europeu.
-
-Tudo isso se apoia na MCLA, a nova arquitetura de fibra de carbono da marca, que estreou na Artura e é fabricada pela própria McLaren em Sheffield, na Inglaterra. A obsessão pela leveza é a assinatura da casa, e ajuda a explicar por que o sistema híbrido inteiro pesa só 130 kg e o chicote elétrico usa 25% menos cabos que o do 720S.
-
-## A cor, e uma Artura roxa que já foi à televisão
-
-A unidade aparece em Lantana Purple, roxo carregado com o interior preto e detalhes alaranjados, pinças de freio laranja e rodas prata. O nome lembra a lantana, planta de flor conhecida no Brasil como camará.
-
-Uma Artura roxa já teve o seu momento de cultura pop. No sexto episódio da terceira temporada de Emily in Paris, da Netflix, exibido em 2022, a agência da protagonista lança na Provença uma Artura de edição especial em tom lavanda, criada para a série. O carro usado nas gravações era prata, envelopado de roxo para a cena.
-
-## A McLaren no Censo EB
-
-A Artura ainda não tem contagem confirmada no Censo EB, mas a McLaren já tem algumas das linhas mais disputadas do levantamento: dez McLaren Senna, além de uma Senna LM e uma Senna GTR, nove 765LT Coupé e oito MP4-12C, o modelo que abriu a fase moderna da marca em 2011. Em São Paulo, outra McLaren pintada fora do comum, a 750S Spider do programa Project Chromology, mostra até onde vai a personalização da marca.
-
-Ficha técnica do McLaren Artura Coupé, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 3.0 V6 biturbo; Potência de combustão: 585cv; Potência elétrica: 95cv; Potência combinada: 680cv; Torque: 73,4 kgfm; 0 a 100 km/h: 3,0s; Velocidade máxima: 330km/h; Peso: 1.498kg; Tração: traseira; Câmbio: SSG de 8 marchas; Cor: Lantana Purple; Produção: 2021–presente; Peso/Potência: 2,20kg/cv.
-
 ### Porsche 911 GT3 (992.2) dividido ao meio entre preto e amarelo aparece em showroom de São Paulo
 
 https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-992-2-dividido-preto-amarelo-sao-paulo/ · Porsche · por Pedro Ponchio · publicado em 5 de novembro de 2026
@@ -5152,6 +5118,43 @@ O preto e amarelo tem uma música própria. O rapper Wiz Khalifa lançou Black a
 O GT3 comum ainda não tem contagem fechada no Censo EB, mas o irmão mais radical tem. O GT3 RS da geração 992.1 soma 94 unidades no país, mais do que todas as gerações anteriores de GT3 RS juntas, como mostra a reportagem sobre o GT3 RS rosa flagrado em São Paulo ao lado de um GT4 RS. Numa frota que cresce desse jeito, a cor e a configuração viraram a forma mais segura de separar uma unidade da outra, e um GT3 dividido ao meio não se confunde com nenhum.
 
 Ficha técnica do Porsche 911 GT3 (992.2), segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.0 boxer de seis cilindros aspirado; Potência: 510cv; Torque: 45,9 kgfm; 0-100 km/h: 3,4s (PDK); Velocidade máxima: 311 km/h (PDK); Tração: traseira; Produção: 2025–presente.
+
+### McLaren Artura Coupé em Lantana Purple é flagrada em Boa Vista, a capital mais ao norte do Brasil
+
+https://www.exoticsbrazil.com.br/revista/mclaren-artura-coupe-lantana-purple-boa-vista/ · Censo EB · por Pedro Ponchio · publicado em 5 de novembro de 2026
+Supercarro híbrido da McLaren aparece em Roraima, longe do eixo que concentra a maior parte dos flagras de exóticos no país.
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), uma McLaren Artura Coupé em Lantana Purple foi registrada em Boa Vista, capital de Roraima, fora do eixo São Paulo, Curitiba, Belo Horizonte e Brasília, onde se concentra a maior parte dos flagras de exóticos no país. A Artura é o primeiro supercarro híbrido de série da McLaren, com V6 3.0 biturbo e 680cv combinados na configuração de lançamento.
+
+Uma McLaren Artura Coupé em Lantana Purple foi flagrada em Boa Vista, capital de Roraima, pelas lentes do @topcars_bv. Os registros de exóticos no país se concentram em poucas cidades, e o flagra no extremo norte mostra que esse tipo de carro também roda fora do eixo mais conhecido.
+
+## O lugar do flagra
+
+Boa Vista fica a pouco menos de 3 graus do Equador e é a única capital brasileira inteira no hemisfério norte. A cidade nasceu de um concurso de projetos de 1944, vencido pelo engenheiro Darcy Aleixo, com avenidas em leque que partem do Centro Cívico. A BR-174 liga a capital a Manaus, a mais de 700 km, e atravessa uma reserva indígena onde o tráfego é fechado à noite, das 18h às 6h, para a maioria dos veículos.
+
+Nas fotos, a Artura aparece de portas diedrais abertas diante de uma parede de ripas de madeira, com palmeiras e uma obra em andamento ao fundo. O roxo contra o verde da vegetação faz da cena um retrato raro: um supercarro de série num lugar onde ele quase nunca aparece no feed.
+
+## O carro
+
+A Artura é o primeiro supercarro híbrido de série da McLaren, lançado em 2021. O conjunto combina um V6 3.0 biturbo de 585cv com um motor elétrico de 95cv, somando 680cv na configuração de lançamento, com câmbio de dupla embreagem de 8 marchas e tração traseira. O sistema híbrido inteiro, com bateria, motor e cabeamento, pesa 130 kg. A McLaren elevou depois a potência combinada para 700cv por recalibração de software, e o ano da unidade registrada em Roraima não foi informado, por isso a ficha abaixo traz a configuração de lançamento.
+
+## Um V6 de 120 graus e um câmbio sem marcha a ré
+
+O V6 da Artura tem as bancadas de cilindros abertas em 120 graus, um ângulo bem maior que o habitual, que abre espaço para os dois turbos ficarem dentro do V e baixa o centro de gravidade do motor. O motor elétrico mora dentro da caixa de câmbio, e é ele quem faz o carro andar para trás: a transmissão de oito marchas não tem marcha a ré mecânica, porque o motor elétrico cumpre essa função, e a McLaren economizou peso e espaço com isso. A bateria de 7,4 kWh permite rodar só no modo elétrico por cerca de 31 km no ciclo europeu.
+
+Tudo isso se apoia na MCLA, a nova arquitetura de fibra de carbono da marca, que estreou na Artura e é fabricada pela própria McLaren em Sheffield, na Inglaterra. A obsessão pela leveza é a assinatura da casa, e ajuda a explicar por que o sistema híbrido inteiro pesa só 130 kg e o chicote elétrico usa 25% menos cabos que o do 720S.
+
+## A cor, e uma Artura roxa que já foi à televisão
+
+A unidade aparece em Lantana Purple, roxo carregado com o interior preto e detalhes alaranjados, pinças de freio laranja e rodas prata. O nome lembra a lantana, planta de flor conhecida no Brasil como camará.
+
+Uma Artura roxa já teve o seu momento de cultura pop. No sexto episódio da terceira temporada de Emily in Paris, da Netflix, exibido em 2022, a agência da protagonista lança na Provença uma Artura de edição especial em tom lavanda, criada para a série. O carro usado nas gravações era prata, envelopado de roxo para a cena.
+
+## A McLaren no Censo EB
+
+A Artura ainda não tem contagem confirmada no Censo EB, mas a McLaren já tem algumas das linhas mais disputadas do levantamento: dez McLaren Senna, além de uma Senna LM e uma Senna GTR, nove 765LT Coupé e oito MP4-12C, o modelo que abriu a fase moderna da marca em 2011. Em São Paulo, outra McLaren pintada fora do comum, a 750S Spider do programa Project Chromology, mostra até onde vai a personalização da marca.
+
+Ficha técnica do McLaren Artura Coupé, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 3.0 V6 biturbo; Potência de combustão: 585cv; Potência elétrica: 95cv; Potência combinada: 680cv; Torque: 73,4 kgfm; 0 a 100 km/h: 3,0s; Velocidade máxima: 330km/h; Peso: 1.498kg; Tração: traseira; Câmbio: SSG de 8 marchas; Cor: Lantana Purple; Produção: 2021–presente; Peso/Potência: 2,20kg/cv.
 
 ### Driver Experience Top Speed 2009: 208 carros rumo a Limeira e um Pagani Zonda que não ficou no Brasil
 
