@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.exoticsbrazil.com.br/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/censo/</loc>
@@ -50,11 +50,45 @@
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/imprensa/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/studio/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo-exotics-brazil-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo-exotics-brazil-10.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.exoticsbrazil.com.br/revista/maybach-57-guine-equatorial-brasilia/</loc>
@@ -550,6 +584,22 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/ford-gt-carbon-series-sao-paulo-primeiro-do-brasil/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-gt-carbon-series-sao-paulo-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-gt-carbon-series-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-gt-carbon-series-sao-paulo-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-gt-carbon-series-sao-paulo-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.exoticsbrazil.com.br/revista/gmc-typhoon-sao-paulo/</loc>
     <lastmod>2026-12-14</lastmod>
     <image:image>
@@ -557,6 +607,28 @@
     </image:image>
     <image:image>
       <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/gmc-typhoon-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre-exotics-brazil-6-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre-exotics-brazil-2-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre-exotics-brazil-3-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre-exotics-brazil-4-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre-exotics-brazil-5-2.jpg</image:loc>
     </image:image>
   </url>
   <url>
@@ -600,44 +672,6 @@
     </image:image>
     <image:image>
       <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-f80-tailor-made-exotics-brazil-8.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.exoticsbrazil.com.br/revista/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre-exotics-brazil-6-2.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre-exotics-brazil-7.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre-exotics-brazil-2-2.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre-exotics-brazil-3-2.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre-exotics-brazil-4-2.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ferrari-purosangue-rosso-f1-75-opaco-porto-alegre-exotics-brazil-5-2.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.exoticsbrazil.com.br/revista/ford-gt-carbon-series-sao-paulo-primeiro-do-brasil/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-gt-carbon-series-sao-paulo-exotics-brazil-5.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-gt-carbon-series-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-gt-carbon-series-sao-paulo-exotics-brazil-3-2.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/ford-gt-carbon-series-sao-paulo-exotics-brazil-4-2.jpg</image:loc>
     </image:image>
   </url>
   <url>
@@ -703,6 +737,31 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/mercedes-cl63-amg-c216-sao-jose-do-rio-preto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-pts-sonderwunsch-brasil-gt3-touring-dark-sea-blue/</loc>
     <lastmod>2026-12-13</lastmod>
     <image:image>
@@ -737,31 +796,6 @@
     </image:image>
     <image:image>
       <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-touring-992-2-dark-sea-blue-sonderwunsch-sao-paulo-exotics-brazil-2.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.exoticsbrazil.com.br/revista/mercedes-cl63-amg-c216-sao-jose-do-rio-preto/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil-2.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil-3.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil-4.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil-5.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil-6.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-cl63-amg-sao-jose-do-rio-preto-exotics-brazil-7.jpg</image:loc>
     </image:image>
   </url>
   <url>
@@ -808,19 +842,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-turbo-996-aracariguama/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-996-aracariguama-exotics-brazil.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-996-aracariguama-exotics-brazil-2.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-996-aracariguama-exotics-brazil-3.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.exoticsbrazil.com.br/revista/bmw-m4-f82-liberty-walk-sao-paulo/</loc>
     <lastmod>2026-12-13</lastmod>
     <image:image>
@@ -843,6 +864,19 @@
     </image:image>
     <image:image>
       <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/bmw-m4-liberty-walk-sao-paulo-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-turbo-996-aracariguama/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-996-aracariguama-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-996-aracariguama-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-turbo-996-aracariguama-exotics-brazil-3.jpg</image:loc>
     </image:image>
   </url>
   <url>
@@ -1887,86 +1921,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.exoticsbrazil.com.br/revista/mercedes-amg-s-63-e-performance-w223-sao-jose-do-rio-preto/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-2.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-3.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-4.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-5.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-6.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-7.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-8.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-9.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-10.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-11.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-12.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-13.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-14.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-15.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-16.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-carrera-rs-993-1000-miglia-sao-paulo/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-5-5.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-12.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-2-5.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-3-5.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-4-5.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-6-5.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-7-5.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-8-5.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo/</loc>
     <lastmod>2026-11-29</lastmod>
     <image:image>
@@ -2016,6 +1970,86 @@
     </image:image>
     <image:image>
       <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-rs-992-1-manthey-kit-ipiranga-sao-paulo-exotics-brazil-16-2.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-carrera-rs-993-1000-miglia-sao-paulo/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-5-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-2-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-3-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-4-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-6-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-7-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-carrera-rs-993-sao-paulo-exotics-brazil-8-5.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/mercedes-amg-s-63-e-performance-w223-sao-jose-do-rio-preto/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-9.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-12.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-13.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mercedes-amg-s63-e-performance-sao-jose-do-rio-preto-exotics-brazil-16.jpg</image:loc>
     </image:image>
   </url>
   <url>
@@ -3927,16 +3961,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-992-2-dividido-preto-amarelo-sao-paulo/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-992-2-sao-paulo-exotics-brazil-3.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-992-2-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.exoticsbrazil.com.br/revista/mclaren-artura-coupe-lantana-purple-boa-vista/</loc>
     <lastmod>2026-11-07</lastmod>
     <image:image>
@@ -3974,6 +3998,16 @@
     </image:image>
     <image:image>
       <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/mclaren-artura-coupe-lantana-purple-boa-vista-exotics-brazil-12-2.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-992-2-dividido-preto-amarelo-sao-paulo/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-992-2-sao-paulo-exotics-brazil-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.exoticsbrazil.com.br/assets/img/carros/porsche-911-gt3-992-2-sao-paulo-exotics-brazil-2-2.jpg</image:loc>
     </image:image>
   </url>
   <url>
