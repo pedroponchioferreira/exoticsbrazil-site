@@ -184,6 +184,9 @@
     .miniatura-eb.solido-eb { background: #090A0F; outline: 1px solid rgba(255, 255, 255, 0.08); outline-offset: -1px; }
     .miniatura-eb > img.foto-inteira-eb, .group:hover .miniatura-eb > img.foto-inteira-eb, .group:focus-visible .miniatura-eb > img.foto-inteira-eb { object-fit: contain; transform: none; }
     main [id] { scroll-margin-top: 5.5rem; }
+    /* Menu do celular rola por dentro: a barra é fixa, e sem isto o fim da lista ficava preso abaixo da tela.
+       A folga embaixo tira o último item de trás da barra de endereço flutuante do Safari. */
+    #menu-mobile { max-height: calc(100vh - 3.5rem); max-height: calc(100dvh - 3.5rem); overflow-y: auto; overscroll-behavior: contain; padding-bottom: calc(8rem + env(safe-area-inset-bottom, 0px)); }
     .item-beta-eb { color: #94A3B8; transition: color .2s; }
     .item-beta-eb:hover, .item-beta-eb:focus-visible, .item-beta-eb.is-ativo { color: #F8FAFC; }
     .selo-beta-eb { display: inline-block; margin-left: .3em; padding: .2em .4em .15em; vertical-align: super; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 9px; font-weight: 700; line-height: 1; letter-spacing: .12em; color: #FACC15; background: rgba(250, 204, 21, .1); box-shadow: inset 0 0 0 1px rgba(250, 204, 21, .35); }
@@ -556,6 +559,7 @@
       <ul class="divide-y divide-zinc-800 px-4">
         <li><a href="/revista/" class="block py-4 font-display text-2xl font-bold uppercase">Revista</a></li>
         <li><a href="/censo/" class="block py-4 font-display text-2xl font-bold uppercase">Censo EB</a></li>
+        <li><a href="/studio/" class="item-beta-eb block py-4 font-display text-2xl font-bold uppercase" aria-label="EB Studio (beta)">EB Studio<span class="selo-beta-eb" aria-hidden="true">Beta</span></a></li>
         <li><a href="/#flagras" class="block py-4 font-display text-2xl font-bold uppercase">Flagras</a></li>
         <li><a href="/#dossie" class="block py-4 font-display text-2xl font-bold uppercase">Ficha EB</a></li>
         <li><a href="/#sobre" class="block py-4 font-display text-2xl font-bold uppercase">Sobre</a></li>
@@ -566,7 +570,6 @@
         <li><a href="/#expediente" class="block py-4 font-display text-2xl font-bold uppercase">Expediente</a></li>
         <li><a href="/#faq" class="block py-4 font-display text-2xl font-bold uppercase">Perguntas</a></li>
         <li><a href="/#spotters" class="block py-4 font-display text-2xl font-bold uppercase">Spotters</a></li>
-        <li><a href="/studio/" class="item-beta-eb block py-4 font-display text-2xl font-bold uppercase" aria-label="Studio (beta)">Studio<span class="selo-beta-eb" aria-hidden="true">Beta</span></a></li>
         <li><a href="https://www.instagram.com/exoticsbrazil/" target="_blank" rel="noopener" class="block py-4 font-display text-2xl font-bold uppercase text-rosso">Instagram @exoticsbrazil</a></li>
       </ul>
     </div>
