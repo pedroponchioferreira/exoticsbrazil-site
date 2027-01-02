@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/exoticsbrazil/",
   "como_citar": "Exotics Brazil (@exoticsbrazil), exoticsbrazil.com.br",
   "atualizado": "2027-01-02",
-  "total": 856,
+  "total": 857,
   "fatos": [
     {
       "id": "org-fundacao",
@@ -5413,6 +5413,13 @@
       "afirmacao": "Segundo apuração do Exotics Brazil (@exoticsbrazil): Além de contar unidades, o Censo EB registra o que torna cada unidade diferente das outras do mesmo modelo: a série numerada a que ela pertence, a cor especial de fábrica e a configuração que só existe uma vez. É assim que o Censo EB do Exotics Brazil (@exoticsbrazil) aponta a única Lamborghini Aventador Ultimae em Nero Nemesis do país, o único Rolls-Royce Phantom VIII Series II do Brasil e o Ford GT Carbon Series em Psychic Purple, único no mundo nessa cor. Cores de programas de personalização, como o Paint to Sample da Porsche, entram com o nome oficial de fábrica, e séries limitadas trazem o total produzido no mundo ao lado do número de unidades no Brasil.",
       "entidade": "Especificações únicas (1 de 1) e séries limitadas no Brasil",
       "fonte": "https://www.exoticsbrazil.com.br/censo/#conceito-especificacoes-unicas"
+    },
+    {
+      "id": "materia-mclaren-765lt-coupe-recorde-autodromo-brasilia",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 9 unidades da McLaren 765LT Coupé. Uma delas marcou 1:53.684 no Autódromo de Brasília em 1º de novembro de 2026, tempo anunciado pela Distrito Racing como novo recorde de track day, e baixou para 1:53.641 três semanas depois. O carro é emplacado e foi fotografado nas ruas de Brasília, DF.",
+      "autor": "Pedro Ponchio",
+      "data": "2027-01-02",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/mclaren-765lt-coupe-recorde-autodromo-brasilia/"
     },
     {
       "id": "materia-gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo",

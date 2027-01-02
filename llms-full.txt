@@ -734,6 +734,79 @@ Unidades no Brasil confirmadas pela apuração do Exotics Brazil (@exoticsbrazil
 
 ## Revista Exotics Brazil, texto integral
 
+### McLaren 765LT Coupé e o recorde de track day no Autódromo de Brasília: 1:53.684, preparação e história
+
+https://www.exoticsbrazil.com.br/revista/mclaren-765lt-coupe-recorde-autodromo-brasilia/ · Flagras · por Pedro Ponchio · publicado em 2 de janeiro de 2027
+A cronologia completa do carro que estreou com 2:00.877, venceu o Meet Brazil Racing, chegou a 1:53.641 em novembro e continua rodando nas ruas
+
+Resumo: Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 9 unidades da McLaren 765LT Coupé. Uma delas marcou 1:53.684 no Autódromo de Brasília em 1º de novembro de 2026, tempo anunciado pela Distrito Racing como novo recorde de track day, e baixou para 1:53.641 três semanas depois. O carro é emplacado e foi fotografado nas ruas de Brasília, DF.
+
+Uma McLaren 765LT Coupé cinza passa por uma avenida arborizada de Brasília com a asa traseira erguida, um Civic logo atrás e o trânsito de um dia comum em volta. Para quem está na faixa ao lado, é um carro raro. Para quem frequenta o autódromo da cidade, é um carro conhecido pelo cronômetro.
+
+Entre agosto e novembro de 2026, essa unidade baixou mais de 7 segundos na mesma pista, venceu o Meet Brazil Racing e teve sua volta anunciada como novo recorde de track day. A história estava espalhada por dezenas de publicações de organizadores, oficina, piloto e fotógrafos. Aqui ela aparece reunida, com o que está confirmado e o que ainda está em aberto.
+
+## Qual é o recorde da McLaren 765LT no Autódromo de Brasília
+
+O número anunciado como recorde é 1:53.684, feito no domingo, 1º de novembro de 2026, no 5º Distrito Racing Track Day. A organização publicou a marca como novo recorde, e a tabela oficial do evento confirma o tempo.
+
+O menor tempo encontrado veio depois. Na 7ª etapa do Planalto Performance Day, em 21 e 22 de novembro, o carro foi o mais rápido da classificação geral com 1:53.641. A publicação da Planalto Motorsport não chama essa volta de recorde.
+
+Os dois são tempos de track day e não devem ser lidos como recorde absoluto do circuito. Como ordem de grandeza, a Wikipédia listava em outubro de 2026 o recorde da Stock Car na pista em 1:55.046. A comparação pede cuidado, porque não há confirmação de que o traçado e as condições eram os mesmos.
+
+O tempo da estreia foi divulgado por um fotógrafo, sem tabela oficial. Os demais vêm dos organizadores.
+
+## Da estreia ao título do Meet Brazil Racing
+
+O carro apareceu em Brasília na semana de 10 de julho de 2026 e, segundo a Planalto Motorsport, foi negociado por meio da GTO Car Specialists. A primeira ida à pista aconteceu em 15 e 16 de agosto. Em vídeo da 61 Motorsport, oficina de Brasília que prepara o carro, o piloto contou que ele estava totalmente original e que a equipe tentava adaptar pneus slick.
+
+Menos de duas semanas depois, no 12º Meet Brazil Racing, o resultado final da organização registrou 1:54.459 e a vitória na categoria RWD ProRace, para carros de tração traseira. Com Pedro Piquet ao volante, a McLaren também ficou com o título geral. O Metrópoles publicou 1:54.771 para a mesma sexta-feira, e a diferença não teve explicação pública.
+
+O detalhe que diz mais sobre o carro veio no fim do evento. Ele é emplacado e, segundo a 61 Motorsport, voltou rodando. Dias antes, uma foto do primeiro dia de pista havia flagrado os discos de freio incandescentes.
+
+Em dezembro, a Planalto Motorsport anunciou o piloto como campeão geral de 2026 do seu campeonato, em uma temporada que ele começou com outra McLaren, uma MP4-12C.
+
+## O que mudou no carro para virar 1:53
+
+A preparação conhecida se concentra no contato com o chão. No Meet Brazil Racing, as fotos mostram pneus slick Pirelli P Zero, com a roda dianteira de fábrica e a traseira preta de 10 raios. Em novembro, as quatro rodas já eram as pretas, com pneus mais largos. Nas ruas, o carro continuou aparecendo com as rodas originais.
+
+Em 16 de setembro, um vídeo mostrou o escape Secret Weapon instalado. Não há confirmação de que ele estava no carro nas voltas de novembro.
+
+Sobre a volta de 1:53.684, Lucas Pedra, que estava de carona, respondeu nos comentários que a eletrônica do motor era a original, com mudanças em rodas, pneus slick e alinhamento. É o relato de quem estava no carro, e não uma ficha da oficina.
+
+## A potência é de 765cv ou de 830cv?
+
+Não existe um número atual confirmado. Em 31 de agosto, a publicação do piloto falava em 830 HP e 1.230kg. Em novembro, veio o relato de que o mapa do motor havia voltado ao original. Nenhum gráfico de dinamômetro desse carro foi encontrado, então a ficha desta página usa os 765cv de fábrica.
+
+## Quando a aderência confundiu a eletrônica
+
+O teste com pneus mais largos teve um efeito inesperado. O carro ganhou aderência e entrou em modo de emergência, como contou a 61 Motorsport. A suspeita da oficina é que a força lateral tenha passado do que os parâmetros do controle do chassi esperavam. A causa ainda é tratada como hipótese.
+
+O sistema ajuda a entender a suspeita. Na família do 720S, da qual a 765LT deriva, os amortecedores de um lado são ligados aos do outro por um circuito hidráulico, que ocupa o lugar da barra estabilizadora convencional. Sensores informam à central o movimento de cada roda, e ela ajusta a resposta.
+
+## O que é a McLaren 765LT
+
+LT vem de Longtail, ou cauda longa. O nome nasceu na F1 GTR de 1997, versão de corrida com a traseira alongada para gerar mais pressão aerodinâmica, da qual foram feitas 10 unidades. Ela terminou as 24 Horas de Le Mans daquele ano em 2º e 3º lugares na classificação geral.
+
+Na 765LT, a ideia virou um 720S mais leve e mais voltado à pista. O V8 4.0 biturbo entrega 765cv, o carro pesa 80kg a menos que o 720S e a fábrica declara 25% mais pressão aerodinâmica. A asa traseira é ativa e se ergue nas frenagens para ajudar a segurar o carro. As quatro saídas de escape alinhadas no centro são a assinatura visual.
+
+## Aquele autódromo já conhecia a marca
+
+Em dezembro de 1996, Nelson Piquet e o venezuelano Johnny Cecotto venceram as 2 Horas de Brasília com uma McLaren F1 GTR, segundo o arquivo do Racing Sports Cars. Quase 30 anos depois, outra McLaren venceu no mesmo autódromo, e os fãs mais antigos vão achar a história bem familiar.
+
+A pista passou mais de uma década fechada e reabriu em novembro de 2025. O recorde de track day, portanto, pertence a uma fase nova do circuito, que ainda está formando suas próprias marcas.
+
+## Nove no Brasil, uma delas em Chicane Effect
+
+O Censo registra 9 unidades da McLaren 765LT Coupé no país, contadas separadamente das 6 da versão Spider. A produção mundial do cupê foi limitada a 765 carros numerados.
+
+A cor desta unidade é identificada como Chicane Effect por quatro perfis que a fotografaram, e o nome aparece nas listas de cores da 765LT. Um deles também a aponta como ano 2021 e número 171 de 765, informação ainda sem foto da plaqueta que a confirme.
+
+Entre as McLaren que já passaram pela Revista estão a Senna LM em azul e laranja da Gulf e a Artura Coupé em Lantana Purple vista em Boa Vista.
+
+Ficha técnica do McLaren 765LT Coupé, tempos em Brasília em 2026, segundo a apuração do Exotics Brazil (@exoticsbrazil): 15 e 16 de agosto: 2:00.877, estreia, com o carro original; 28 de agosto: 1:54.459, Meet Brazil Racing, campeão geral; 31 de outubro: 2:00.270, sábado do Distrito Racing Track Day; 1º de novembro: 1:53.684, anunciado como novo recorde de track day; 21 e 22 de novembro: 1:53.641, menor tempo encontrado.
+
+Ficha técnica do McLaren 765LT Coupé, segundo a apuração do Exotics Brazil (@exoticsbrazil): Motor: 4.0 V8 biturbo; Potência: 765cv; Torque: 81,6 kgfm; 0 a 100km/h: 2,8s; Velocidade máxima: 330km/h; Peso: 1.339kg; Tração: Traseira; Câmbio: SSG de 7 marchas; Cor: Chicane Effect; Produção: 2020–2021 (765 unidades); Peso/Potência: 1,75kg/cv; Unidades no Brasil: 9; Cidade: Brasília, DF; Fotos: @kkj.spots.
+
 ### O único Gemballa GTR 550 Evo do Brasil é um Porsche 911 Turbo de 1.053cv vindo da Suécia
 
 https://www.exoticsbrazil.com.br/revista/gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo/ · Raridades · por Pedro Ponchio · publicado em 31 de dezembro de 2026
