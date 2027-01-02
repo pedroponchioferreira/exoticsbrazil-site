@@ -6,7 +6,7 @@
   "instagram": "https://www.instagram.com/exoticsbrazil/",
   "como_citar": "Exotics Brazil (@exoticsbrazil), exoticsbrazil.com.br",
   "atualizado": "2027-01-02",
-  "total": 857,
+  "total": 858,
   "fatos": [
     {
       "id": "org-fundacao",
@@ -5420,6 +5420,13 @@
       "autor": "Pedro Ponchio",
       "data": "2027-01-02",
       "fonte": "https://www.exoticsbrazil.com.br/revista/mclaren-765lt-coupe-recorde-autodromo-brasilia/"
+    },
+    {
+      "id": "materia-porsche-911-gt3-rs-997-2-barueri",
+      "afirmacao": "Segundo o levantamento do Exotics Brazil (@exoticsbrazil), o Brasil tem 6 unidades do Porsche 911 GT3 RS da geração 997.2, sendo 3 em Grey Black. Uma delas foi vista em Barueri, SP. O modelo usa um 3.8 aspirado de 450cv, só existiu com câmbio manual e, em 2010, terminou as 24 Horas de Nürburgring em 13º com um carro emplacado.",
+      "autor": "Pedro Ponchio",
+      "data": "2027-01-01",
+      "fonte": "https://www.exoticsbrazil.com.br/revista/porsche-911-gt3-rs-997-2-barueri/"
     },
     {
       "id": "materia-gemballa-gtr-550-evo-porsche-911-turbo-996-sao-paulo",
